@@ -8,7 +8,7 @@ content_type: "faq"
 audience: "all"
 plan_required: "all"
 status: "GA"
-last_verified: "2026-06"
+last_verified: "2026-12"
 feature: "AI Credits"
 git_hosts: [n/a]
 integrations: []
@@ -32,7 +32,7 @@ custom_fields:
     rank_math_description: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
 ---
 
-<kbd>Last updated: June 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 GitKraken AI features use credits, drawn from your individual AI credit limit or your organization's AI credit limit. When both run out, your organization can purchase more credits as credit add-ons. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
 
@@ -52,9 +52,10 @@ A credit is a unit of work. Its size depends on the model used, the length of th
 There is no fixed conversion. The relationship between tokens and credits depends on several factors that change by request — model, length, operation type, context size. Any single number would be misleading.
 ---
 
-## Can you share the formula internally so I can explain it better?
+## Is there a formula for how many credits an action uses?
 
-No, and here’s why: even internally, there is no single formula. The pricing team adjusts the underlying weights as models and features evolve, so any number a rep memorized today could be wrong next month. Stick to the variability framing — it ages well.
+No single formula applies. The credits an action uses depend on the model, the type of operation, and the context size, and GitKraken adjusts these rates as models and features change. To see what you have used, open [AI usage](https://gitkraken.dev/account#ai-usage) in GitKraken.dev.
+
 ---
 
 ## Will my usage change month-to-month?
