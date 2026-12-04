@@ -1,6 +1,8 @@
 ---
-title: Automations
-description: Learn how to use GitKraken.dev automations to streamline GitHub, Bitbucket, Azure DevOps and GitLab workflows with triggers, conditions, and actions.
+title: Automations in GitKraken.dev
+description: "Create GitKraken.dev Automations that act on pull requests and issues in GitHub, GitLab, Bitbucket, and Azure DevOps when the conditions you set are met."
+post_date: "2025-02-25 22:47:03"
+post_excerpt: "Create GitKraken.dev Automations that act on pull requests and issues in GitHub, GitLab, Bitbucket, and Azure DevOps when the conditions you set are met."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "developer"
@@ -27,11 +29,12 @@ custom_fields:
     nav_order: 40
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Create GitKraken.dev Automations that act on pull requests and issues in GitHub, GitLab, Bitbucket, and Azure DevOps when the conditions you set are met."
 ---
 
 <kbd>Last updated: March 2026</kbd>
 
-Use **GitKraken.dev Automations** to create rule-based workflows that trigger actions when pull requests and issues match specific conditions. Automations help you streamline collaboration and enforce consistency across teams.
+Use **GitKraken.dev Automations** to create rule-based workflows that trigger actions when pull requests and issues match specific conditions.
 
 
 > **Warning:** This feature is only available on Advanced or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
@@ -55,7 +58,7 @@ From the Automations list view, automations can be enabled, disabled, duplicated
 
 ## When to use automations
 
-Here are a few ways teams are using Automations to reduce manual effort and create scalable workflows:
+Common uses for GitKraken.dev Automations include:
 
 - **Safe deployments**: Add a checklist for database migrations.
 - **Critical code reviews**: Assign reviewers to high-impact areas like payments.

@@ -1,6 +1,8 @@
 ---
-title: Security Controls & Cloud Patch Configuration
-description: Learn how to manage GitKraken security settings, disable AI features, and configure self-hosted Cloud Patches via AWS S3.
+title: Security Controls & Cloud Patch Configuration in GitKraken.dev
+description: "Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket."
+post_date: "2024-07-23 20:03:31"
+post_excerpt: "Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket."
 product: "GitKraken.dev"
 content_type: "security"
 audience: "admin"
@@ -27,6 +29,7 @@ custom_fields:
     nav_order: 50
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket."
 ---
 
 <kbd>Last updated: March 2026</kbd>

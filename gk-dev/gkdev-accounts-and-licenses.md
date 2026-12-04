@@ -1,6 +1,8 @@
 ---
-title: Accounts and Licenses
-description: Set up and manage your GitKraken account, organization, subscription, licenses and single sign-on on gitkraken.dev.
+title: GitKraken Accounts and Licenses
+description: "Set up and manage your GitKraken account, organization, subscription, licenses, and single sign-on on GitKraken.dev."
+post_date: "2026-11-11 04:03:42"
+post_excerpt: "Set up and manage your GitKraken account, organization, subscription, licenses, and single sign-on on GitKraken.dev."
 product: "GitKraken.dev"
 content_type: "overview"
 audience: "all"
@@ -27,8 +29,9 @@ custom_fields:
     card_description: "Account, organization, subscriptions, SSO, trials and resellers"
     home_group: "sections"
     home_order: 50
+    rank_math_description: "Set up and manage your GitKraken account, organization, subscription, licenses, and single sign-on on GitKraken.dev."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Set up and manage your GitKraken account, organization, subscription and licenses on gitkraken.dev. A single GitKraken account and organization apply across GitKraken Desktop, GitLens, the GitKraken CLI and gitkraken.dev.
+Set up and manage your GitKraken account, organization, subscription, and licenses on GitKraken.dev. A single GitKraken account and organization apply across GitKraken Desktop, GitLens, the GitKraken CLI, and GitKraken.dev.

@@ -1,6 +1,8 @@
 ---
 title: GitKraken.dev Support Home
-description: Learn how to work with GitKraken.dev features including Launchpad, Cloud Patches, Workspaces, and Code Suggestions.
+description: "Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions."
+post_date: "2024-01-12 00:32:56"
+post_excerpt: "Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions."
 product: "GitKraken.dev"
 content_type: "home"
 audience: "all"
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions."
 ---
 
 <kbd>Last updated: March 2026</kbd>

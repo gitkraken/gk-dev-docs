@@ -1,6 +1,8 @@
 ---
 title: Dashboard Management in GitKraken Insights
-description: Learn how to add and interpret key DORA and Pull Request metrics, arrange your layout, and use filters to analyze data on dashboards.
+description: "Add DORA, pull request, and AI Impact metrics to GitKraken Insights dashboards, then arrange widgets, add trendlines, and filter the data."
+post_date: "2025-09-18 16:09:04"
+post_excerpt: "Add DORA, pull request, and AI Impact metrics to GitKraken Insights dashboards, then arrange widgets, add trendlines, and filter the data."
 product: "GitKraken Insights"
 content_type: "reference"
 audience: "admin"
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: "gk-dev-insights"
     page_type: "content"
     anchor_map: ["deploy-frequency|/gk-insights/gk-insights-dora-metrics/#deploy-frequency", "change-lead-time|/gk-insights/gk-insights-dora-metrics/#change-lead-time", "mean-time-to-repairrecover-mttr|/gk-insights/gk-insights-dora-metrics/#mean-time-to-repairrecover-mttr", "defect-rate|/gk-insights/gk-insights-dora-metrics/#defect-rate", "first-response-time-pickup-time|/gk-insights/gk-insights-pr-metrics/#first-response-time-pickup-time", "cycle-time-first-commit-to-merge|/gk-insights/gk-insights-pr-metrics/#cycle-time-first-commit-to-merge", "lead-time|/gk-insights/gk-insights-pr-metrics/#lead-time", "number-of-reviews-per-dayweekmonth|/gk-insights/gk-insights-pr-metrics/#number-of-reviews-per-dayweekmonth", "open-time-opened-to-merged|/gk-insights/gk-insights-pr-metrics/#open-time-opened-to-merged", "number-of-prs-abandoned|/gk-insights/gk-insights-pr-metrics/#number-of-prs-abandoned", "number-of-prs-merged-without-review|/gk-insights/gk-insights-pr-metrics/#number-of-prs-merged-without-review", "number-of-pr-comments|/gk-insights/gk-insights-pr-metrics/#number-of-pr-comments", "pr-size--effort|/gk-insights/gk-insights-pr-metrics/#pr-size--effort", "code-review-hours|/gk-insights/gk-insights-pr-metrics/#code-review-hours", "copypaste-vs-moved-percent|/gk-insights/gk-insights-ai-impact-metrics/#copypaste-vs-moved-percent", "duplicated-code|/gk-insights/gk-insights-ai-impact-metrics/#duplicated-code", "percent-of-code-rework-churned-lines|/gk-insights/gk-insights-ai-impact-metrics/#percent-of-code-rework-churned-lines", "post-pr-work-occurring|/gk-insights/gk-insights-ai-impact-metrics/#post-pr-work-occurring", "active-users|/gk-insights/gk-insights-ai-impact-metrics/#active-users", "suggestions-by-total-lines|/gk-insights/gk-insights-ai-impact-metrics/#suggestions-by-total-lines", "prompt-acceptance-rate|/gk-insights/gk-insights-ai-impact-metrics/#prompt-acceptance-rate", "tab-acceptance-rate|/gk-insights/gk-insights-ai-impact-metrics/#tab-acceptance-rate", "bug-work-percent|/gk-insights/gk-insights-code-quality-metrics/#bug-work-percent", "documentation-and-test-percent|/gk-insights/gk-insights-code-quality-metrics/#documentation-and-test-percent", "code-change-rate|/gk-insights/gk-insights-code-quality-metrics/#code-change-rate", "code-change-by-operation|/gk-insights/gk-insights-code-quality-metrics/#code-change-by-operation", "commit-count|/gk-insights/gk-insights-velocity-metrics/#commit-count", "estimated-coding-hours|/gk-insights/gk-insights-velocity-metrics/#estimated-coding-hours"]
+    rank_math_description: "Add DORA, pull request, and AI Impact metrics to GitKraken Insights dashboards, then arrange widgets, add trendlines, and filter the data."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -171,7 +174,7 @@ For the definition of each metric, see [AI Impact Metrics in GitKraken Insights]
 
 ## Code Quality
 
-This section presents metrics designed to assess and improve engineering quality. Together, they offer a balanced view of code health by examining how much work is spent on bugs, tests, and documentation, how frequently older code is modified, and how engineering effort is distributed across different parts of the system.
+Code Quality metrics in GitKraken Insights are designed to assess and improve engineering quality. Together, they offer a balanced view of code health by examining how much work is spent on bugs, tests, and documentation, how frequently older code is modified, and how engineering effort is distributed across different parts of the system.
 
 Use these metrics to monitor technical debt, maintain development quality, and align team investments with maintainability and product stability goals.
 
@@ -181,7 +184,7 @@ For the definition of each metric, see [Code Quality Metrics in GitKraken Insigh
 
 ## Velocity/Delivery Consistency
 
-This section highlights metrics that reflect development rhythm and consistency. Tracking commit volume and coding hours helps teams assess delivery patterns and ensure developers have time for focused work.
+Velocity and Delivery Consistency metrics in GitKraken Insights reflect development rhythm and consistency. Tracking commit volume and coding hours helps teams assess delivery patterns and ensure developers have time for focused work.
 
 For the definition of each metric, see [Velocity and Delivery Consistency Metrics in GitKraken Insights](/gk-insights/gk-insights-velocity-metrics/).
 

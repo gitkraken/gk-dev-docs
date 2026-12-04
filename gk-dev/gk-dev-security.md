@@ -1,6 +1,8 @@
 ---
 title: Security Information for GitKraken.dev
-description: Learn how GitKraken.dev encrypts data in transit and at rest across features like Workspaces, Launchpad, and Cloud Patches.
+description: "Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report."
 product: "GitKraken.dev"
 content_type: "security"
 audience: "admin"
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "shield-lock"
     card_color: "red"
     card_description: "What GitKraken.dev collects and how it is encrypted and stored"
+    rank_math_description: "Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report."
 ---
 
 <kbd>Last updated: March 2026</kbd>
 
-GitKraken.dev encrypts all data in transit (TLS) and at rest (AES-256). This page describes what data GitKraken.dev collects, where it is stored, and how it is secured for each cloud service. This applies to GitKraken cloud organizations only; On-Premise deployments manage data locally. SOC 2 reports are available for Business and Enterprise customers through the [Trust Center](https://trust.gitkraken.com/).
+GitKraken.dev encrypts all data in transit (TLS) and at rest (AES-256). This applies to GitKraken cloud organizations only; On-Premise deployments manage data locally. SOC 2 reports are available for Business and Enterprise customers through the [Trust Center](https://trust.gitkraken.com/).
 
 ***
 

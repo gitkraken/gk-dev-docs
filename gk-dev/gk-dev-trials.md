@@ -1,6 +1,8 @@
 ---
 title: GitKraken Trials
-description: Learn about the two types of GitKraken trials and how to start each one.
+description: "Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "all"
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "hourglass"
     card_color: "amber"
     card_description: "The 14-day individual trial and the 30-day Business trial"
+    rank_math_description: "Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev."
 ---
 <kbd>Last updated: March 2026</kbd>
 

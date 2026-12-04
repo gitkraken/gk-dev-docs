@@ -1,6 +1,8 @@
 ---
 title: GitKraken Reseller Guide
-description: Learn how to register, purchase, and manage GitKraken subscriptions as a reseller, including billing, payment methods, and subscription changes for customer organizations.
+description: "Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations."
+post_date: "2024-09-21 01:36:39"
+post_excerpt: "Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "reseller"
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "building-store"
     card_color: "purple"
     card_description: "Purchase and manage subscriptions for customer organizations"
+    rank_math_description: "Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations."
 ---
 
 <kbd>Last updated: April 2026</kbd>
 
-This guide is for third-party resellers who purchase and manage GitKraken subscriptions on behalf of customer organizations. Resellers have a dedicated **Reseller** role that provides access to subscription management for the organizations they manage, including billing, payment methods, and plan changes. Available plans for reseller purchase include Pro, Advanced, Business, and Enterprise.
+Third-party resellers purchase and manage GitKraken subscriptions in GitKraken.dev on behalf of customer organizations. Resellers have a dedicated **Reseller** role that provides access to subscription management for the organizations they manage, including billing, payment methods, and plan changes. Available plans for reseller purchase include Pro, Advanced, Business, and Enterprise.
 
 | Step | New Organization | Existing Organization |
 |---|---|---|
@@ -71,7 +74,7 @@ As a reseller, your view within each customer organization is simplified — you
 
 ## How to purchase a new organization subscription
 
-Follow this reseller guide for purchasing and user license management information.
+To purchase a subscription for a new customer organization, create an account or sign in to GitKraken.dev with your reseller email, purchase the subscription, and transfer ownership to the customer.
 
 
 ### 1. Create an Account or Sign In

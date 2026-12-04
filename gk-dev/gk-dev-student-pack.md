@@ -1,6 +1,8 @@
 ---
 title: GitKraken Student Pack
 description: Get a free 6-month trial of GitKraken Pro features for students verified through the GitHub Student Developer Pack.
+post_date: "2025-08-14 15:07:39"
+post_excerpt: "Get a free 6-month trial of GitKraken Pro features for students verified through the GitHub Student Developer Pack."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "developer"
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "school"
     card_color: "amber"
     card_description: "Six months of Pro features for verified students"
+    rank_math_description: "Get a free 6-month trial of GitKraken Pro features for students verified through the GitHub Student Developer Pack."
 ---
 
 <kbd>Last updated: March 2026</kbd>
 
-GitKraken offers a free Student Pack for students to use GitKraken Desktop, GitLens, CLI, and GitKraken.dev.
+GitKraken offers a free Student Pack for students to use GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev.
 
 This plan is a 6 month free trial of Pro features for students who are verified on GitHub Student Developer Pack.
 
@@ -61,7 +64,7 @@ The 6-month trial starts from the original account creation date and cannot be r
 
 # How to get the Student Pack
 
-Follow the steps in the [Quick Start](#quick-start) above. The key requirements are:
+Follow the steps in the [Quick Start](#quick-start). The key requirements are:
 
 1. Verify your student status through the [GitHub Student Developer Pack](https://education.github.com/pack).
 2. Create your GitKraken account using the **GitHub sign-in method** (other sign-in methods will not sync the student license).
