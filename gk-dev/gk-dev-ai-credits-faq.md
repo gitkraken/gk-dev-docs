@@ -1,6 +1,8 @@
 ---
 title: GitKraken AI Credits FAQ
-description: Here are the most common questions about GitKraken AI Credits
+description: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
+post_date: "2026-06-11 14:31:05"
+post_excerpt: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
 product: "GitKraken.dev"
 content_type: "faq"
 audience: "all"
@@ -27,11 +29,12 @@ custom_fields:
     nav_order: 70
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
 ---
 
 <kbd>Last updated: June 2026</kbd>
 
-This page answers the most common questions about GitKraken AI Credits. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
+GitKraken AI features use credits, drawn from your individual AI credit limit or your organization's AI credit limit. When both run out, your organization can purchase more credits as credit add-ons. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
 
 ***
 ## Why are we switching from tokens to credits?
@@ -66,12 +69,12 @@ We route different operations to different models based on what’s best suited 
 
 ## What is an individual AI credit limit?
 
-This is the AI credit limit that is used for user specific AI actions, like composing commits, explaining changes, and other AI functions generally used by individual users.
+The individual AI credit limit is used for user-specific AI actions, like composing commits, explaining changes, and other AI functions generally used by individual users.
 ---
 
 ## What is an Organization AI credit limit?
 
-This is the AI credit limit that is used for non user specific AI actions, like automations. In some cases, this limit may be used to cover user actions by users that have exhausted their personal credit limit.
+The organization AI credit limit is used for non-user-specific AI actions, like automations. In some cases, this limit may be used to cover user actions by users that have exhausted their personal credit limit.
 ---
 
 ## What if I run out of AI credits mid-cycle?

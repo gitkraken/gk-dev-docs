@@ -1,6 +1,8 @@
 ---
 title: GitKraken Cloud Services Support Terms and Conditions
-description: Learn about GitKraken Cloud Services Support terms and conditions.
+description: "Check the support hours, response times by plan, and end-of-life policy that apply to GitKraken Cloud Services, including GitKraken.dev and Launchpad."
+post_date: "2025-03-25 21:34:50"
+post_excerpt: "Check the support hours, response times by plan, and end-of-life policy that apply to GitKraken Cloud Services, including GitKraken.dev and Launchpad."
 product: "GitKraken.dev"
 content_type: "policy"
 audience: "all"
@@ -27,10 +29,11 @@ custom_fields:
     nav_order: 80
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Check the support hours, response times by plan, and end-of-life policy that apply to GitKraken Cloud Services, including GitKraken.dev and Launchpad."
 ---
 
 
-This page describes the support terms for GitKraken Cloud Services (GitKraken.dev, Workspaces, and Launchpad). Support is guaranteed for Pro, Advanced, Business, and Enterprise plans. Student and Community plan users receive best-effort support. You can always reach out via [Contact support](https://help.gitkraken.com/gk-dev/gk-dev-contact-support/?product_s_=GitKraken.dev).
+Support for GitKraken Cloud Services (GitKraken.dev, Workspaces, and Launchpad) depends on your plan. Support is guaranteed for Pro, Advanced, Business, and Enterprise plans. Student and Community plan users receive best-effort support. You can always reach out via [Contact support](https://help.gitkraken.com/gk-dev/gk-dev-contact-support/?product_s_=GitKraken.dev).
 
 ---
 

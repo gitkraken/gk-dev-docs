@@ -1,6 +1,8 @@
 ---
-title: Manage GitKraken Organizations | Roles, Users, Teams, SSO
-description: Learn how to manage GitKraken organizations, assign roles, add users, configure teams, and set up SSO.
+title: Manage GitKraken Organizations
+description: "A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO."
+post_date: "2024-07-18 18:29:00"
+post_excerpt: "A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "admin"
@@ -30,6 +32,7 @@ custom_fields:
     card_icon: "building"
     card_color: "green"
     card_description: "Roles, users, teams and organization settings"
+    rank_math_description: "A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO."
 ---
 
 <kbd>Last updated: March 2026</kbd>

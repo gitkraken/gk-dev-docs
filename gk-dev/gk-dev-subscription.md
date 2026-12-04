@@ -1,6 +1,8 @@
 ---
 title: Manage GitKraken Subscription and Billing
 description: Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices.
+post_date: "2024-07-18 18:29:00"
+post_excerpt: "Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "admin"
@@ -30,6 +32,7 @@ custom_fields:
     card_icon: "credit-card"
     card_color: "blue"
     card_description: "Purchase, quotes, cancellation, billing and invoices"
+    rank_math_description: "Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices."
 ---
 
 <kbd>Last updated: April 2026</kbd>

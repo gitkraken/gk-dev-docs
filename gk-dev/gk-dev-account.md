@@ -1,6 +1,8 @@
 ---
 title: Manage Your GitKraken Account
-description: Set up and manage your GitKraken account used across GitKraken Desktop, GitLens, CLI, and more. Learn how to log in, personalize your profile, track your AI usage, and delete your account.
+description: "Sign in to your GitKraken account on GitKraken.dev, personalize your profile, track your AI credit usage, or delete your account."
+post_date: "2024-07-18 18:29:00"
+post_excerpt: "Sign in to your GitKraken account on GitKraken.dev, personalize your profile, track your AI credit usage, or delete your account."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "all"
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "user-circle"
     card_color: "purple"
     card_description: "Sign in, personalize your profile, track AI usage and delete your account"
+    rank_math_description: "Sign in to your GitKraken account on GitKraken.dev, personalize your profile, track your AI credit usage, or delete your account."
 ---
 
 <kbd>Last updated: April 2026</kbd>
 
-Your GitKraken account provides access to all GitKraken products and services, including GitKraken Desktop, GitLens, CLI, and GitKraken.dev. Use it to manage your identity, license, and preferences from a single dashboard. Creating a GitKraken account is free. Your license tier (Community, Pro, Advanced, Business, or Enterprise) is determined by your organization's subscription, not by the account itself.
+Your GitKraken account provides access to all GitKraken products and services, including GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. Use it to manage your identity, license, and preferences from a single dashboard. Creating a GitKraken account is free. Your license tier (Community, Pro, Advanced, Business, or Enterprise) is determined by your organization's subscription, not by the account itself.
 
 > **Note:** Note that your GitKraken account is not compatible with [Git Integration for Jira](/git-integration-for-jira-cloud/git-integration-for-jira-home-gij-cloud/).
 >

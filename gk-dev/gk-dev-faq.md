@@ -1,6 +1,8 @@
 ---
 title: GitKraken Accounts and Licenses FAQ
-description: Here are the most common questions about GitKraken accounts and licenses.
+description: "Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires."
 product: "GitKraken.dev"
 content_type: "faq"
 audience: "all"
@@ -30,11 +32,12 @@ custom_fields:
     card_icon: "help-circle"
     card_color: "blue"
     card_description: "Common questions about accounts, licenses and billing"
+    rank_math_description: "Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires."
 ---
 
 <kbd>Last updated: April 2026</kbd>
 
-This page answers the most common questions about GitKraken accounts, licenses, billing, and subscription management. GitKraken accounts are email-based and apply across GitKraken Desktop, GitLens, CLI, and GitKraken.dev. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
+GitKraken accounts are email-based and apply across GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
 
 ***
 

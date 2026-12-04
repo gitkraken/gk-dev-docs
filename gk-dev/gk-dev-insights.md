@@ -1,6 +1,8 @@
 ---
 title: Getting Started with GitKraken Insights
-description: Learn how to request access, understand plan availability, and connect your data in GitKraken Insights.
+description: "Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track."
+post_date: "2024-09-30 21:19:39"
+post_excerpt: "Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track."
 product: "GitKraken Insights"
 content_type: "install"
 audience: "admin"
@@ -27,6 +29,7 @@ custom_fields:
     nav_order: 30
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track."
 ---
 <kbd>Last updated: March 2026</kbd>
 

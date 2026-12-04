@@ -1,6 +1,8 @@
 ---
 title: Configure Single Sign-On (SSO) for GitKraken
-description: Learn how to enable and configure Single Sign-On (SSO) using your identity provider (IdP) for secure access to GitKraken cloud organizations.
+description: "Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "admin"
@@ -26,6 +28,7 @@ custom_fields:
     card_icon: "key"
     card_color: "red"
     card_description: "Enforce SAML single sign-on on your verified domains"
+    rank_math_description: "Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains."
 ---
 
 Single Sign-On (SSO) lets organization Owners and Admins enforce centralized authentication for all GitKraken users on verified email domains. SSO is supported only for GitKraken cloud organizations; On-Premise plans are not supported.
@@ -317,7 +320,7 @@ How to Create SAML Application in Ping Identity
 
 <img src="/wp-content/uploads/sso-pingidentity-3.png" class="img-bordered help-center-img center">
 
-4. Select the appropriate solution based on your need (in this guide, we use *Customer solution*) and click *Next*.
+4. Select the appropriate solution based on your need (this example uses *Customer solution*) and click *Next*.
 
 <img src="/wp-content/uploads/sso-pingidentity-4.png" class="img-bordered help-center-img center">
 
