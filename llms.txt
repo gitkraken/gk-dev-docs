@@ -4,42 +4,42 @@
 
 ## Home
 
-- [GitKraken.dev Support Home](https://help.gitkraken.com/gk-dev/gk-dev-home/): Learn how to work with GitKraken.dev features including Launchpad, Cloud Patches, Workspaces, and Code Suggestions.
+- [GitKraken.dev Support Home](https://help.gitkraken.com/gk-dev/gk-dev-home/): Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions.
 
 ## Connect Integrations
 
-- [Connect GitHub, GitLab, Azure Integrations](https://help.gitkraken.com/gk-dev/gk-dev-integrations/): Step-by-step guide to connecting GitHub, GitLab, Bitbucket, and self-hosted integrations on GitKraken.dev for Launchpad, Insights, Workspaces, and Cloud Patches.
+- [Connect GitHub, GitLab, Bitbucket, and Azure DevOps to GitKraken.dev](https://help.gitkraken.com/gk-dev/gk-dev-integrations/): Connect GitHub, GitLab, Bitbucket, Azure DevOps, or a self-hosted provider to GitKraken.dev to use Launchpad, Workspaces, and Cloud Patches.
 
 ## Getting Started with GitKraken Insights
 
-- [Getting Started with GitKraken Insights](https://help.gitkraken.com/gk-dev/gk-dev-insights/): Learn how to request access, understand plan availability, and connect your data in GitKraken Insights.
-- [Dashboard Management in GitKraken Insights](https://help.gitkraken.com/gk-dev/gk-dev-dashboard-management/): Learn how to add and interpret key DORA and Pull Request metrics, arrange your layout, and use filters to analyze data on dashboards.
+- [Getting Started with GitKraken Insights](https://help.gitkraken.com/gk-dev/gk-dev-insights/): Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track.
+- [Dashboard Management in GitKraken Insights](https://help.gitkraken.com/gk-dev/gk-dev-dashboard-management/): Add DORA, pull request, and AI Impact metrics to GitKraken Insights dashboards, then arrange widgets, add trendlines, and filter the data.
 
 ## Automations
 
-- [Automations](https://help.gitkraken.com/gk-dev/gk-dev-automations/): Learn how to use GitKraken.dev automations to streamline GitHub, Bitbucket, Azure DevOps and GitLab workflows with triggers, conditions, and actions.
+- [Automations in GitKraken.dev](https://help.gitkraken.com/gk-dev/gk-dev-automations/): Create GitKraken.dev Automations that act on pull requests and issues in GitHub, GitLab, Bitbucket, and Azure DevOps when the conditions you set are met.
 
 ## Security Controls & Cloud Patch Configuration
 
-- [Security Controls & Cloud Patch Configuration](https://help.gitkraken.com/gk-dev/gk-dev-security-controls/): Learn how to manage GitKraken security settings, disable AI features, and configure self-hosted Cloud Patches via AWS S3.
+- [Security Controls & Cloud Patch Configuration in GitKraken.dev](https://help.gitkraken.com/gk-dev/gk-dev-security-controls/): Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket.
 
 ## Accounts and Licenses
 
-- [Accounts and Licenses](https://help.gitkraken.com/gk-dev/gkdev-accounts-and-licenses/): Set up and manage your GitKraken account, organization, subscription, licenses and single sign-on on gitkraken.dev.
-- [Manage Your GitKraken Account](https://help.gitkraken.com/gk-dev/gk-dev-account/): Set up and manage your GitKraken account used across GitKraken Desktop, GitLens, CLI, and more. Learn how to log in, personalize your profile, track your AI usage, and delete your account.
-- [Manage GitKraken Organizations | Roles, Users, Teams, SSO](https://help.gitkraken.com/gk-dev/gk-dev-organization/): Learn how to manage GitKraken organizations, assign roles, add users, configure teams, and set up SSO.
+- [GitKraken Accounts and Licenses](https://help.gitkraken.com/gk-dev/gkdev-accounts-and-licenses/): Set up and manage your GitKraken account, organization, subscription, licenses, and single sign-on on GitKraken.dev.
+- [Manage Your GitKraken Account](https://help.gitkraken.com/gk-dev/gk-dev-account/): Sign in to your GitKraken account on GitKraken.dev, personalize your profile, track your AI credit usage, or delete your account.
+- [Manage GitKraken Organizations](https://help.gitkraken.com/gk-dev/gk-dev-organization/): A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO.
 - [Manage GitKraken Subscription and Billing](https://help.gitkraken.com/gk-dev/gk-dev-subscription/): Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices.
 - [GitKraken Student Pack](https://help.gitkraken.com/gk-dev/gk-dev-student-pack/): Get a free 6-month trial of GitKraken Pro features for students verified through the GitHub Student Developer Pack.
-- [Configure Single Sign-On (SSO) for GitKraken](https://help.gitkraken.com/gk-dev/gk-dev-single-sign-on/): Learn how to enable and configure Single Sign-On (SSO) using your identity provider (IdP) for secure access to GitKraken cloud organizations.
-- [Security Information for GitKraken.dev](https://help.gitkraken.com/gk-dev/gk-dev-security/): Learn how GitKraken.dev encrypts data in transit and at rest across features like Workspaces, Launchpad, and Cloud Patches.
-- [GitKraken Trials](https://help.gitkraken.com/gk-dev/gk-dev-trials/): Learn about the two types of GitKraken trials and how to start each one.
-- [GitKraken Accounts and Licenses FAQ](https://help.gitkraken.com/gk-dev/gk-dev-faq/): Here are the most common questions about GitKraken accounts and licenses.
-- [GitKraken Reseller Guide](https://help.gitkraken.com/gk-dev/gk-dev-reseller/): Learn how to register, purchase, and manage GitKraken subscriptions as a reseller, including billing, payment methods, and subscription changes for customer organizations.
+- [Configure Single Sign-On (SSO) for GitKraken](https://help.gitkraken.com/gk-dev/gk-dev-single-sign-on/): Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains.
+- [Security Information for GitKraken.dev](https://help.gitkraken.com/gk-dev/gk-dev-security/): Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report.
+- [GitKraken Trials](https://help.gitkraken.com/gk-dev/gk-dev-trials/): Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev.
+- [GitKraken Accounts and Licenses FAQ](https://help.gitkraken.com/gk-dev/gk-dev-faq/): Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires.
+- [GitKraken Reseller Guide](https://help.gitkraken.com/gk-dev/gk-dev-reseller/): Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations.
 
 ## GitKraken AI Credits FAQ
 
-- [GitKraken AI Credits FAQ](https://help.gitkraken.com/gk-dev/gk-dev-ai-credits-faq/): Here are the most common questions about GitKraken AI Credits
+- [GitKraken AI Credits FAQ](https://help.gitkraken.com/gk-dev/gk-dev-ai-credits-faq/): Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons.
 
 ## GitKraken Cloud Services Support Terms and Conditions
 
-- [GitKraken Cloud Services Support Terms and Conditions](https://help.gitkraken.com/gk-dev/gk-dev-terms-and-conditions/): Learn about GitKraken Cloud Services Support terms and conditions.
+- [GitKraken Cloud Services Support Terms and Conditions](https://help.gitkraken.com/gk-dev/gk-dev-terms-and-conditions/): Check the support hours, response times by plan, and end-of-life policy that apply to GitKraken Cloud Services, including GitKraken.dev and Launchpad.
