@@ -1,6 +1,8 @@
 ---
-title: Security Controls & Cloud Patch Configuration
-description: Learn how to manage GitKraken security settings, disable AI features, and configure self-hosted Cloud Patches via AWS S3.
+title: Security Controls & Cloud Patch Configuration in GitKraken.dev
+description: "Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket."
+post_date: "2024-07-23 20:03:31"
+post_excerpt: "Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket."
 product: "GitKraken.dev"
 content_type: "security"
 audience: "admin"
@@ -9,8 +11,25 @@ role_required: "Owner, Admin, Billing Contact"
 cloud_only: true
 status: "GA"
 last_verified: "2026-03"
+feature: "Security Controls"
+git_hosts: [n/a]
+integrations: [anthropic, azure, deepseek, github-copilot, google, hugging-face, mistral, ollama, openai, openai-compatible, openrouter, xai, aws-s3]
+llms_include: true
+tags: [security-controls, ai-features, ai-providers, api-keys, cloud-patches, aws-s3, self-hosted]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gk-dev-security-controls"
+    home_group: "sections"
+    home_order: 40
+    card_icon: "shield-lock"
+    card_color: "red"
+    card_description: "AI feature access, AI provider enforcement and self-hosted Cloud Patches"
+    nav_label: "Security Controls & Cloud Patch Configuration"
+    nav_order: 50
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket."
 ---
 
 <kbd>Last updated: March 2026</kbd>
@@ -92,14 +111,9 @@ For the following marked* providers, you can also:
   <figcaption style="color:#888;text-align:center">Example of AI provider configuration fields</figcaption>
 </figure>
 
-<div class='callout callout--info'>
-  <p>
-    Providers marked with an asterisk (*) support setting a custom API key and URL.
-  </p>
-  <p>
-    These settings apply across all GitKraken products used by your organization.
-  </p>
-</div>
+> **Note:** Providers marked with an asterisk (\*) support setting a custom API key and URL.
+>
+> These settings apply across all GitKraken products used by your organization.
 
 ***
 
@@ -138,11 +152,7 @@ Configure your GitKraken organization to store Cloud Patches on your own infrast
   <figcaption style="color:#888;text-align:center">AWS S3 permissions screen for GitKraken Cloud Patches</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-  <p>
-    GitKraken encrypts all Cloud Patches, even when self-hosted. Only users with access to the patch link and repository permissions can view contents.
-  </p>
-</div>
+> **Warning:** GitKraken encrypts all Cloud Patches, even when self-hosted. Only users with access to the patch link and repository permissions can view contents.
 
 ***
 

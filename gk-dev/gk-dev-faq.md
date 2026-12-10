@@ -1,19 +1,43 @@
 ---
 title: GitKraken Accounts and Licenses FAQ
-description: Here are the most common questions about GitKraken accounts and licenses.
+description: "Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires."
 product: "GitKraken.dev"
 content_type: "faq"
 audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-04"
+feature: "Accounts and Licenses"
+git_hosts: [n/a]
+integrations: []
+hosted_variant: cloud
+role_required: [all]
+llms_include: true
+tags: [faq, licenses, billing, ownership, invoices, purchase-order, student-pack, ai-credits]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    home_group: "paths"
+    home_order: 40
+    entry_role: "Questions"
+    entry_title: "Accounts and licenses FAQ"
+    entry_desc: "Answers about licenses, billing, ownership and AI credits"
+    nav_label: "FAQ"
+    nav_order: 80
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "help-circle"
+    card_color: "blue"
+    card_description: "Common questions about accounts, licenses and billing"
+    rank_math_description: "Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires."
 ---
 
 <kbd>Last updated: April 2026</kbd>
 
-This page answers the most common questions about GitKraken accounts, licenses, billing, and subscription management. GitKraken accounts are email-based and apply across GitKraken Desktop, GitLens, CLI, and GitKraken.dev. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
+GitKraken accounts are email-based and apply across GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
 
 ***
 

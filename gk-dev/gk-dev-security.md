@@ -1,20 +1,38 @@
 ---
 title: Security Information for GitKraken.dev
-description: Learn how GitKraken.dev encrypts data in transit and at rest across features like Workspaces, Launchpad, and Cloud Patches.
+description: "Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report."
 product: "GitKraken.dev"
 content_type: "security"
 audience: "admin"
-plan_required: "all (SOC 2 reports: Business, Enterprise)"
+plan_required: [all]
 cloud_only: true
 status: "GA"
 last_verified: "2026-03"
+feature: "Security Information"
+git_hosts: [n/a]
+integrations: []
+role_required: [all]
+llms_include: true
+tags: [security, encryption, data-collection, soc-2, tls, aes-256]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    nav_label: "Security Information"
+    nav_order: 60
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "shield-lock"
+    card_color: "red"
+    card_description: "What GitKraken.dev collects and how it is encrypted and stored"
+    rank_math_description: "Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report."
 ---
 
 <kbd>Last updated: March 2026</kbd>
 
-GitKraken.dev encrypts all data in transit (TLS) and at rest (AES-256). This page describes what data GitKraken.dev collects, where it is stored, and how it is secured for each cloud service. This applies to GitKraken cloud organizations only; On-Premise deployments manage data locally. SOC 2 reports are available for Business and Enterprise customers through the [Trust Center](https://trust.gitkraken.com/).
+GitKraken.dev encrypts all data in transit (TLS) and at rest (AES-256). This applies to GitKraken cloud organizations only; On-Premise deployments manage data locally. SOC 2 reports are available for Business and Enterprise customers through the [Trust Center](https://trust.gitkraken.com/).
 
 ***
 
@@ -32,13 +50,4 @@ GitKraken.dev encrypts all data in transit (TLS) and at rest (AES-256). This pag
 ## How to request a SOC 2 report
 GitKraken and its tools are SOC 2 certified. To request a copy of the SOC 2 report, visit the [Trust Center](https://trust.gitkraken.com/) to start the request process. An MNDA (Mutual Non-Disclosure Agreement) is required before the report can be shared. Any member of a Business or Enterprise organization can initiate the request.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-       SOC 2 reports are only available for Business and Enterprise customers.
-    </div>
-    </div>
-</div>
+> **Note:** SOC 2 reports are only available for Business and Enterprise customers.

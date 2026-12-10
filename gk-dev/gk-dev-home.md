@@ -1,14 +1,30 @@
 ---
 title: GitKraken.dev Support Home
-description: Learn how to work with GitKraken.dev features including Launchpad, Cloud Patches, Workspaces, and Code Suggestions.
+description: "Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions."
+post_date: "2024-01-12 00:32:56"
+post_excerpt: "Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions."
 product: "GitKraken.dev"
-content_type: "concept"
+content_type: "home"
 audience: "all"
-plan_required: "Pro or higher (Launchpad, Workspaces, Cloud Patches, Code Suggest)"
+plan_required: [Pro]
 status: "GA"
 last_verified: "2026-03"
+feature: "Help Center Home"
+git_hosts: [github, gitlab, bitbucket, azure-devops]
+integrations: []
+hosted_variant: cloud
+role_required: [all]
+llms_include: true
+tags: [launchpad, workspaces, cloud-patches, code-suggest, pull-requests, issues]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gk-dev-home"
+    nav_label: "GitKraken.dev Support Home"
+    nav_order: 10
+    nav_parent: ""
+    page_type: "main-index"
+    rank_math_description: "Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions."
 ---
 
 <kbd>Last updated: March 2026</kbd>
@@ -59,9 +75,7 @@ The Launchpad offers a real-time summary of pull requests and issues based on yo
 
 Connect an [integration](/gk-dev/gk-dev-integrations/) to begin.
 
-<div class='callout callout--warning'>
-    <p>This feature is only available on Pro or higher plans. <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev" target="_blank">See pricing options</a>.</p>
-</div>
+> **Warning:** This feature is only available on Pro or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
 ### Take Quick Actions from Launchpad
 
@@ -94,13 +108,11 @@ Pin items for priority or snooze them to hide under the SNOOZED section. Return 
 
 Cloud Patches let you securely store and share Git patches without a pull request. Create them using GitKraken Desktop, GitLens, or the GitKraken CLI. Store them on GitKraken servers or your own [AWS S3 bucket](/gk-dev/gk-dev-security-controls/#self-hosted).
 
-<div class='callout callout--warning'>
-    <p>This feature is only available on Pro or higher plans. <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev" target="_blank">See pricing options</a>.</p>
-</div>
+> **Warning:** This feature is only available on Pro or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
 ### Create and Share Cloud Patches
 
-Initiate patches from [GitKraken Desktop](/gitkraken-client/experimental-features/#cloud-patches), [GitLens](gitlens/gitlens-features/#cloud-patches-preview), or [GitKraken CLI](/cli/cli-home/#cloud-patches). Manage shared Cloud Patches from gitkraken.dev.
+Initiate patches from [GitKraken Desktop](/gitkraken-client/experimental-features/#cloud-patches), [GitLens](/gitlens/gl-features-pull-requests-and-collaboration/#cloud-patches-preview), or [GitKraken CLI](/cli/cli-home/#cloud-patches). Manage shared Cloud Patches from gitkraken.dev.
 
 <figure>
   <img src="/wp-content/uploads/gkd-cloud-patch-view-20260227.png" class="img-responsive center img-bordered help-center-img" alt="List of cloud patches in GitKraken.dev">
@@ -160,13 +172,11 @@ Suggest code edits across your codebase—not just changed lines—using GitKrak
   <figcaption style="color:#888;text-align:center">Post suggested edits across your project</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-    <p>This feature is only available on Pro or higher plans. <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev" target="_blank">See pricing options</a>.</p>
-</div>
+> **Warning:** This feature is only available on Pro or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
 ### Working with Code Suggestions
 
-Create suggestions in [GitKraken Desktop](/gitkraken-client/pull-requests/#review-code-and-suggest-changes) or [GitLens](gitlens/gitlens-features/#code-suggest-preview).
+Create suggestions in [GitKraken Desktop](/gitkraken-client/pull-requests/#review-code-and-suggest-changes) or [GitLens](/gitlens/gl-features-pull-requests-and-collaboration/#code-suggest).
 
 Once submitted, the pull request includes a comment with links to open the suggestion in GitKraken.dev or on your machine.
 

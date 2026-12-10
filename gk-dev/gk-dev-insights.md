@@ -1,15 +1,35 @@
 ---
 title: Getting Started with GitKraken Insights
-description: Learn how to request access, understand plan availability, and connect your data in GitKraken Insights.
+description: "Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track."
+post_date: "2024-09-30 21:19:39"
+post_excerpt: "Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track."
 product: "GitKraken Insights"
 content_type: "install"
 audience: "admin"
-plan_required: "Add-on (by request)"
+plan_required: [insights-add-on]
 integrations: ["GitHub", "GitLab", "Bitbucket", "Jira Cloud"]
-status: "GA"
+status: "preview"
 last_verified: "2026-03"
+feature: "GitKraken Insights"
+git_hosts: [github, gitlab, bitbucket, azure-devops]
+hosted_variant: cloud
+role_required: [Owner, Admin]
+llms_include: true
+tags: [insights, data-connection, import-repositories, rate-limits, ai-providers, request-access]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gk-dev-insights"
+    home_group: "sections"
+    home_order: 20
+    card_icon: "chart-bar"
+    card_color: "amber"
+    card_description: "Request access, connect your data and manage Insights dashboards"
+    nav_label: "Getting Started with GitKraken Insights"
+    nav_order: 30
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track."
 ---
 <kbd>Last updated: March 2026</kbd>
 

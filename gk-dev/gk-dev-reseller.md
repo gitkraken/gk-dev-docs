@@ -1,20 +1,38 @@
 ---
 title: GitKraken Reseller Guide
-description: Learn how to register, purchase, and manage GitKraken subscriptions as a reseller, including billing, payment methods, and subscription changes for customer organizations.
+description: "Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations."
+post_date: "2024-09-21 01:36:39"
+post_excerpt: "Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations."
 product: "GitKraken.dev"
-content_type: "admin"
+content_type: "how-to"
 audience: "reseller"
 plan_required: "Pro, Advanced, Business, Enterprise"
 role_required: "Owner, Billing Contact, Reseller"
 status: "GA"
 last_verified: "2026-04"
+feature: "Reseller Guide"
+git_hosts: [n/a]
+integrations: []
+hosted_variant: cloud
+llms_include: true
+tags: [reseller, purchase, subscription, billing, quotes, transfer-ownership, licenses]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    nav_label: "Reseller Guide"
+    nav_order: 90
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "building-store"
+    card_color: "purple"
+    card_description: "Purchase and manage subscriptions for customer organizations"
+    rank_math_description: "Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations."
 ---
 
 <kbd>Last updated: April 2026</kbd>
 
-This guide is for third-party resellers who purchase and manage GitKraken subscriptions on behalf of customer organizations. Resellers have a dedicated **Reseller** role that provides access to subscription management for the organizations they manage, including billing, payment methods, and plan changes. Available plans for reseller purchase include Pro, Advanced, Business, and Enterprise.
+Third-party resellers purchase and manage GitKraken subscriptions in GitKraken.dev on behalf of customer organizations. Resellers have a dedicated **Reseller** role that provides access to subscription management for the organizations they manage, including billing, payment methods, and plan changes. Available plans for reseller purchase include Pro, Advanced, Business, and Enterprise.
 
 | Step | New Organization | Existing Organization |
 |---|---|---|
@@ -50,15 +68,13 @@ To access the reseller experience, visit [gitkraken.dev/reseller](https://gitkra
 
 As a reseller, your view within each customer organization is simplified — you will only have access to the **Subscription** management page, where you can manage billing, payment methods, and plan changes.
 
-<div class='callout callout--info'>
-    <p>If your email is not yet associated with any customer organizations, <a href="https://www.gitkraken.com/sales-inquiries?source=help_center">contact our Customer Success team</a> to get set up.</p>
-</div>
+> **Note:** If your email is not yet associated with any customer organizations, [contact our Customer Success team](https://www.gitkraken.com/sales-inquiries?source=help_center) to get set up.
 
 ***
 
 ## How to purchase a new organization subscription
 
-Follow this reseller guide for purchasing and user license management information.
+To purchase a subscription for a new customer organization, create an account or sign in to GitKraken.dev with your reseller email, purchase the subscription, and transfer ownership to the customer.
 
 
 ### 1. Create an Account or Sign In
@@ -69,9 +85,7 @@ Go to [gitkraken.dev](https://gitkraken.dev/?source=help_center) and create a Gi
 - Do not input end-user details. Register using your own email.
 - Verify your email address via the link sent to your inbox.
 
-<div class='callout callout--basic'>
-    <p>If you already use GitKraken for multiple customers, simply log in to your existing account and continue to Step 2.</p>
-</div>
+> **Note:** If you already use GitKraken for multiple customers, simply log in to your existing account and continue to Step 2.
 
 <figure>
   <img src="/wp-content/uploads/gk-dev-reseller-sign-in.png" srcset="/wp-content/uploads/gk-dev-reseller-sign-in@2x.png" class="help-center-img center img-bordered">
@@ -84,9 +98,7 @@ Go to [gitkraken.dev](https://gitkraken.dev/?source=help_center) and create a Gi
 
 Go to `Purchase Subscription`, choose the subscription type, set the number of seats, and enter payment details.
 
-<div class='callout callout--basic'>
-    <p>To create a new organization for a different customer, visit <a href="https://gitkraken.dev/purchase?source=help_center">gitkraken.dev/purchase</a>.</p>
-</div>
+> **Note:** To create a new organization for a different customer, visit [gitkraken.dev/purchase](https://gitkraken.dev/purchase?source=help_center).
 
 - **Seats:** Number of licenses for the customer
 - **Organization Name:** Name of the customer's organization
@@ -97,9 +109,7 @@ Go to `Purchase Subscription`, choose the subscription type, set the number of s
   <figcaption style="text-align: center; color: #888;">Purchase subscription screen</figcaption>
 </figure>
 
-<div class='callout callout--basic'>
-    <p>We accept card, PayPal, ACH, and Google Pay. Invoicing is available for large GitKraken Enterprise orders. Contact our <a href="https://www.gitkraken.com/sales-inquiries">Customer Success team</a> for invoicing support.</p>
-</div>
+> **Note:** We accept card, PayPal, ACH, and Google Pay. Invoicing is available for large GitKraken Enterprise orders. Contact our [Customer Success team](https://www.gitkraken.com/sales-inquiries) for invoicing support.
 
 After purchase, a receipt will be emailed to you.
 
@@ -130,9 +140,7 @@ Follow these steps to purchase additional licenses:
 7. Review the Billing Summary for cost. You can also click "View Prorated Charges Quote" to generate a formal quote document for the additional licenses.
 8. Click “Save.” The additional licenses will be active immediately.
 
-<div class='callout callout--basic'>
-    <p>License costs are prorated against the original billing cycle. If a customer org is not listed under your account, <a href="https://www.gitkraken.com/sales-inquiries?source=help_center">contact our Customer Success team</a>.</p>
-</div>
+> **Note:** License costs are prorated against the original billing cycle. If a customer org is not listed under your account, [contact our Customer Success team](https://www.gitkraken.com/sales-inquiries?source=help_center).
 
 ***
 
@@ -202,6 +210,4 @@ Actions that would result in a charge — such as adding members beyond the subs
 
 You can generate formal quotes for renewals and mid-cycle upgrades (such as adding seats or changing plans) directly from the Edit Plan page. See [How to create a quote](/gk-dev/gk-dev-subscription/#create-quote) for step-by-step instructions.
 
-<div class='callout callout--warning'>
-    <p><strong>Self-service quote limitations:</strong> Quotes for more than 10 seats and quotes for mid-cycle plan upgrades cannot be generated through GitKraken.dev. For these requests, please contact our <a href="https://www.gitkraken.com/sales-inquiries">Customer Success team</a> for hands-on assistance.</p>
-</div>
+> **Warning:** **Self-service quote limitations:** Quotes for more than 10 seats and quotes for mid-cycle plan upgrades cannot be generated through GitKraken.dev. For these requests, please contact our [Customer Success team](https://www.gitkraken.com/sales-inquiries) for hands-on assistance.

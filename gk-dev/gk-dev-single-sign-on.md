@@ -1,8 +1,10 @@
 ---
 title: Configure Single Sign-On (SSO) for GitKraken
-description: Learn how to enable and configure Single Sign-On (SSO) using your identity provider (IdP) for secure access to GitKraken cloud organizations.
+description: "Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains."
 product: "GitKraken.dev"
-content_type: "admin"
+content_type: "how-to"
 audience: "admin"
 plan_required: "Advanced, Business, Enterprise"
 role_required: "Owner, Admin"
@@ -10,17 +12,30 @@ cloud_only: true
 integrations: ["G Suite", "Azure Active Directory", "Okta", "Ping Identity"]
 status: "GA"
 last_verified: "2026-03"
+feature: "Single Sign-On"
+git_hosts: [n/a]
+llms_include: true
+tags: [sso, saml, identity-provider, okta, azure-active-directory, jit-provisioning, domain-verification]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    nav_label: "Configure Single Sign-On (SSO)"
+    anchor_map: ["setup-sso|#set-up-sso"]
+    nav_order: 50
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "key"
+    card_color: "red"
+    card_description: "Enforce SAML single sign-on on your verified domains"
+    rank_math_description: "Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains."
 ---
 
 Single Sign-On (SSO) lets organization Owners and Admins enforce centralized authentication for all GitKraken users on verified email domains. SSO is supported only for GitKraken cloud organizations; On-Premise plans are not supported.
 
 Once your organization has set up SSO with an Identity Provider (IdP), the Owner or an Admin can link the GitKraken organization to that IdP. After linking, users associated with the IdP can log in to GitKraken apps and services.
 
-<div class='callout callout--info'>
-    <p>SSO is available with a GitKraken Advanced, Business, or Enterprise subscription. It is also included in the 30-day multi-user trial.</p>
-</div>
+> **Note:** SSO is available with a GitKraken Advanced, Business, or Enterprise subscription. It is also included in the 30-day multi-user trial.
 
 ## Quick Start
 
@@ -115,9 +130,8 @@ Note: JIT only works if there are available licenses. If none are available, use
 - If a user logs in with SSO but is not part of the organization, they’ll be prompted to contact an admin.
 - Owners and Admins may sign in using any supported method.
 
-<div class='callout callout--info'>
-    <p>GitKraken SSO does not support signing in through the Identity Provider's dashboard.</p>
-</div>
+> **Note:** GitKraken SSO does not support signing in through the Identity Provider's dashboard.
+
 ***
 
 ## Set up SSO
@@ -152,9 +166,14 @@ SSO is now enabled and enforced across GitKraken for your domains. Be sure to te
 
 ## Example Identity Provider (IdP) setup instructions
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> These are example instructions to help you with Identity Provider setup. In most cases all you will need from us is the callback URL: https://api.gitkraken.com/oauth/sso/callback. If you need assistance please contact your IdP administrator or consult the IdP documentation for help.</p>
-</div>
+> **Note:** These are example instructions to help you with Identity Provider setup. In most cases all you will need from us is the callback URL: https://api.gitkraken.com/oauth/sso/callback. If you need assistance please contact your IdP administrator or consult the IdP documentation for help.
+
+| Provider | Setup steps |
+|---|---|
+| **G Suite** | [How to create a SAML application in G Suite](#g-suite) |
+| **Azure Active Directory** | [How to create a SAML application in Azure Active Directory](#azure-active-directory) |
+| **Okta** | [How to create a SAML application in Okta](#okta) |
+| **Ping Identity** | [How to create a SAML application in Ping Identity](#ping-identity) |
 
 ### G Suite
 
@@ -252,9 +271,7 @@ How to create SAML application in Azure Active Directory:
 Now you are all set to [setup your SSO on a GitKraken Organization](/gk-dev/gk-dev-single-sign-on/#setup-sso)
 ### Okta
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> Logging through Okta Dashboard is not supported.</p>
-</div>
+> **Note:** Logging through Okta Dashboard is not supported.
 
 How to Create SAML Application in Okta:
 
@@ -303,7 +320,7 @@ How to Create SAML Application in Ping Identity
 
 <img src="/wp-content/uploads/sso-pingidentity-3.png" class="img-bordered help-center-img center">
 
-4. Select the appropriate solution based on your need (in this guide, we use *Customer solution*) and click *Next*.
+4. Select the appropriate solution based on your need (this example uses *Customer solution*) and click *Next*.
 
 <img src="/wp-content/uploads/sso-pingidentity-4.png" class="img-bordered help-center-img center">
 

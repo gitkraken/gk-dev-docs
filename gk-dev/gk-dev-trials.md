@@ -1,14 +1,33 @@
 ---
 title: GitKraken Trials
-description: Learn about the two types of GitKraken trials and how to start each one.
+description: "Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev."
+post_date: "2024-09-20 00:56:35"
+post_excerpt: "Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev."
 product: "GitKraken.dev"
 content_type: "how-to"
 audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-03"
+feature: "Trials"
+git_hosts: [n/a]
+integrations: []
+hosted_variant: cloud
+role_required: [all]
+llms_include: true
+tags: [trials, pro-trial, business-trial, evaluation, pricing]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    nav_label: "Trials"
+    nav_order: 70
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "hourglass"
+    card_color: "amber"
+    card_description: "The 14-day individual trial and the 30-day Business trial"
+    rank_math_description: "Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev."
 ---
 <kbd>Last updated: March 2026</kbd>
 
@@ -58,9 +77,7 @@ Business trials include:
 - Support for multiple users and license management
 - SSO setup and workspace configuration
 
-<div class='callout callout--warning'>
-  <p>Each user can only join one Business trial. Owners can’t start another Business trial after the first one ends.</p>
-</div>
+> **Warning:** Each user can only join one Business trial. Owners can’t start another Business trial after the first one ends.
 
 ***
 

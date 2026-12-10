@@ -1,19 +1,40 @@
 ---
 title: GitKraken AI Credits FAQ
-description: Here are the most common questions about GitKraken AI Credits
+description: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
+post_date: "2026-06-11 14:31:05"
+post_excerpt: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
 product: "GitKraken.dev"
 content_type: "faq"
 audience: "all"
 plan_required: "all"
 status: "GA"
 last_verified: "2026-12"
+feature: "AI Credits"
+git_hosts: [n/a]
+integrations: []
+hosted_variant: cloud
+role_required: [all]
+llms_include: true
+tags: [ai-credits, ai-usage, credit-add-ons, byok, pricing, faq]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gk-dev-ai-credits-faq"
+    home_group: "sections"
+    home_order: 60
+    card_icon: "coins"
+    card_color: "blue"
+    card_description: "How AI credits, limits and credit add-ons work"
+    nav_label: "GitKraken AI Credits FAQ"
+    nav_order: 70
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-This page answers the most common questions about GitKraken AI Credits. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
+GitKraken AI features use credits, drawn from your individual AI credit limit or your organization's AI credit limit. When both run out, your organization can purchase more credits as credit add-ons. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
 
 ***
 ## Why are we switching from tokens to credits?
@@ -49,12 +70,12 @@ We route different operations to different models based on what’s best suited 
 
 ## What is an individual AI credit limit?
 
-This is the AI credit limit that is used for user specific AI actions, like composing commits, explaining changes, and other AI functions generally used by individual users.
+The individual AI credit limit is used for user-specific AI actions, like composing commits, explaining changes, and other AI functions generally used by individual users.
 ---
 
 ## What is an Organization AI credit limit?
 
-This is the AI credit limit that is used for non user specific AI actions, like automations. In some cases, this limit may be used to cover user actions by users that have exhausted their personal credit limit.
+The organization AI credit limit is used for non-user-specific AI actions, like automations. In some cases, this limit may be used to cover user actions by users that have exhausted their personal credit limit.
 ---
 
 ## What if I run out of AI credits mid-cycle?
@@ -81,15 +102,7 @@ Some AI features have an additional cost added aside from the AI cost due to val
 ## Why do my GK-provided credits get utilized when I am using my own BYOK provider/model?
 
 While the processing of requests is handled directly by your provider when using BYOK, GitKraken still utilizes a smaller amount of GK Credits for using our built-in AI features (eg: commit message generation, conflict resolution) due to the value of the feature-functionality we are providing. We are not charging for any token or processing usage, but rather for utilizing the functional IP we've built.
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Note: GitKraken does not intercept or receive any sensitive information as part of this process. We receive basic function telemetry that we use to determine how many GK Credits to utilize for each instance of usage.
-    </div>
-    </div>
-</div>
+
+> **Note:** GitKraken does not intercept or receive any sensitive information as part of this process. We receive basic function telemetry that we use to determine how many GK Credits to utilize for each instance of usage.
 
 ---

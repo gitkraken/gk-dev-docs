@@ -1,6 +1,8 @@
 ---
-title: Connect GitHub, GitLab, Azure Integrations
-description: Step-by-step guide to connecting GitHub, GitLab, Bitbucket, and self-hosted integrations on GitKraken.dev for Launchpad, Insights, Workspaces, and Cloud Patches.
+title: Connect GitHub, GitLab, Bitbucket, and Azure DevOps to GitKraken.dev
+description: "Connect GitHub, GitLab, Bitbucket, Azure DevOps, or a self-hosted provider to GitKraken.dev to use Launchpad, Workspaces, and Cloud Patches."
+post_date: "2024-07-23 20:03:31"
+post_excerpt: "Connect GitHub, GitLab, Bitbucket, Azure DevOps, or a self-hosted provider to GitKraken.dev to use Launchpad, Workspaces, and Cloud Patches."
 product: "GitKraken.dev"
 content_type: "integration"
 audience: "all"
@@ -8,8 +10,26 @@ plan_required: "all"
 integrations: ["GitHub", "GitLab", "Bitbucket", "Azure DevOps"]
 status: "GA"
 last_verified: "2026-03"
+feature: "Integrations"
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
+hosted_variant: cloud
+role_required: [all]
+llms_include: true
+tags: [integrations, github, gitlab, bitbucket, azure-devops, personal-access-token, self-hosted, oauth]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gk-dev-integrations"
+    home_group: "sections"
+    home_order: 10
+    card_icon: "plug-connected"
+    card_color: "purple"
+    card_description: "Connect GitHub, GitLab, Bitbucket, Azure DevOps and self-hosted providers"
+    nav_label: "Connect Integrations"
+    nav_order: 20
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Connect GitHub, GitLab, Bitbucket, Azure DevOps, or a self-hosted provider to GitKraken.dev to use Launchpad, Workspaces, and Cloud Patches."
 ---
 
 <kbd>Last updated: March 2026</kbd>
@@ -57,16 +77,14 @@ To access repositories owned by a GitHub organization, you must request organiza
 
 ## How to Connect an Integration
 
-Go to the <a href="https://gitkraken.dev/settings/integrations?source=help_center&product=gitkraken_dot_dev" target="_blank">Integrations page</a> in GitKraken.dev. See the [Quick Start](#quick-start) above for step-by-step instructions for both cloud and self-hosted providers.
+Go to the <a href="https://gitkraken.dev/settings/integrations?source=help_center&product=gitkraken_dot_dev" target="_blank">Integrations page</a> in GitKraken.dev. See the [Quick Start](#quick-start) for step-by-step instructions for both cloud and self-hosted providers.
 
 <figure>
   <img src="/wp-content/uploads/gkd-integrations-20260317.png" class="center img-bordered help-center-img" alt="Connecting GitHub and GitLab integrations in GitKraken.dev">
   <figcaption style="color:#888;text-align:center">Integration settings page on GitKraken.dev</figcaption>
 </figure>
 
-<div class='callout callout--basic'>
-    <p>To access repositories owned by a GitHub organization, organization approval is required. <a href="https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/" target="_blank">Request organization approval</a>.</p>
-</div>
+> **Note:** To access repositories owned by a GitHub organization, organization approval is required. [Request organization approval](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/).
 
 ***
 

@@ -1,24 +1,45 @@
 ---
-title: Manage GitKraken Organizations | Roles, Users, Teams, SSO
-description: Learn how to manage GitKraken organizations, assign roles, add users, configure teams, and set up SSO.
+title: Manage GitKraken Organizations
+description: "A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO."
+post_date: "2024-07-18 18:29:00"
+post_excerpt: "A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO."
 product: "GitKraken.dev"
-content_type: "admin"
+content_type: "how-to"
 audience: "admin"
 plan_required: "Pro, Advanced, Business, Enterprise"
 role_required: "Owner, Admin"
 status: "GA"
 last_verified: "2026-03"
+feature: "Organization Management"
+git_hosts: [n/a]
+integrations: []
+hosted_variant: cloud
+llms_include: true
+tags: [organization, roles, users, teams, licenses, csv-import, transfer-ownership]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    home_group: "paths"
+    home_order: 20
+    entry_role: "Admin"
+    entry_title: "Run your organization"
+    entry_desc: "Members, teams, SSO and security controls"
+    nav_label: "Organization"
+    nav_order: 20
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "building"
+    card_color: "green"
+    card_description: "Roles, users, teams and organization settings"
+    rank_math_description: "A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO."
 ---
 
 <kbd>Last updated: March 2026</kbd>
 
 Create an organization in GitKraken.dev to manage your team’s access, roles, licenses, and SSO. A GitKraken organization applies across GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. Manage your [subscription](/gk-dev/gk-dev-subscription/) to provision and oversee licenses for all GitKraken products.
 
-<div class='callout callout--warning'>
-    <p>Community users are on a single-user plan and cannot perform any organization management. Pro plans and higher can manage users and roles. Advanced plans and higher can also create and manage teams.</p>
-</div>
+> **Warning:** Community users are on a single-user plan and cannot perform any organization management. Pro plans and higher can manage users and roles. Advanced plans and higher can also create and manage teams.
 
 ***
 

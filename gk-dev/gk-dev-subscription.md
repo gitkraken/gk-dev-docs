@@ -1,15 +1,38 @@
 ---
 title: Manage GitKraken Subscription and Billing
 description: Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices.
+post_date: "2024-07-18 18:29:00"
+post_excerpt: "Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices."
 product: "GitKraken.dev"
-content_type: "admin"
+content_type: "how-to"
 audience: "admin"
 plan_required: "Pro, Advanced, Business, Enterprise"
 role_required: "Owner, Admin, Billing Contact"
 status: "GA"
 last_verified: "2026-04"
+feature: "Subscriptions and Billing"
+git_hosts: [n/a]
+integrations: []
+hosted_variant: cloud
+llms_include: true
+tags: [subscription, billing, purchase, licenses, seats, quotes, invoices, cancel]
 taxonomy:
     category: gk-dev
+custom_fields:
+    nav_category: "gkdev-accounts-and-licenses"
+    home_group: "paths"
+    home_order: 30
+    entry_role: "Billing owner"
+    entry_title: "Manage your subscription"
+    entry_desc: "Plans, seats, trials and resellers"
+    nav_label: "Subscriptions"
+    nav_order: 30
+    nav_parent: "gkdev-accounts-and-licenses"
+    page_type: "content"
+    card_icon: "credit-card"
+    card_color: "blue"
+    card_description: "Purchase, quotes, cancellation, billing and invoices"
+    rank_math_description: "Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices."
 ---
 
 <kbd>Last updated: April 2026</kbd>
@@ -72,9 +95,7 @@ To purchase a subscription for the first time:
 7. Click the **Buy now** button to complete your purchase.
 8. If you added more licenses than there are users to assign them to, you’ll be redirected to the **Add Users** screen.
 
-<div class='callout callout--info'>
-    <p>If you encounter issues while purchasing and have verified your payment method, please <a href="https://www.gitkraken.com/billing-issues">contact us</a> for support.</p>
-</div>
+> **Note:** If you encounter issues while purchasing and have verified your payment method, please [contact us](https://www.gitkraken.com/billing-issues) for support.
 
 ***
 
@@ -120,9 +141,7 @@ You can generate a formal quote for subscription renewals or mid-cycle upgrades 
 
 Quotes are available to **Owners**, **Admins**, **Billing Contacts**, and **Resellers**.
 
-<div class='callout callout--warning'>
-    <p><strong>Self-service quote limitations:</strong> Quotes for more than 10 seats and quotes for mid-cycle plan upgrades cannot be generated through GitKraken.dev. For these requests, please contact our <a href="https://www.gitkraken.com/sales-inquiries">Customer Success team</a> for hands-on assistance.</p>
-</div>
+> **Warning:** **Self-service quote limitations:** Quotes for more than 10 seats and quotes for mid-cycle plan upgrades cannot be generated through GitKraken.dev. For these requests, please contact our [Customer Success team](https://www.gitkraken.com/sales-inquiries) for hands-on assistance.
 
 To create a quote:
 
@@ -156,9 +175,7 @@ To create a quote:
      <figcaption style="color: #888; text-align: center;">Links to your generated quotes are displayed after creation.</figcaption>
    </figure>
 
-<div class='callout callout--info'>
-    <p>Creating a quote does not modify your subscription or trigger a charge. It only generates a quote document for review.</p>
-</div>
+> **Note:** Creating a quote does not modify your subscription or trigger a charge. It only generates a quote document for review.
 
 ### What quotes are generated
 
@@ -184,9 +201,7 @@ Once canceled, your subscription remains active until the end of the current bil
 
 Organizations with a pending cancellation will be labeled as **non-renewing**. Once fully expired, they will appear as **canceled**.
 
-<div class='callout callout--info'>
-    <p>Only the Owner, Admins, and Billing Contacts can cancel subscriptions.</p>
-</div>
+> **Note:** Only the Owner, Admins, and Billing Contacts can cancel subscriptions.
 
 ***
 

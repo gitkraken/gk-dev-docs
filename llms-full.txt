@@ -1,1065 +1,580 @@
 # GitKraken.dev Documentation — Full Content
 
-> GitKraken.dev is the web platform for managing GitKraken licenses, teams, Git integrations, Launchpad, Workspaces, Cloud Patches, Code Suggest, Automations, and Insights. This file contains the full text of all GitKraken.dev documentation pages.
+> GitKraken.dev is the web platform for GitKraken—providing license management, team organization, Git provider integrations, Launchpad (a daily Git dashboard), Workspaces, Cloud Patches, Code Suggest, and Insights (engineering metrics). This documentation covers account setup, subscriptions, SSO, security, automations, and more.
+
+Generated: 2026-12-10
 
 ---
 
 ## GitKraken.dev Support Home
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-home/
+Description: Use GitKraken.dev in your browser to track pull requests and issues in Launchpad, group repos in Workspaces, and review Cloud Patches and code suggestions.
 
-GitKraken.dev is a browser-based Git project management app. From tracking issues and pull requests to organizing repositories with your team, GitKraken.dev helps you stay productive directly from your browser.
+Last updated: March 2026
 
-### Quick Start
+GitKraken.dev is a browser-based Git project management app for tracking pull requests, organizing repositories, and sharing code changes across teams. It works alongside GitKraken Desktop, GitLens, and GitKraken CLI. Launchpad, Workspaces, Cloud Patches, and Code Suggest require a Pro or higher plan.
 
-GitKraken.dev is a browser-based platform for managing pull requests, issues, repositories, and team workflows. Connecting a Git integration is required before using Launchpad, Workspaces, and most features.
+Overview of the GitKraken.dev dashboard
 
-To get started:
+***
 
-1. Sign in at gitkraken.dev using GitHub, GitLab, Bitbucket, Azure DevOps, Google, Microsoft, email, or SSO.
-2. Go to Settings > Integrations and connect at least one Git provider.
-3. Open Launchpad from the left sidebar to see your active pull requests and issues.
-4. Use the Actions column to update status, open branches, merge or close pull requests, or create code suggestions.
-5. Apply filters to scope Launchpad to assigned, created, or mentioned items.
-6. Create a Workspace to group repositories for your team.
+## Quick Start
 
-Cloud Patches and Code Suggest require Pro or higher.
+To begin using GitKraken.dev, connect a Git provider integration and use Launchpad to track pull requests and issues across repositories.
 
-### Launchpad: Your Daily Git Dashboard
+1. Go to [gitkraken.dev](https://gitkraken.dev) and sign in with your GitKraken account.
+2. Navigate to **Settings > Integrations** and connect a Git provider: GitHub, GitLab, Bitbucket, or Azure DevOps. Self-hosted providers require a Personal Access Token (PAT).
+3. Open **Launchpad** from the left sidebar. Launchpad aggregates pull requests and issues from connected providers in real time.
+4. Use the actions column to open branches in GitKraken Desktop or VS Code, merge or close pull requests, and access code suggestions.
+5. Filter by service, status (assigned, created, or mentioned), or Workspace to narrow the view.
+6. To organize repositories for a team, select **Workspaces** and create a new Workspace linked to your provider.
+
+Cloud Patches and Code Suggest require a Pro or higher plan. For Azure DevOps, enable **Third-party application access via OAuth** in your Azure Organization Settings before connecting.
+
+***
+
+## Feature overview
+
+| Feature | Plan Required | Available In | Purpose |
+|---|---|---|---|
+| Launchpad | Pro or higher | GitKraken.dev, GitKraken Desktop, GitLens | Real-time PR and issue triage across repos |
+| Workspaces | Pro or higher | GitKraken.dev, GitKraken Desktop, GitLens, GitKraken CLI | Group repositories by team or project |
+| Cloud Patches | Pro or higher | GitKraken Desktop, GitLens, GitKraken CLI | Share uncommitted changes without creating a PR |
+| Code Suggest | Pro or higher | GitKraken.dev, GitKraken Desktop, GitLens | Suggest code edits across entire files in a PR |
+
+> **Use Launchpad** for daily triage: reviewing, merging, and managing pull requests and issues across all connected providers.
+> **Use Workspaces** to organize repositories into team- or project-scoped groups that persist across GitKraken tools.
+> **Use Cloud Patches** to share work-in-progress changes with teammates before committing or opening a pull request.
+> **Use Code Suggest** to propose code edits across a full codebase (not just changed lines) directly within a pull request.
+
+***
+
+## Launchpad: Your Daily Git Dashboard
 
 The Launchpad offers a real-time summary of pull requests and issues based on your filters, helping you take action faster without context-switching.
 
-Connect an integration to begin. This feature is only available on Pro or higher plans.
+Connect an [integration](/gk-dev/gk-dev-integrations/) to begin.
 
-#### Take Quick Actions from Launchpad
+> **Warning:** This feature is only available on Pro or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
-Use the actions column to update fields, open branches in GitKraken Desktop or VS Code, merge or close pull requests, and open code suggestions.
+### Take Quick Actions from Launchpad
 
-#### Refine Results with Filters
+Use the actions column to update fields, open branches in GitKraken Desktop or VS Code, merge or close pull requests, and open [code suggestions](/gk-dev/gk-dev-home/#code-suggest-pro).
 
-Filter the Launchpad by services, statuses (assigned/created/mentioned), or workspaces.
+Quick actions available for pull requests and issues
+
+### Refine Results with Filters
+
+Filter the Launchpad by services, statuses (assigned/created/mentioned), or [workspaces](/gk-dev/gk-dev-home/#workspaces).
+
+Use filters to narrow down visible tasks
 
 Pin items for priority or snooze them to hide under the SNOOZED section. Return to the SNOOZED section to unsnooze.
 
-### Cloud Patches (PRO)
+Pin or snooze tasks for focused attention
 
-Cloud Patches let you securely store and share Git patches without a pull request. Create them using GitKraken Desktop, GitLens, or the GitKraken CLI. Store them on GitKraken servers or your own AWS S3 bucket.
+***
 
-This feature is only available on Pro or higher plans.
+## Cloud Patches `Pro`
 
-#### Create and Share Cloud Patches
+Cloud Patches let you securely store and share Git patches without a pull request. Create them using GitKraken Desktop, GitLens, or the GitKraken CLI. Store them on GitKraken servers or your own [AWS S3 bucket](/gk-dev/gk-dev-security-controls/#self-hosted).
 
-Initiate patches from GitKraken Desktop, GitLens, or GitKraken CLI. Manage shared Cloud Patches from gitkraken.dev.
+> **Warning:** This feature is only available on Pro or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
-#### Apply and Review Patches
+### Create and Share Cloud Patches
 
-Select "Open" to view patch contents. Open patches in GitKraken Desktop or GitLens to apply them.
+Initiate patches from [GitKraken Desktop](/gitkraken-client/experimental-features/#cloud-patches), [GitLens](/gitlens/gl-features-pull-requests-and-collaboration/#cloud-patches-preview), or [GitKraken CLI](/cli/cli-home/#cloud-patches). Manage shared Cloud Patches from gitkraken.dev.
 
-### Workspaces: Organize Projects by Team
+View and manage shared Cloud Patches
+
+### Apply and Review Patches
+
+Select `Open` to view patch contents. Open patches in GitKraken Desktop or GitLens to apply them.
+
+Review patch details before applying
+
+***
+
+## Workspaces: Organize Projects by Team
 
 Use Workspaces to group repositories for teams or organizations using GitKraken.dev, GitKraken Desktop, GitLens, or GitKraken CLI.
 
-#### Set Up a New Workspace
+Group repositories under shared Workspaces
 
-Connect a service integration, select "Create Workspace", name it, choose a provider, and set sharing preferences.
+### Set Up a New Workspace
 
-#### Use Workspaces Across Tools
+Connect a [service integration](/gk-dev/gk-dev-integrations/), select `Create Workspace`, name it, choose a provider, and set sharing preferences.
 
-Click "Open Launchpad" to focus on that Workspace's repositories. Perform Git actions in your preferred GitKraken tool.
+Customize your Workspace with settings and visuals
 
-#### Azure Configuration for Workspaces & Insights
+### Use Workspaces Across Tools
 
-To use Workspaces or Insights with Azure DevOps, enable "Third-party application access via OAuth" in Azure's Organization Settings.
+Click `Open Launchpad` to focus on that Workspace’s repositories. Perform Git actions in your preferred GitKraken tool.
 
-### Code Suggest (PRO)
+Work across repositories from a single Workspace
+
+### Azure Configuration for Workspaces & Insights
+
+To use Workspaces or [Insights](/gk-dev/gk-dev-insights) with Azure DevOps, enable `Third-party application access via OAuth` in Azure’s Organization Settings. [Learn more from Microsoft](https://learn.microsoft.com/en-us/azure/devops/organizations/accounts/change-application-access-policies?view=azure-devops).
+
+***
+
+## Code Suggest `Pro`
 
 Suggest code edits across your codebase—not just changed lines—using GitKraken.dev, GitLens, or GitKraken Desktop. Suggestions appear in the pull request for review.
 
-This feature is only available on Pro or higher plans.
+Post suggested edits across your project
 
-#### Working with Code Suggestions
+> **Warning:** This feature is only available on Pro or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
-Create suggestions in GitKraken Desktop or GitLens. Once submitted, the pull request includes a comment with links to open the suggestion in GitKraken.dev or on your machine. Select "Code Suggestion for #PR" to open in GitKraken.dev and review the changes. Accepting adds a commit to the remote branch.
+### Working with Code Suggestions
 
----
+Create suggestions in [GitKraken Desktop](/gitkraken-client/pull-requests/#review-code-and-suggest-changes) or [GitLens](/gitlens/gl-features-pull-requests-and-collaboration/#code-suggest).
 
-## Manage Your GitKraken Account
+Once submitted, the pull request includes a comment with links to open the suggestion in GitKraken.dev or on your machine.
 
-URL: https://help.gitkraken.com/gk-dev/gk-dev-account/
+Choose where to review code suggestions
 
-Your GitKraken account provides access to all GitKraken products and services, including GitKraken Desktop, GitLens, CLI, and GitKraken.dev. Use it to manage your identity, license, and preferences in one place.
+Select _Code Suggestion for #PR_ to open in GitKraken.dev and review the changes. Accepting adds a commit to the remote branch.
 
-Note: Your GitKraken account is not compatible with Git Integration for Jira. We recommend using a single GitKraken account for yourself. Avoid creating duplicate accounts or sharing your account with others.
+Review and accept code suggestions in GitKraken.dev
 
-### Quick Start
+***
 
-1. Go to gitkraken.dev and select a login method: GitHub, GitLab, Bitbucket, Azure DevOps, Google, Microsoft, email, or SSO.
-2. If using email, verify your address via the confirmation link sent to your inbox.
-3. After signing in, click your avatar in the top right to access account settings: display name, avatar, licenses, email preferences, billing, and AI usage.
-4. To update your avatar, navigate to account settings and follow the link to Gravatar. GitKraken uses Gravatar for profile images.
-5. To review your weekly AI credit consumption, go to gitkraken.dev/account#ai-usage.
-6. To delete your account, go to Settings > Account Settings > Delete Account. This action is GDPR-compliant and cannot be undone.
+## Next Steps
 
-A single GitKraken account applies across all GitKraken products. Licenses are email-based and tied to one account per person.
-
-### Sign in or create an account
-
-Go to gitkraken.dev and choose one of the supported login options:
-
-**Git providers:**
-- GitHub
-- GitLab
-- Bitbucket
-- Azure DevOps
-
-**Other options:**
-- Google
-- Microsoft
-- Email + password
-- Single Sign-On (SSO)
-
-Each login method is tied to your primary email address. If you sign up with email, you'll need to verify it via a confirmation link.
-
-### Personalize your account
-
-Click your avatar in the top right to:
-- Change your display name or avatar
-- Manage your GitKraken licenses
-- Configure email settings
-- View your plan and billing information
-
-GitKraken uses Gravatar to manage profile avatars. To change your avatar, select your profile image and follow the link to Gravatar. Updates may take several hours to appear.
-
-### View your AI usage
-
-Track how many AI credits you've consumed this week and which GitKraken AI features consumed them. Navigate to gitkraken.dev/account#ai-usage, or click your avatar and select AI usage.
-
-The page shows usage for your account in the organization currently selected in GitKraken.dev. To view usage against a different organization, switch organizations using the top-left dropdown.
-
-The page is divided into three sections:
-
-- **AI usage details** — Your personal weekly credit consumption (for example, 35.4k/4000k credits this week). If you are approaching your limit, click "Upgrade your plan" to increase your allotment. If your organization needs more credits beyond its plan, additional credits can be purchased as credit add-ons (see the AI Credits FAQ).
-- **Organization usage** — Aggregate AI usage for the selected organization and the date the organization's allotment resets (shown in UTC).
-- **Usage breakdown** — The GitKraken AI actions that have consumed credits this period (for example, Commit Message or Explain Changes), the share of total usage each represents, and — via the "?" tooltip — the exact token count consumed by that action. Click "See all AI actions" to view the full list.
-
-AI credits are consumed based on the amount of content sent to the AI provider. Larger diffs, longer prompts, and repeated requests on the same input all increase token consumption.
-
-### Delete your account
-
-To permanently delete your account:
-
-1. Go to Settings > Account Settings
-2. Click "Delete Account"
-3. Confirm the deletion in the prompt
-
-Note: If you are part of a GitKraken organization and not an admin, you'll need an admin to remove your account before proceeding.
-
-GitKraken is GDPR-compliant and this action cannot be undone. This action will revoke access to all GitKraken products and services linked to your account.
+Explore more GitKraken.dev documentation:
+- [Integrations](/gk-dev/gk-dev-integrations/)
+- [Organization Management](/gk-dev/gk-dev-organization/)
+- [Security Controls](/gk-dev/gk-dev-security-controls/)
+- [Insights](/gk-dev/gk-dev-insights/)
 
 ---
 
-## GitKraken Trials
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-trials/
-
-### Trial options
-
-GitKraken offers two types of trials:
-- **14-day trial:** Try GitKraken Pro features on your own.
-- **Business trial (30 days):** Invite your team and try the full GitKraken platform.
-
-To compare features, visit the GitKraken pricing page.
-
-### Start a 14-day trial
-
-Both GitKraken Desktop and GitLens offer a 14-day trial. You can start a trial by logging into the respective app with your GitKraken account for the first time.
-
-Each trial is independent, and so starting a trial in one product does not activate it for the other.
-
-### Start a Business trial
-
-1. Visit gitkraken.dev
-2. Log in using your GitKraken account
-3. Navigate to Users
-4. Add one or more users
-5. Once users are added, the organization-wide trial begins
-
-Business trials include:
-- 30 days of full access
-- Support for multiple users and license management
-- SSO setup and workspace configuration
-
-Each user can only join one Business trial. Owners can't start another Business trial after the first one ends.
-
----
-
-## Connect GitHub, GitLab, Azure Integrations
+## Connect GitHub, GitLab, Bitbucket, and Azure DevOps to GitKraken.dev
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-integrations/
+Description: Connect GitHub, GitLab, Bitbucket, Azure DevOps, or a self-hosted provider to GitKraken.dev to use Launchpad, Workspaces, and Cloud Patches.
 
-Connect integrations on GitKraken.dev to use features like Launchpad, Workspaces, and Cloud Patches. Supported integrations include GitHub, GitLab, Bitbucket, Azure DevOps, and self-hosted options.
+Last updated: March 2026
 
-### Quick Start
+Connect integrations on GitKraken.dev to use features like Launchpad, Workspaces, and Cloud Patches. Supported integrations include GitHub, GitLab, Bitbucket, Azure DevOps, and self-hosted options. Connecting an integration is available on all plans and does not require an admin role.
+
+***
+
+## Quick Start
 
 **For cloud providers (GitHub, GitLab.com, Bitbucket.org, Azure DevOps):**
-1. Go to gitkraken.dev/settings/integrations.
-2. Under "Add Integration", select your provider.
+
+1. Go to [gitkraken.dev/settings/integrations](https://gitkraken.dev/settings/integrations?source=help_center&product=gitkraken_dot_dev).
+2. Under **Add Integration**, select your provider.
 3. Authenticate with your provider account and approve access when prompted.
 
 **For self-hosted or server-based providers (e.g., GitHub Enterprise):**
-1. Under "Add Integration", select your self-hosted service.
-2. Enter the Host Domain.
-3. Click "Generate a token on {service}" to open a pre-filled Personal Access Token (PAT) creation page on your provider.
-4. Create the PAT, paste it into GitKraken.dev, and click "Connect".
 
-To access repositories owned by a GitHub organization, you must request organization approval from GitHub after connecting.
+1. Under **Add Integration**, select your self-hosted service.
+2. Enter the **Host Domain**.
+3. Click **Generate a token on {service}** to open a pre-filled Personal Access Token (PAT) creation page on your provider.
+4. Create the PAT, paste it into GitKraken.dev, and click **Connect**.
 
-### How to Connect an Integration
+To access repositories owned by a GitHub organization, you must request organization approval from GitHub after connecting. Once connected, open Launchpad or create a Workspace to begin working with your repositories.
 
-Go to the Integrations page in GitKraken.dev and follow the instructions based on the type of integration.
+***
 
-#### 1. Cloud-Based Integrations (GitHub, GitLab.com, Bitbucket.org, Azure DevOps)
+## Supported integrations
 
-1. Under "Add Integration", select your service.
-2. Log into your account.
-3. Approve access when prompted to authorize GitKraken.
+| Provider | Type | Auth Method | PAT Required |
+|---|---|---|---|
+| GitHub | Cloud | OAuth | No |
+| GitLab.com | Cloud | OAuth | No |
+| Bitbucket.org | Cloud | OAuth | No |
+| Azure DevOps | Cloud | OAuth | No |
+| GitHub Enterprise | Self-hosted | Personal Access Token | Yes |
+| GitLab Self-Managed | Self-hosted | Personal Access Token | Yes |
+| Bitbucket Data Center | Self-hosted | Personal Access Token | Yes |
+| Azure DevOps Server | Self-hosted | Personal Access Token | Yes |
 
-#### 2. Self-Hosted or Server-Based Integrations
+> **Use a cloud integration** when your repositories are hosted on the provider's cloud service (e.g., github.com, gitlab.com).
+> **Use a self-hosted integration** when your organization runs its own server instance (e.g., GitHub Enterprise Server behind a firewall). Self-hosted integrations require an Advanced or higher plan.
 
-1. Under "Add Integration", select your self-hosted service (e.g., GitHub Enterprise).
-2. Enter the Host Domain.
-3. Click "Generate a token on {service}". This opens a pre-filled Personal Access Token (PAT) creation page.
-4. Create the PAT.
-5. Paste the token into GitKraken.
-6. Click "Connect".
+***
 
-Note: To access repositories owned by a GitHub organization, organization approval is required.
+## How to Connect an Integration
 
-### What's Next?
+Go to the [Integrations page](https://gitkraken.dev/settings/integrations?source=help_center&product=gitkraken_dot_dev) in GitKraken.dev. See the [Quick Start](#quick-start) for step-by-step instructions for both cloud and self-hosted providers.
+
+Integration settings page on GitKraken.dev
+
+> **Note:** To access repositories owned by a GitHub organization, organization approval is required. [Request organization approval](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/).
+
+***
+
+## What’s Next?
 
 Once connected, you can:
-- Use Launchpad to track PRs and issues.
-- Organize repos into Workspaces.
-- Share Cloud Patches.
-
----
-
-## Manage GitKraken Subscription and Billing
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-subscription/
-
-Subscriptions in GitKraken Dev are tied directly to an organization, even if there is only one user.
-
-All members of an organization share the same subscription, and each active member requires a license. Some roles do not consume a license.
-
-### Quick Start
-
-To purchase a new subscription:
-1. Go to gitkraken.dev and sign in.
-2. Select your organization in the left panel and click "Purchase Subscription".
-3. Set the number of user seats and select a plan tier: Pro, Teams, or Enterprise.
-4. Enter your organization name, contact details, and payment information, then click "Buy now".
-
-After purchase, navigate to gitkraken.dev/users to assign licenses to organization members.
-
-To add seats to an existing subscription, navigate to "Subscription" and click "Add Seats". The additional cost is prorated against your current billing cycle. Only Owners, Admins, and Billing Contacts can purchase or modify subscriptions.
-
-### How to purchase
-
-To purchase a subscription for the first time:
-
-1. Visit gitkraken.dev.
-2. Log in with your GitKraken account or create one.
-3. Select your organization in the left panel, then click "Purchase Subscription". You'll need a role with billing permissions.
-4. Set the number of user seats. Choose the subscription tier that best fits your organization (Pro, Teams, or Enterprise).
-5. Enter your organization name, first and last name, and your country or region. If you have a promo code, click "Have a promo code?" to enter it. Click "Payment details" to continue.
-6. Select a payment method and complete the billing information. Then click "Review your order".
-7. Click the "Buy now" button to complete your purchase.
-8. If you added more licenses than there are users to assign them to, you'll be redirected to the "Add Users" screen.
-
-### Purchase additional licenses
-
-To purchase additional licenses, you must be an Admin, Owner, or Billing Contact for your organization.
-
-1. Navigate to gitkraken.dev/subscription.
-2. Click "Add Seats".
-3. Enter the number of licenses to add. A price preview updates automatically. The amount is prorated based on your renewal date.
-4. Click "Purchase" to complete the transaction.
-5. After purchase, go to gitkraken.dev/users to assign licenses to users.
-
-### Cancel
-
-You can cancel your subscription at any time:
-
-1. Log in to gitkraken.dev
-2. Select your organization
-3. Go to "Subscription" in the left panel
-4. Click "Cancel" and follow the prompts to confirm cancellation
-
-Once canceled, your subscription remains active until the end of the current billing period. After that, all members will lose access to the subscription.
-
-Organizations with a pending cancellation will be labeled as non-renewing. Once fully expired, they will appear as canceled.
-
-Only the Owner, Admins, and Billing Contacts can cancel subscriptions.
-
-### Reactivation
-
-You can reactivate a canceled subscription anytime:
-
-1. Log in to gitkraken.dev
-2. Select your organization
-3. Go to "Subscription" in the left panel
-4. Click "Keep GitKraken"
-
-### Edit billing
-
-To update your billing method:
-
-1. Visit gitkraken.dev
-2. Select your organization
-3. Go to "Subscription" in the left panel
-4. Click "Update" to modify or switch payment methods
-
-### How to create a quote
-
-You can generate a formal quote for subscription renewals or mid-cycle upgrades (such as adding seats or changing plans) directly from the Edit Plan page.
-
-Quotes are available to Owners, Admins, Billing Contacts, and Resellers.
-
-1. Navigate to gitkraken.dev/subscription/edit.
-2. Configure the desired changes — select a plan tier and adjust the number of seats. The page will display a "Total due" (the immediate prorated charge) and a "Renewal preview" (the cost at your next renewal).
-3. Click "Create quote" at the bottom-left of the Edit Plan page.
-4. Confirm the quote request in the dialog that appears.
-5. Once ready, buttons will appear to access each quote — for example, "View Renewal Quote" and "View Prorated Charges Quote". Click a button to open the quote page where you can review, download, or print it.
-
-Creating a quote does not modify your subscription or trigger a charge. It only generates a quote document for review.
-
-**What quotes are generated:**
-- Renewal quote — Always generated. Shows the cost of your subscription at the next renewal date with the selected plan and seat count.
-- Prorated charges quote — Additionally generated when the changes include a mid-cycle upgrade (such as adding seats or upgrading to a higher plan tier). Shows the immediate prorated amount due for the remainder of the current billing cycle.
-
-Each quote document includes the organization name, plan, number of seats, unit price, total cost, renewal period (start and end dates), purchase terms, and a 30-day expiration date.
-
-### Billing history
-
-View your billing history from gitkraken.dev/subscription/history or by navigating to Subscription > View Billing History.
-
-You can select "Download PDF" to retrieve past invoices. The Owner and Billing Contacts will also receive an invoice email at the end of each billing cycle.
-
----
-
-## GitKraken Accounts and Licenses FAQ
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-faq/
-
-### GitKraken automatically put me in a trial. Is there a way to use the app without the trial?
-
-All new GitKraken accounts automatically begin a 14-day trial of all paid features. If you plan to use the free version, simply let the trial expire—GitKraken will revert to the free plan.
-
-### I just subscribed but I still see FREE in the lower right corner.
-
-Make sure you're logged in with the same email address tied to your paid subscription.
-
-### Can I transfer account ownership?
-
-Yes. If you're the Owner of a Paid subscription, you can transfer ownership to another user from gitkraken.dev/settings/organization.
-
-### How do I transfer ownership if I only have a single license?
-
-First, add the new user as a Billing Contact—this doesn't consume a license. Then transfer ownership.
-
-### Do I need a license to manage users?
-
-Licensed Owner or Admin users can manage others. An unlicensed Billing Contact can view, add, or remove general users. The User role does not have permissions to edit users.
-
-### Can I pay using a Purchase Order?
-
-For GitKraken Pro and Teams, we accept only credit card payments. Purchase orders are accepted for GitKraken On-Premise or On-Premise Serverless.
-
-### When are invoices sent?
-
-Invoice copies are emailed immediately to the purchaser (Owner or Billing Contact) from accounting@gitkraken.com. You can also download them from your Billing History.
-
-### I'm a single-user. What should I enter in the Organization/Company field?
-
-Use a value of your choice—common options include "Personal" or "Self".
-
-### Where is my license key?
-
-Your license is email-based. There is no key. All licenses are managed at gitkraken.dev. Any added users receive an activation email.
-
-### Can I use GitKraken Pro on multiple computers?
-
-Yes! Your license is tied to your email address, not to a specific device.
-
-### What happens when my subscription expires?
-
-Your GitKraken Desktop will revert to the free version. You won't lose any data, but private repos will be inaccessible, and you'll have access to only one profile.
-
-### I need my credit card info removed after purchase.
-
-Please contact our accounting team. Most requests are completed within one business day.
-
-### I've consumed all my weekly tokens in 1 commit message generation, why?
-
-AI credits are consumed based on the size of the content sent to the AI provider, not the number of actions you take. A single commit message generation against a large diff — many modified files, or very large files — can consume a significant portion of your weekly allotment in one request.
-
-To reduce consumption:
-- Generate commit messages on smaller, more focused changesets.
-- Avoid re-running generation on the same diff; each attempt counts against your allotment.
-- If you regularly work on large changesets, upgrade your plan to increase your weekly credit allotment.
-
-You can review your remaining credits, the per-feature breakdown, and the reset date at gitkraken.dev/account#ai-usage.
-
----
-
-## GitKraken AI Credits FAQ
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-ai-credits-faq/
-
-### Why are we switching from tokens to credits?
-
-Credits are a single, customer-facing unit that reflects the value of the work performed. Tokens were a technical artifact that forced customers to think in model internals to predict cost. With newer AI features that vary widely in compute (agent runs, long-running operations), a credit-based view is both simpler to understand and more accurately tied to what we deliver.
-
-### What exactly is a credit?
-
-A credit is a unit of work. Its size depends on the model used, the length of the request, the complexity of the operation, and how much context the feature pulled in.
-
-### How many credits equal one old token?
-
-There is no fixed conversion. The relationship between tokens and credits depends on several factors that change by request — model, length, operation type, context size. Any single number would be misleading.
-
-### Is there a formula for how many credits an action uses?
-
-No single formula applies. The credits an action uses depend on the model, the type of operation, and the context size, and GitKraken adjusts these rates as models and features change. To see what you have used, open [AI usage](https://gitkraken.dev/account#ai-usage) in GitKraken.dev.
-
-### Will my usage change month-to-month?
-
-Yes, more visibly than before. Credits track usage, and usage varies. You'll see your credit consumption move with how you use AI features, and the type of usage.
-
-### What models are being used?
-
-We route different operations to different models based on what's best suited to the task.
-
-### What is an individual AI credit limit?
-
-This is the AI credit limit used for user-specific AI actions, like composing commits, explaining changes, and other AI functions generally used by individual users.
-
-### What is an Organization AI credit limit?
-
-This is the AI credit limit used for non-user-specific AI actions, like automations. In some cases, this limit may be used to cover user actions by users that have exhausted their personal credit limit.
-
-### What if I run out of AI credits mid-cycle?
-
-If your personal credit limit runs out before your next refresh, GitKraken will start pulling from the organization's overall available credit limit. If that limit is exhausted, then additional credits can be purchased by your organization as credit add-ons.
-
-### What are credit add-ons?
-
-Credit add-ons are additional AI credits your organization can purchase on top of its plan allotment. They're useful when your team consistently reaches its credit limit before the next refresh. Add-on credits are pooled into the organization's overall available credit limit and are drawn on once the plan's included credits are exhausted. Add-on credits can only be purchased by Owners, Admins, or Billing Contacts.
-
-### Will the credit cost of a given action change later?
-
-Yes, the cost of specific operations may be adjusted as the underlying models and features evolve.
-
-### How much do credits cost?
-
-For a breakdown of pricing for credits, please see our Pricing page (gitkraken.com/pricing) for details.
-
-### Why do features cost credits in addition to the AI model?
-
-Some AI features have an additional cost beyond the AI cost, reflecting the value added by the feature's functionality.
-
----
-
-## GitKraken Student Pack
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-student-pack/
-
-GitKraken offers a free Student Pack for students to use GitKraken Desktop, GitLens, CLI, and GitKraken.dev.
-
-This plan is a 6-month free trial of PRO features for students who are verified on GitHub Student Developer Pack. After the 6-month free trial, you can upgrade to a PRO subscription at a discounted rate.
-
-The 6-month free trial starts from the original Student account creation date.
-
-### Quick Start
-
-To activate the Student Pack:
-1. Verify student status through the GitHub Student Developer Pack at education.github.com/pack.
-2. Go to gitkraken.dev and create an account using the GitHub sign-in option. Other sign-in methods will not sync the student license.
-3. Navigate to gitkraken.dev/student and click "Start trial".
-4. Confirm activation at gitkraken.dev/subscription. The subscription page should show an active Student trial.
-
-The 6-month trial starts from the original account creation date and cannot be restarted by deleting and recreating the account. When the trial is close to expiring, a notification appears in the app and is sent to your registered email. Upgrade to Pro at a discounted rate from gitkraken.dev/student.
-
-### What is in the GitKraken Student Pack
-
-- GitKraken Desktop
-- GitLens
-- GitKraken CLI
-- GitKraken.dev
-
-### How to get the Student Pack
-
-1. You need to be a student with a valid student email address and a verified GitHub Student Developer Pack.
-2. Create a new account on GitKraken using your GitHub account.
-3. Navigate to gitkraken.dev/student and click the 'Start trial' button.
-4. Navigate to your Subscription page in GitKraken.dev to verify that you have a Student trial active.
-5. Sign into all GitKraken products with your GitHub account with premium features applied.
-
-You must create the account using the GitHub account creation method to synchronize the Student Pack license. Deleting and recreating your GitKraken account will not restart the trial period.
-
-### How to upgrade to a PRO subscription
-
-When the 6-month free trial is about to end, you will be notified both in the app and in the email you used to sign up. You can upgrade to a PRO subscription at a discounted rate following the instructions in the email.
-
----
-
-## GitKraken Reseller Guide
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-reseller/
-
-This guide is for third-party resellers who purchase and manage GitKraken subscriptions on behalf of customer organizations. Resellers have a dedicated Reseller role that provides access to subscription management for the organizations they manage, including billing, payment methods, and plan changes.
-
-### Quick Start
-
-To get started as a reseller:
-1. Visit gitkraken.dev/reseller and register or sign in using your reseller email address. Your account will automatically be associated with the customer organizations linked to your email.
-2. Use the organization selector in the top-left to navigate to a customer organization.
-3. Go to "Subscription" to manage billing, payment methods, and plan changes for that organization.
-
-To purchase a new organization subscription, go to gitkraken.dev/purchase, set the seat count, enter the customer's organization name, and provide your payment details. After purchase, add the customer as a Billing Contact under "Users", then transfer ownership under Settings > Organization. The customer receives an activation link valid for 7 days.
-
-### How to register as a reseller
-
-Visit gitkraken.dev/reseller to access the dedicated reseller registration and sign-in flow. Register or sign in using your reseller email address. Your account will automatically be associated with the customer organizations linked to your email. Once signed in, use the organization selector in the top-left to navigate between customer organizations.
-
-As a reseller, your view within each customer organization is simplified — you will only have access to the Subscription management page, where you can manage billing, payment methods, and plan changes.
-
-If your email is not yet associated with any customer organizations, contact the Customer Success team to get set up.
-
-### New Organization Purchases
-
-#### 1. Create an Account or Sign In
-
-Go to gitkraken.dev and create a GitKraken account using your reseller email address.
-- Use the email method (not social sign-in options).
-- Do not input end-user details. Register using your own email.
-- Verify your email address via the link sent to your inbox.
-
-#### 2. Purchase
-
-Go to "Purchase Subscription", choose the subscription type, set the number of seats, and enter payment details.
-
-To create a new organization for a different customer, visit gitkraken.dev/purchase.
-
-- **Seats:** Number of licenses for the customer
-- **Organization Name:** Name of the customer's organization
-- **Payment Info:** Enter reseller billing information
-
-We accept card, PayPal, ACH, and Google Pay. Invoicing is available for large GitKraken Enterprise orders.
-
-#### 3. Transfer Ownership to the Customer
-
-1. Go to Users
-2. Add the customer as a Billing Contact
-3. Go to Settings > Organization and transfer ownership
-
-If the customer hasn't verified their email, they'll receive an activation link. They have 7 days to accept.
-
-### How to add licenses to an existing organization
-
-1. Log into gitkraken.dev
-2. Select the customer's organization from the top-left dropdown
-3. Go to the "Subscriptions" tab
-4. Update billing info if needed
-5. Click "Edit Plan"
-6. Increase the total user count
-7. Click "Save." The additional licenses will be active immediately.
-
-License costs are prorated against the original billing cycle.
-
-### Reseller subscription management
-
-When you navigate to a customer organization as a reseller, the Subscription page provides access to manage billing information, payment methods, and subscription changes. Billing and payment method updates apply to your reseller account and are shared across the organizations you manage. Subscription changes (such as plan tier or seat count) apply to the specific customer organization and are billed to your reseller account.
-
-- **Update billing information** — From the Subscription page, click "Update" next to your billing information to update your billing address.
-- **Update payment method** — Click "Update" next to your payment method to change the card or payment method on file.
-- **Delete payment method** — Click "Delete" next to the payment method to remove it. This action cannot be undone and may affect your subscription.
-- **Edit subscription** — Click "Edit Plan" to change the plan tier or adjust the number of seats. The Edit Plan page shows a Renewal preview with the updated cost. Click "Save" to apply changes, or use "Create quote" to generate a formal quote before committing.
-
-### What organization members see
-
-When an organization is managed by a reseller, members with the Owner, Admin, or Billing Contact role will see a simplified Subscription page. Billing information, payment methods, and subscription changes are not available to organization members — these are managed exclusively by the reseller. Actions that would result in a charge, such as adding members beyond the subscription seat count, are also restricted.
-
-### Quotes
-
-You can generate formal quotes for renewals and mid-cycle upgrades (such as adding seats or changing plans) directly from the Edit Plan page. See the "How to create a quote" section in the Subscription and Billing documentation for step-by-step instructions.
-
----
-
-## Manage GitKraken Organizations
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-organization/
-
-Create an organization in GitKraken.dev to manage your team's access, roles, licenses, and SSO. Centralize your GitKraken subscription to simplify provisioning and oversight across all GitKraken products.
-
-Community users are on a single-user plan and cannot perform any organization management. Pro plans and higher can manage users, roles, teams, and settings.
-
-### Quick Start
-
-To set up an organization and add users:
-1. Sign in at gitkraken.dev and select your organization from the top-left dropdown.
-2. Navigate to "Users" and click "Add Users".
-3. Enter one or more email addresses and assign a role: Owner, Admin, User, Lead, or Billing Contact.
-4. Click "Add" to send activation emails. Owner, Admin, User, and Lead roles each consume a license. Billing Contact does not.
-5. To organize members into groups, go to the "Teams" tab and create a team.
-
-To import multiple users at once, use Add Users > Import via CSV with columns for Email, Username, Role, and optionally Teams. Pro plans and higher are required for user, role, and team management.
-
-### Roles
-
-Roles determine what permissions a member has within your organization. There are five roles available:
-
-- **Owner** – Each organization has one owner by default. Full administrative and billing permissions. Consumes a license.
-- **Admin** – Full administrative and billing permissions. Consumes a license. Admins cannot change or remove the owner.
-- **User** – Can manage teams but no other administrative permissions. Consumes a license.
-- **Lead** – Has access to GitKraken Insights and can manage teams but no other administrative permissions. Consumes a license.
-- **Billing Contact** – Manages billing-related settings and receives invoices. Does not consume a license.
-
-**Permissions by Role:**
-
-| Permission | Owner | Admin | Lead | User | Billing Contact |
-|---|---|---|---|---|---|
-| Licensed to use paid GitKraken features | ✅ | ✅ | ✅ | ✅ | |
-| Add, edit, and remove users | ✅ | ✅ | | | ✅ |
-| Create and manage teams | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Manage billing and purchase licenses | ✅ | ✅ | | | ✅ |
-| Transfer ownership of the organization | ✅ | | | | |
-| Connect data sources to GitKraken Insights | ✅ | ✅ | | | |
-| Access and manage GitKraken Insights | ✅ | ✅ | ✅ | | |
-| Assign and manage Insights licenses | ✅ | ✅ | ✅ | | |
-
-### Add users
-
-To add someone to your organization, go to gitkraken.dev, open the organization dropdown in the top left, select "Users", then click "Add Users".
-
-You can enter multiple email addresses and select the role to assign to all users.
-
-Only members with a role that includes user management permissions can invite others. Adding a user consumes a license from your subscription.
-
-### Inviting users to your organization
-
-As a User, you can invite others to your organization. These invitations must be reviewed and approved by an Owner, Admin, or Billing Contact.
-
-To invite someone:
-1. Go to gitkraken.dev
-2. Select your organization from the top-left dropdown
-3. Navigate to Users > Invite Users
-4. Enter the email address(es) of the person you want to invite
-
-Once submitted, Owners, Admins, or Billing Contacts will receive an email notification.
-
-### Reallocate licenses
-
-Owners, Admins, and Billing Contacts can remove existing users to free up licenses, then add new users in their place.
-
-Note: Billing Contacts cannot remove or edit Owner or Admin users.
-
-To reallocate a license:
-1. Navigate to "Users"
-2. Click "Remove" next to the user you want to remove
-3. Invite or add a new user to use the available license
-
-### Import and export users
-
-To import multiple users via CSV, click "Add Users", then choose "Import via CSV". Your file should include these columns: Email, Username, Role, and optionally Teams.
-
-**Example CSV for user import:**
-```
-Email,Username,Role,Teams
-john.doe@example.com,johndoe,user,Frontend Team;Design Team
-jane.smith@example.com,janesmith,admin,Backend Team
-```
-
-To export your current user list to CSV, click "Export via CSV".
-
-### Teams
-
-Teams help you organize members within your GitKraken organization. Teams can also create Shared Workspaces.
-
-Any member can create a team from the Teams tab in your organization at gitkraken.dev.
-
-**Team Import CSV Format:**
-```
-Team,Emails
-Frontend Team,bob@example.com;john@example.com
-Backend Team,jane@example.com
-```
-
-### Organization Settings
-
-Access your settings at gitkraken.dev/settings/organization. From here, you can view subscription details and update: organization name, ownership, SSO setup, and organization membership.
-
-### Transfer ownership
-
-If you're the owner of an organization and want to assign ownership to someone else:
-1. Make sure the new owner is already added to the organization
-2. Go to Settings > Transfer ownership
-3. Select the user and confirm their email
-4. Click "Transfer Ownership" to finalize the change
-
-Ownership transfers are final unless the new owner reassigns it.
-
-### Leave an organization
-
-To leave an organization:
-1. Navigate to Settings > Organization
-2. Click "Leave Organization"
-
-You must be part of another organization and cannot be the current owner. Leaving will revoke your GitKraken license and access to shared collaboration features.
-
-### Single sign-on
-
-SSO is available for organizations that require it. Visit the Single Sign-On documentation for setup steps.
-
----
-
-## Configure Single Sign-On (SSO) for GitKraken
-
-URL: https://help.gitkraken.com/gk-dev/gk-dev-single-sign-on/
-
-Single Sign-On (SSO) is an easy way to manage users across all your services. SSO is supported only for GitKraken cloud users; On-Premise plans are not supported.
-
-Once your organization has set up SSO with an Identity Provider (IdP), the Owner or an Admin can link the GitKraken organization to that IdP.
-
-SSO is available with a GitKraken Advanced or Enterprise subscription. It's also included in the 30-day multi-user trial.
-
-### Quick Start
-
-GitKraken SSO uses SAML 2.0.
-
-To configure SSO for your organization:
-1. Sign in at gitkraken.dev as an Owner or Admin.
-2. Navigate to Settings > Single sign-on and click "Set up SSO".
-3. Enter a connection name, your base domain (e.g., yourcompany.com), and credentials from your IdP: Metadata URL, raw Metadata, or Certificate.
-4. Click "Create Connection".
-5. Add the provided DNS TXT record at your domain registrar, then return to GitKraken.dev and click "Verify Ownership".
-6. Enable the SSO toggle. Optionally enable Just-in-time (JIT) provisioning to auto-add verified users on first login.
-
-The SSO callback URL for all IdPs is `https://api.gitkraken.com/oauth/sso/callback`.
-
-### What is single sign-on (SSO)?
-
-SSO is an authentication method that lets users sign in once and gain access to multiple, independent software systems without needing to re-enter their credentials.
-
-**Key terms:**
-
-**Directory Server:** Stores information about organizational objects such as printers, computers, shared folders, users, or groups.
-
-**Identity Provider (IdP):** Manages identity information and provides authentication services. Examples: Azure Active Directory, Okta, Google Identity Platform.
-
-**Third-party applications:** Services that use an IdP to authenticate users. Examples: GitKraken, Slack, Jira.
-
-### How SSO works in GitKraken
-
-GitKraken supports SAML 2.0 for SSO. Any identity provider that supports SAML 2.0 is compatible.
-
-SSO requires a GitKraken Teams or Enterprise subscription, or a 30-day multi-user trial.
-
-**SSO Enforcement:**
-- SSO is enforced at the domain level: Users whose account emails match a verified SSO domain must log in via SSO. Owners and Admins can log in using any method.
-- SSO is enforced at the organization level: All users matching a verified domain must be part of the GitKraken organization.
-- Users cannot create other organizations or subscriptions.
-- Users cannot leave the organization or change their email/password.
-
-**Just-in-time provisioning (JIT):** When JIT is active and a user logs in successfully via SSO, they will automatically join the organization and consume a license. JIT only works if there are available licenses.
-
-### Set up SSO
-
-1. Log in to GitKraken.dev as an Owner or Admin.
-2. Navigate to Settings > Single sign-on in the left sidebar.
-3. Click "Set up SSO".
-4. Complete the connection form:
-   - **Connection name**: Name shown to users in GitKraken.
-   - **Domain**: Use the base domain (e.g., gitkraken.com).
-   - **Identity URL**: Provided by GitKraken, paste this into your IdP.
-   - **Credentials**: Choose Metadata URL, raw Metadata, or Certificate.
-   - Click "Create Connection" when done.
-5. Verify domain ownership by adding a DNS TXT record.
-6. (Optional) Add additional domains.
-7. Enable SSO and optionally enable JIT.
-
-### Example IdP Setup
-
-**SSO Callback URL for all providers:** `https://api.gitkraken.com/oauth/sso/callback`
-
-**Supported Identity Providers with step-by-step instructions:**
-- G Suite / Google Workspace
-- Azure Active Directory
-- Okta (Note: Logging through Okta Dashboard is not supported)
-- Ping Identity
-
-For each provider, use `https://api.gitkraken.com/oauth/sso/callback` as both the ACS URL and Entity ID (or equivalent fields).
+- Use [Launchpad](/gk-dev/gk-dev-home/#launchpad-your-daily-git-dashboard) to track PRs and issues.
+- Organize repos into [Workspaces](/gk-dev/gk-dev-home/#workspaces-organize-projects-by-team).
+- Share [Cloud Patches](/gk-dev/gk-dev-home/#create-and-share-cloud-patches).
+
+Return to the [GitKraken.dev Support Home](/gk-dev/gk-dev-home/) to explore more features.
 
 ---
 
 ## Getting Started with GitKraken Insights
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-insights/
+Description: Request access to GitKraken Insights, connect your Git provider, issue tracker, or AI provider, and import the repositories you want to track.
+
+Last updated: March 2026
 
 GitKraken Insights turns raw Git data into clear, useful metrics for developers and leaders. It pulls code activity, pull requests, issues, and CI/CD results into a single view that fits directly into existing workflows.
 
-### Quick Start
+GitKraken Insights is available as an add-on to GitKraken subscriptions, or as a standalone product. Access is granted by request through the GitKraken team.
+
+Overview of GitKraken Insights
+
+## Quick Start
 
 To get started:
-1. Request access at gitkraken.com/insights. The GitKraken team will enable access for your organization.
-2. After access is approved, go to Insights > Data Connection in gitkraken.dev.
-3. Connect GitHub, GitLab, or Bitbucket and authorize GitKraken Insights by GitClear.
-4. Select the repositories to import, then click "Import".
+
+1. Request access at [gitkraken.com/insights](https://www.gitkraken.com/insights#form). The GitKraken team will enable access for your organization.
+2. After access is approved, go to **Insights > Data Connection** in [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev).
+3. Connect GitHub, GitLab, or Bitbucket and authorize GitKraken Insights.
+4. Select the repositories to import, then click **Import**.
 5. Confirm your name, time zone, and job role to complete setup.
 
-Past month activity appears within a few hours. Full year history is ready within one to two days. Track import progress from the Dashboard tab.
+Past month activity appears within a few hours. Full year history is ready within one to two days. Track import progress from the **Dashboard** tab.
 
 To avoid GitHub API rate limits during large imports, have additional organization members with the Lead role connect their GitHub tokens to distribute processing load.
 
-### Request Access
+---
 
-GitKraken Insights is available by request only. To get started, request a guided tour at gitkraken.com/insights.
+## Request Access
 
-Insights is available as an add-on to the seats in your existing GitKraken subscription, or as a discounted standalone solution.
+GitKraken Insights is available by request only. To get started, [request a guided tour](https://www.gitkraken.com/insights#form).
 
-### Connecting your data
+ A member of the GitKraken team will contact you right away to walk you through Insights and explain how to enable access for your organization.
 
-Currently, Insights supports connections with GitHub, GitLab, Bitbucket, and Jira Cloud. Support for Azure DevOps is coming soon.
+**Note:** Insights is available as an add-on to the seats in your existing GitKraken subscription, or as a discounted standalone solution for developers on your team who don't use GitKraken.
 
-#### 1. Repo import
+---
 
-1. In GitKraken.dev, go to Insights > Data Connection.
-2. Click to connect with GitHub, GitLab, Cursor, GitHub CoPilot, Azure DevOps, Bitbucket, or Jira Cloud.
-3. Authorize GitKraken Insights by GitClear to connect.
-4. Select which repositories to track.
+## Connecting your data
 
-**Avoiding GitHub API rate limits:** If importing a large number of repositories, you may encounter GitHub's hourly API rate limits. To avoid this, additional organization members can connect to Insights using a Lead role to distribute processing across multiple GitHub tokens.
+Once your access is approved, you can connect Insights to your repositories and configure settings for your organization.
+
+Currently, Insights supports connections with GitHub, GitLab, Bitbucket, Azure DevOps, and Jira Cloud.
+
+In addition, you can connect AI providers to enable AI Impact insights (like Duplicated Code, Prompt Acceptance Rate, and more).
+
+| Data Source | Type | Status | Auth Method |
+|---|---|---|---|
+| GitHub | Git provider | GA | OAuth via GitKraken Insights |
+| GitLab | Git provider | GA | OAuth via GitKraken Insights |
+| Bitbucket | Git provider | GA | OAuth via GitKraken Insights |
+| Jira Cloud | Issue tracker | GA | OAuth via GitKraken Insights |
+| Azure DevOps | Git provider | GA | OAuth via GitKraken Insights |
+| Cursor | AI provider | GA | API token |
+| GitHub Copilot | AI provider | GA | API token |
+
+---
+
+### How to import repositories
+
+1. In GitKraken.dev, go to **Insights > Data Connection**.
+2. Click to connect with GitHub, GitLab, Cursor, GitHub CoPilot, Azure Devops, Bitbucket or Jira Cloud.
+3. Authorize GitKraken Insights to connect with GitHub. (GitKraken Insights is powered by GitClear.)
+4. Select which repositories to track. Use the filter option at the top of the page to quickly narrow down the list.
+
+Connect GitHub, GitLab,Bitbucket or Jira to enable Insights
+
+Authorize GitHub access for GitKraken Insights
+
+Select which repos to import. You can always import more later.
+
+#### Avoiding GitHub API rate limits
+
+If you're importing a large number of repositories—depending on size and commit history—you may encounter GitHub's hourly API rate limits. This can temporarily throttle other GitHub services used by your organization.
+
+To avoid this, additional members of your organization can connect to Insights using a [Lead role](/gk-dev/gk-dev-organization/#roles). When multiple people are connected, the app distributes processing across their GitHub tokens to help avoid throttling.
+
+After the initial import is complete, rate limit issues are unlikely to recur.
+
+---
 
 #### AI Provider Connection (Optional)
 
-As of December 2025, GitKraken Insights supports connections with Cursor and GitHub Copilot to enable AI insights.
+As of December 2025, GitKraken Insights only supports connections with Cursor and GitHub Copilot to enable AI insights.
 
-To enable AI Impact insights:
-1. In GitKraken.dev, go to Insights > Data Connection.
-2. Click to "Manage" with Cursor or GitHub Copilot.
-3. Select the AI provider and enter the provider Token.
-4. Click "Connect AI Provider".
+To enable AI Impact insights, connect your preferred AI provider:
+1. In GitKraken.dev, go to [**Insights > Data Connection**](https://gitkraken.dev/insights/data-connections).
+2. Click to `Manage` with Cursor or GitHub Copilot.
+3. In the new window, select the AI provider you wish to connect with and enter the provider Token.
+4. Click **Connect AI Provider** to finish the connection.
 
-#### 2. Setup role
+Connect your AI provider to enable AI Impact insights
 
-After connecting repositories, confirm your personal details: first and last name, time zone, and job role.
+### How to set your role and time zone
 
-#### 3. Data import progress
+After connecting repositories, confirm your personal details:
+
+- First and last name
+- Time zone
+- Job role
+
+Confirm your details before continuing
+
+---
+
+### How to track data import progress
 
 Once setup is complete, Insights will begin importing your repository data.
-- Past month's activity appears within a few hours.
-- Full year's activity is usually ready within one to two days.
-- Track import progress from the Dashboard tab.
+
+- Expect **past month’s activity** to appear within a few hours.
+- Full **year’s activity** is usually ready within one to two days.
+- Track import progress anytime from the **Dashboard** tab.
+
+Monitor import progress while Insights processes your data
 
 ---
 
 ## Dashboard Management in GitKraken Insights
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-dashboard-management/
+Description: Add DORA, pull request, and AI Impact metrics to GitKraken Insights dashboards, then arrange widgets, add trendlines, and filter the data.
 
-GitKraken Insights brings your Git data, pull requests, issues, and CI/CD results into one place.
+Last updated: March 2026
 
-**Key benefits:**
-- **In your workflow:** Metrics come from the tools you already use: Git, PRs, CI/CD, issue trackers.
-- **Useful context:** See how code changes connect to tickets, review quality, and team goals.
-- **Clear next steps:** Spot inefficiencies and get practical ways to improve.
+GitKraken Insights dashboards display engineering metrics from connected repositories, pull requests, CI/CD pipelines, and AI coding tools. Dashboards require completing Insights onboarding and importing at least one repository. GitKraken Insights is available as an add-on to GitKraken subscriptions or as a standalone product by request.
 
-### Quick Start
+***
+
+## Quick Start
 
 Dashboards support filtering by Workspace, repository, timeframe, and team.
 
 To add metrics to a dashboard:
-1. Complete Insights onboarding by connecting a data source and importing repositories. See the Getting Started guide at help.gitkraken.com/gk-dev/gk-dev-insights/.
-2. Open gitkraken.dev and navigate to Insights > Dashboard.
-3. Click "Add Metric" in the top-right corner.
+
+1. Complete Insights onboarding by connecting a data source and importing repositories. See the [Getting Started guide](https://help.gitkraken.com/gk-dev/gk-dev-insights/).
+2. Open [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) and navigate to **Insights > Dashboard**.
+3. Click **Add Metric** in the top-right corner.
 4. Browse metric categories: DORA, Pull Requests, AI Impact, Code Quality, or Velocity/Delivery Consistency.
-5. Click "Add" next to the desired metric to place it on the dashboard.
+5. Click **Add** next to the desired metric to place it on the dashboard.
 6. Resize widgets by dragging the lower-right corner. Reorder them by dragging the upper-left handle.
 
-To create a separate view scoped to a team or project, select "+ Create dashboard" from the dropdown in the top-left corner. Each dashboard supports one copy of each metric.
+To create a separate view scoped to a team or project, select **+ Create dashboard** from the dropdown in the top-left corner. Each dashboard supports one copy of each metric.
 
-### Adding Metrics
+***
 
-Setup prerequisites:
-1. Request a guided tour to get access.
-2. Connect GitKraken Insights to your GitHub account.
-3. Wait for repositories to finish importing.
+## What GitKraken Insights dashboards show
 
-Once setup is complete, open the Insights > Dashboard tab from gitkraken.dev.
+GitKraken Insights brings your Git data, pull requests, issues, and CI/CD results into one place. Instead of juggling tools or exporting spreadsheets, you get dashboards that show how work is really moving across code, reviews, and releases. The goal is to give both devs and leads a clear view of progress and bottlenecks without extra reporting overhead.
 
-#### Creating Dashboards
+### Key benefits
 
-You can create multiple dashboards to organize metrics by team, project, or focus area. Use the dropdown menu in the top-left corner of the dashboard view and select "+ Create dashboard".
-
-#### Available metrics
-
-**DORA metrics:**
-- Deploy Frequency
-- Change Lead Time
-- Mean Time to Repair/Recover (MTTR)
-- Defect Rate (% of deploys with severe defect)
-
-**Pull Request metrics:**
-- First Response Time ("Pickup time")
-- Cycle Time ("first commit" to "merge")
-- Lead Time ("first commit" to "deployed")
-- Number of Reviews per day/week/month
-- Open Time ("opened" to "merged")
-- Number of PRs Abandoned
-- Number of PRs Merged Without Review
-- Number of PR Comments
-- PR Size/Effort
-- Code Review Hours
-
-**AI Impact metrics:**
-- Copy/Paste vs Moved Percent
-- Duplicated Code
-- Percent of Code Rework (Churned Lines)
-- Post PR Work Occurring
-- Active Users
-- Suggestions (by total lines)
-- Prompt Acceptance Rate
-- Tab Acceptance Rate
-
-**Code Quality metrics:**
-- Bug Work Percent
-- Documentation and Test Percent
-- Code Change Rate
-- Code Change by Operation
-
-**Velocity/Delivery Consistency:**
-- Commit Count
-- Estimated Coding Hours
-
-### DORA metrics
-
-DORA (DevOps Research and Assessment) metrics are a standardized set of four key performance indicators: deployment frequency, lead time for changes, change failure rate, and time to restore service.
-
-**Deploy Frequency:** The total number of deployments over a selected timeframe. Shows how often new code is released to production.
-
-**Change Lead Time:** Time between the first commit linked to an issue and when the associated code is deployed. Expressed in days over a rolling 7-day period.
-
-**Mean Time to Repair/Recover (MTTR):** Business hours between "defect detected" and "final fix deployed". Lower MTTR indicates teams can respond quickly to incidents.
-
-**Defect Rate:** The percentage of deployments that resolve a critical defect. A lower defect rate indicates a more stable deployment process.
-
-### Pull Request metrics
-
-**First Response Time ("Pickup Time"):** Time from when a PR is opened to when the first review or comment is left. Expressed in hours, averaged over a 7-day period.
-
-**Cycle Time:** Time from the first commit to when the PR is merged. Expressed in days, averaged over a 7-day period. PRs are grouped into four categories: Elite (<1 day), Fast (1–7 days), Average (7–29 days), Slower (>30 days).
-
-**Lead Time:** Time from the first commit in a PR to when that code is deployed to production. Bridges development and deployment activities.
-
-**Number of Reviews per Day/Week/Month:** Volume of code reviews completed over a given period.
-
-**Open Time:** Time between when a pull request is opened and when it is merged. Differs from Cycle Time (which starts from first commit); isolates the review and approval phase.
-
-**Number of PRs Abandoned:** Number of pull requests closed without being merged. Can reveal wasted engineering effort or breakdowns in work planning.
-
-**Number of PRs Merged Without Review:** Number of pull requests merged without any (bot or human) review. Identifies PRs integrated without peer review.
-
-**Number of PR Comments:** Total number of comments left on pull requests. Measures engagement during code reviews.
-
-**PR Size/Effort:** Aggregate amount of change (diff delta) across all merged pull requests during a given time period.
-
-**Code Review Hours:** Average time spent in hours during the "review period" of pull requests. Calculated as total review hours / number of committers.
-
-### AI Impact
-
-AI Impact metrics help teams understand how AI coding tools affect code quality and developer efficiency.
-
-**Copy/Paste vs Moved Percent:** Compares how much code is duplicated versus refactored or relocated. Moved lines reflect healthy code reorganization; copy/pasted lines often signal duplicated logic.
-
-**Duplicated Code:** Amount of lines in duplicate blocks detected. Correlates with increased maintenance costs and higher risk of defect propagation.
-
-**Percent of Code Rework (Churned Lines):** Percentage of recently written code that gets modified again quickly. High churn rates can reflect rework caused by unclear goals or limitations in AI-assisted code generation.
-
-**Post PR Work Occurring:** Follow-up work and bug fixes needed after merging. Quantifies rework and fixes needed after a pull request is merged.
-
-**Active Users:** Total count of unique users active in connected AI provider integrations. Tracks AI adoption across teams.
-
-**Suggestions (by total lines):** Number of suggestions offered from connected AI provider integrations.
-
-**Prompt Acceptance Rate:** Percentage of prompt results a developer accepted. A higher rate indicates stronger alignment between AI outputs and developer expectations.
-
-**Tab Acceptance Rate:** Percentage of AI-generated code suggestions developers accept with tab completion.
-
-### Code Quality
-
-**Bug Work Percent:** Ratio of development work spent on fixing bugs vs everything else.
-
-**Documentation and Test Percent:** Percent of work related to tests and documentation.
-
-**Code Change Rate:** Tracks the age of code being modified. Frequent changes to older code may reveal technical debt hotspots.
-
-**Code Change by Operation:** Breaks down engineering work by category (testing, documentation, front-end, back-end).
-
-### Velocity/Delivery Consistency
-
-**Commit Count:** Number of commits pushed to all connected repositories. Tracks volume of code commits over time.
-
-**Estimated Coding Hours:** Estimates the amount of time a team's developers spend coding. Helps leaders assess engineering capacity.
-
-### Layout
-
-- **Resize widgets:** Each widget is available in two sizes—small or large.
-- **Rearrange widgets:** Drag and drop from the upper-left corner of a widget.
-- **One per dashboard:** Only one copy of each metric can be placed on a dashboard.
-- **Widget menu:** Switch between line and bar graph types, resize, export data, or remove widget.
-
-### Trendlines
-
-You can add trendlines to any chart to help visualize patterns over time.
-
-Trendline options:
-- **None:** No trendline.
-- **Linear:** Straight line showing steady upward or downward trends.
-- **Polynomial:** Curved line revealing acceleration, deceleration, or changing directions.
-- **Moving Average:** Smooths out short-term fluctuations to highlight the overall pattern.
-
-### Filters
-
-The dashboard may be filtered by:
-- **Workspace:** Preset groups of repositories.
-- **Repositories:** The list of repos imported into GitKraken Insights.
-- **Timeframe:** Options include This Week, Last Week, Last 7 days, Last 14 days, Last 28 days, Last 30 days, Last 90 days, Last 12 months, or a custom date range.
-- **Team:** Filters data by a group of users.
+- **In your workflow:** Metrics come straight from the tools you already use: Git, PRs, CI/CD, issue trackers. No duplicate work, no disruption.
+- **Useful context:** See how code changes connect to tickets, review quality, and team goals. Less vanity stats, more signal.
+- **Clear next steps:** Spot inefficiencies and get practical ways to improve, whether it’s review speed, investment in features vs. fixes, or build times.
 
 ---
 
-## Automations
+## Adding Metrics
+
+Before you can add metrics, complete these setup steps:
+
+1. [Request a guided tour to get access](https://www.gitkraken.com/insights#form).
+2. Connect GitKraken Insights to your GitHub account.
+3. Wait for your repositories to finish importing. For detailed instructions, see the [Getting Started guide](https://help.gitkraken.com/gk-dev/gk-dev-insights).
+
+Once setup is complete, open the **Insights > Dashboard** tab from [gitkraken.dev](https://gitkraken.dev).
+
+Access your Insights Dashboard from gitkraken.dev.
+
+### Creating Dashboards
+
+You can create multiple dashboards in GitKraken Insights to organize metrics by team, project, or focus area. To begin, use the dropdown menu in the top-left corner of the dashboard view. From there, select **+ Create dashboard** to open the creation modal.
+
+Use the dropdown menu to select an existing dashboard or create a new one.
+
+In the modal, enter a **Title** and optional **Description** to help distinguish this dashboard from others. Creating focused dashboards is especially helpful for tracking metrics by repository group, product area, or individual contributor activity.
+
+Name your dashboard and optionally add a description to clarify its focus.
+
+### Add a metric
+
+1. In the Dashboard view, click the **Add Metric** button in the top-right corner.
+2. Browse the list of available widgets, grouped by category (for example, **DORA** and **Pull Requests**).
+3. Click **Add** next to the metric you want to display on your dashboard.
+
+Add DORA or PR metrics to your dashboard.
+
+### Available metrics
+
+| Metric | Category | Unit | Use when you need to... |
+|---|---|---|---|
+| [Deploy Frequency](/gk-insights/gk-insights-dora-metrics/#deploy-frequency) | DORA | Deployments per period | Measure how often code reaches production |
+| [Change Lead Time](/gk-insights/gk-insights-dora-metrics/#change-lead-time) | DORA | Days | Track time from first commit to deployment |
+| [Mean Time to Repair](/gk-insights/gk-insights-dora-metrics/#mean-time-to-repairrecover-mttr) | DORA | Hours | Measure incident response and recovery speed |
+| [Defect Rate](/gk-insights/gk-insights-dora-metrics/#defect-rate) | DORA | Percentage | Assess deployment stability and failure rate |
+| [First Response Time](/gk-insights/gk-insights-pr-metrics/#first-response-time-pickup-time) | Pull Requests | Hours | Identify delays in initial PR review engagement |
+| [Cycle Time](/gk-insights/gk-insights-pr-metrics/#cycle-time-first-commit-to-merge) | Pull Requests | Days | Measure total time from first commit to merge |
+| [Lead Time](/gk-insights/gk-insights-pr-metrics/#lead-time) | Pull Requests | Days | Measure total time from first commit to deployment |
+| [Number of Reviews](/gk-insights/gk-insights-pr-metrics/#number-of-reviews-per-dayweekmonth) | Pull Requests | Count per period | Track review activity and reviewer workload |
+| [Open Time](/gk-insights/gk-insights-pr-metrics/#open-time-opened-to-merged) | Pull Requests | Days | Isolate the review and approval phase duration |
+| [PRs Abandoned](/gk-insights/gk-insights-pr-metrics/#number-of-prs-abandoned) | Pull Requests | Count | Detect wasted effort or scope management issues |
+| [PRs Merged Without Review](/gk-insights/gk-insights-pr-metrics/#number-of-prs-merged-without-review) | Pull Requests | Count | Identify gaps in code review enforcement |
+| [PR Comments](/gk-insights/gk-insights-pr-metrics/#number-of-pr-comments) | Pull Requests | Count | Gauge review depth and collaboration intensity |
+| [PR Size/Effort](/gk-insights/gk-insights-pr-metrics/#pr-size--effort) | Pull Requests | Lines changed | Evaluate review load and identify oversized PRs |
+| [Code Review Hours](/gk-insights/gk-insights-pr-metrics/#code-review-hours) | Pull Requests | Hours | Assess team investment in code review |
+| [Copy/Paste vs Moved](/gk-insights/gk-insights-ai-impact-metrics/#copypaste-vs-moved-percent) | AI Impact | Percentage | Distinguish duplication from healthy refactoring |
+| [Duplicated Code](/gk-insights/gk-insights-ai-impact-metrics/#duplicated-code) | AI Impact | Lines | Track redundant code blocks across repos |
+| [Code Rework](/gk-insights/gk-insights-ai-impact-metrics/#percent-of-code-rework-churned-lines) | AI Impact | Percentage | Identify instability or premature code changes |
+| [Post PR Work](/gk-insights/gk-insights-ai-impact-metrics/#post-pr-work-occurring) | AI Impact | Lines | Measure rework needed after merging |
+| [Active Users](/gk-insights/gk-insights-ai-impact-metrics/#active-users) | AI Impact | Count | Track AI coding tool adoption across teams |
+| [Suggestions](/gk-insights/gk-insights-ai-impact-metrics/#suggestions-by-total-lines) | AI Impact | Lines | Measure volume of AI-generated code suggestions |
+| [Prompt Acceptance Rate](/gk-insights/gk-insights-ai-impact-metrics/#prompt-acceptance-rate) | AI Impact | Percentage | Gauge developer trust in AI suggestions |
+| [Tab Acceptance Rate](/gk-insights/gk-insights-ai-impact-metrics/#tab-acceptance-rate) | AI Impact | Percentage | Measure frictionless AI suggestion adoption |
+| [Bug Work Percent](/gk-insights/gk-insights-code-quality-metrics/#bug-work-percent) | Code Quality | Percentage | Assess proportion of effort spent on bug fixes |
+| [Documentation and Test %](/gk-insights/gk-insights-code-quality-metrics/#documentation-and-test-percent) | Code Quality | Percentage | Monitor investment in tests and documentation |
+| [Code Change Rate](/gk-insights/gk-insights-code-quality-metrics/#code-change-rate) | Code Quality | Lines by age | Identify technical debt hotspots in older code |
+| [Code Change by Operation](/gk-insights/gk-insights-code-quality-metrics/#code-change-by-operation) | Code Quality | Lines by type | Visualize effort distribution across system layers |
+| [Commit Count](/gk-insights/gk-insights-velocity-metrics/#commit-count) | Velocity | Count | Track development activity volume |
+| [Estimated Coding Hours](/gk-insights/gk-insights-velocity-metrics/#estimated-coding-hours) | Velocity | Hours | Approximate total active development time |
+
+> **Use Cycle Time** to measure from first commit to merge (development speed). **Use Open Time** to isolate just the review phase (review efficiency). **Use Lead Time** to measure from first commit to deployment (end-to-end delivery).
+
+***
+
+## DORA metrics
+
+DORA (DevOps Research and Assessment) metrics are a standardized set of four key performance indicators: deployment frequency, lead time for changes, change failure rate, and time to restore service.
+
+Developed by a Google Cloud research team, these metrics help organizations measure DevOps performance, identify areas for improvement, and deliver software more efficiently and reliably.
+
+For the definition of each metric, see [DORA Metrics in GitKraken Insights](/gk-insights/gk-insights-dora-metrics/).
+
+***
+
+## Pull Request metrics
+
+Pull Request metrics help teams understand how quickly and smoothly code changes move through review and deployment.
+
+PR intelligence turns these insights into clear actions by highlighting slowdowns, spotting patterns in fast or delayed reviews, and uncovering blockers that may affect delivery.
+
+For the definition of each metric, see [Pull Request Metrics in GitKraken Insights](/gk-insights/gk-insights-pr-metrics/).
+
+***
+
+## AI Impact
+
+AI Impact metrics help teams understand how AI coding tools affect code quality and developer efficiency. By tracking rework, duplication, and post-PR changes, teams can see measurable improvements in code and workflow, proving ROI and guiding smarter use of AI tools.
+
+For the definition of each metric, see [AI Impact Metrics in GitKraken Insights](/gk-insights/gk-insights-ai-impact-metrics/).
+
+---
+
+## Code Quality
+
+Code Quality metrics in GitKraken Insights are designed to assess and improve engineering quality. Together, they offer a balanced view of code health by examining how much work is spent on bugs, tests, and documentation, how frequently older code is modified, and how engineering effort is distributed across different parts of the system.
+
+Use these metrics to monitor technical debt, maintain development quality, and align team investments with maintainability and product stability goals.
+
+For the definition of each metric, see [Code Quality Metrics in GitKraken Insights](/gk-insights/gk-insights-code-quality-metrics/).
+
+***
+
+## Velocity/Delivery Consistency
+
+Velocity and Delivery Consistency metrics in GitKraken Insights reflect development rhythm and consistency. Tracking commit volume and coding hours helps teams assess delivery patterns and ensure developers have time for focused work.
+
+For the definition of each metric, see [Velocity and Delivery Consistency Metrics in GitKraken Insights](/gk-insights/gk-insights-velocity-metrics/).
+
+***
+## How to customize dashboard layout
+
+Widgets on the dashboard can be customized to fit your needs.
+
+- **Resize widgets:** Each widget is available in two sizes—small or large. Drag and drop the lower-right corner of a widget to adjust its size.
+- **Rearrange widgets:** Drag and drop from the upper-left corner of a widget to move it into a new position on the dashboard.
+- **One per dashboard:** Only one copy of each metric can be placed on a dashboard.
+- **Widget menu:** From the menu in the upper-right of each widget, you can switch between **line** and **bar** graph types, resize the widget between large or small, export the graph data, or remove the widget from the dashboard.
+- **Switch graph type** Switch between line graphs, area graphs, or bar graphs.
+
+Switch between bar, area or line graphs, resize, export graph data, or remove widget from the menu in the upper right.
+
+> **Note:** Currently, each user can create only one dashboard per organization. Support for multiple dashboards per user is planned for a future release.
+
+---
+
+## How to add trendlines to charts
+
+You can add trendlines to any chart in GitKraken Insights to help visualize patterns over time. These overlays make it easier to understand whether your metrics are improving, declining, or fluctuating—and how consistently.
+
+### How to add a trendline
+
+1. On any dashboard widget, click the **⋯ (three dots)** menu in the upper-right corner.
+2. Select **Set trendline**.
+3. Choose one of the available types:
+
+- **None:** No trendline is shown.
+- **Linear:** Adds a straight line through the data to show steady upward or downward trends.
+- **Polynomial:** Adds a curved line that reveals acceleration, deceleration, or changing directions in the data.
+- **Moving Average:** Smooths out short-term fluctuations to highlight the overall pattern, especially useful for noisy or jumpy data.
+
+From the widget menu, select a trendline type to better understand long-term changes in your metrics.
+
+> **Tip:** Use trendlines to spot steady improvements, regressions, or shifts in behavior across delivery, review, or quality metrics.
+
+***
+
+## How to filter dashboard data
+
+The dashboard may be filtered by **Workspace**, **Repositories**, **Timeframe**, and **Team**.
+
+- **Workspace:** Workspaces are preset groups of repositories. They also enable other key features across gitkraken.dev, GitKraken Desktop, GitLens, and the GitKraken CLI such as Launchpad and multi-repo actions. On the dashboard, you can filter to only display data for the repositories in your chosen Workspace. To create your first workspace, go to [gitkraken.dev/workspaces](https://gitkraken.dev/workspaces).
+
+- **Repositories:** Refers to the list of repos imported into GitKraken Insights. Check or uncheck repositories to fine-tune the data. Use the search feature to quickly locate repos by name.
+
+- **Timeframe:** Sets the timebox for the dashboard. Options include **This Week, Last Week, Last 7 days, Last 14 days, Last 28 days, Last 30 days, Last 90 days, Last 12 months**, or a custom date range.
+
+- **Team:** Filters the data by a group of users. To configure teams, go to **Insights > Settings > Setup your Team**.
+
+Filter your dashboard by Workspace, Repo, Timeframe, or Team.
+
+---
+
+## Automations in GitKraken.dev
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-automations/
+Description: Create GitKraken.dev Automations that act on pull requests and issues in GitHub, GitLab, Bitbucket, and Azure DevOps when the conditions you set are met.
 
-Use GitKraken.dev Automations to create rule-based workflows that trigger actions when pull requests and issues match specific conditions.
+Last updated: March 2026
 
-This feature is only available on Pro subscription tiers or higher. Automations currently supports cloud integrations. Self-hosted support will be added in a future update.
+Use **GitKraken.dev Automations** to create rule-based workflows that trigger actions when pull requests and issues match specific conditions.
 
-### Quick Start
+> **Warning:** This feature is only available on Advanced or higher plans. [See pricing options](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
+
+***
+
+## Quick Start
 
 To create an automation:
-1. Sign in at gitkraken.dev and select "Automations" from the left sidebar.
-2. Click "+ Create Automation", enter a name, select a Git provider, and choose a target repository. This installs a webhook on the repository.
-3. Under "Conditions", add one or more triggers: pull request content, review status, branch, CI/CD outcome, file path, or GitKraken AI analysis.
-4. Set the condition logic to "All" or "Any".
-5. Under "Actions", configure the response: notify users, add or remove reviewers or assignees, post a comment, apply a label, close the PR, or add checklist items.
+
+1. Sign in at [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) and select **Automations** from the left sidebar.
+2. Click **+ Create Automation**, enter a name, select a Git provider, and choose a target repository. This installs a webhook on the repository.
+3. Under **Conditions**, add one or more triggers: pull request content, review status, branch, CI/CD outcome, file path, or GitKraken AI analysis.
+4. Set the condition logic to **All** or **Any**.
+5. Under **Actions**, configure the response: notify users, add or remove reviewers or assignees, post a comment, apply a label, close the PR, or add checklist items.
 6. Save and enable the automation.
 
 From the Automations list view, automations can be enabled, disabled, duplicated, or deleted individually.
 
-### Automation examples
+***
+
+## When to use automations
+
+Common uses for GitKraken.dev Automations include:
 
 - **Safe deployments**: Add a checklist for database migrations.
 - **Critical code reviews**: Assign reviewers to high-impact areas like payments.
@@ -1068,201 +583,1755 @@ From the Automations list view, automations can be enabled, disabled, duplicated
 - **SOC 2 compliance**: Automate tasks for encryption and security checks.
 - **DevOps enhancements**: Enforce quality checks and automate infrastructure changes.
 
-### Get started with automations
+> **Note:** Automations currently supports cloud integrations. Self-hosted support will be added in a future update.
 
-Log in at gitkraken.dev and select "Automations" in the left menu.
+***
 
-**Create an automation:**
-1. Click "+ Create Automation".
-2. Name your automation.
-3. Choose from the Provider dropdown.
-4. Pick the target repository.
-5. (Optional) Enable for draft pull requests.
+## Get started with automations
 
-Note: Creating an automation sets up a webhook on the repository. You'll need the appropriate permissions.
+Log in at [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev) and select **Automations** in the left menu. If it's your first time, you'll see the get started page with the option to create a new automation or use a suggested template.
 
-### Set Conditions
+Automations landing page on GitKraken.dev
 
-Conditions define when an automation is triggered:
+### Create an automation
 
-- **Pull request content:** Trigger on PR metadata, activity, or discussion.
-- **Review: Status:** Watch for approvals, missing reviews, or stale feedback.
-- **Branch and origin:** Trigger based on the source or target branch.
-- **CI/CD checks:** React to build, test, and deployment outcomes.
-- **File condition:** Match file paths, folders, or specific code snippets.
-- **GitKraken AI:** Analyze pull request diffs and metadata.
+Click <button class="button button--success button--ui button--nolink">+ Create Automation</button>.
 
-**Boolean logic:** Choose whether all or any of the conditions must be true.
+1. Name your automation.
+2. Choose from the Provider dropdown.
+3. Pick the target repository.
+4. (Optional) Enable for draft pull requests by checking the box.
 
-**File location conditions:**
-- File name: Matches file names.
-- File path: Matches full file paths.
-- File added in folder: Triggers when a new file is added to a specified folder.
+Setup form for new automation
 
-**File contents conditions:**
-- Old code: Matches the red (left side) of a split diff.
-- New code: Matches the green (right side) of a split diff.
-- New and old code: Matches both sides.
+> **Note:** Creating an automation sets up a webhook on the repository. You’ll need the appropriate permissions.
 
-**Pull request conditions:**
-- Number of changed files
-- PR author
-- PR labels
+***
 
-### Actions
+## Set Conditions
 
-**AI:**
-- GitKraken AI: Post a comment with a summary generated from an AI prompt.
+Conditions define when an automation is triggered. Requires Owner or Admin role to create or edit automations.
 
-**People:**
-- Notify user: Send a custom notification to selected users.
-- Add reviewer: Assign a reviewer or team.
-- Add assignee: Assign the PR to selected users.
-- Remove reviewer: Unassign a reviewer or team.
-- Remove assignee: Unassign a user.
+| Condition Type | Triggers On | Example |
+|---|---|---|
+| Pull request content | PR metadata, activity, or discussion | PR title contains "hotfix" |
+| Review: Status | Approvals, missing reviews, or stale feedback | PR has no reviews after 24 hours |
+| Branch and origin | Source or target branch, or repository | Target branch is `main` |
+| CI/CD checks | Build, test, and deployment outcomes | CI pipeline fails |
+| File condition | File paths, folders, or code snippets | File path matches `src/auth/*` |
+| GitKraken AI | AI analysis of PR diffs and metadata | AI detects security-sensitive changes |
 
-**Pull Request:**
-- Add comment: Post a comment on the PR.
-- Add label: Apply a label to the PR.
-- Close PR: Automatically close the pull request.
-- Add to checklist: Add checklist items to the PR description.
+Set up condition rules for triggering actions
 
-### Manage saved automations
+### Boolean logic
 
-Once created, manage automations at gitkraken.dev/automations. You can: enable/disable, edit, delete, duplicate, and sort by status or action.
+You can choose whether **all** or **any** of the conditions must be true.
 
-### Repository management
+Select logic to match all or any conditions
 
-The Repository Management screen shows which repos have active automations, who created them, the provider, and automation counts. Admins can add/remove repos or perform bulk actions.
+### File location conditions
+
+- **File name**: Matches file names.
+- **File path**: Matches full file paths.
+- **File added in folder**: Triggers when a new file is added to a specified folder in a PR.
+
+> **Note:** A file path includes folders, e.g. `src/app/index.ts`, while a file name is just `index.ts`.
+
+### File contents conditions
+
+- **Old code**: Matches the red (left side) of a split diff.
+- **New code**: Matches the green (right side) of a split diff.
+- **New and old code**: Matches both sides.
+
+### Pull request conditions
+
+- **Number of changed files**
+- **PR author**
+- **PR labels**
+
+## What actions can an automation perform?
+
+GitKraken supports these automation actions:
+
+| Action | Category | Effect |
+|---|---|---|
+| GitKraken AI | AI | Posts an AI-generated summary comment on the PR |
+| Notify user | People | Sends a custom notification to selected users |
+| Add reviewer | People | Assigns a reviewer or team, with an optional message |
+| Add assignee | People | Assigns the PR to selected users |
+| Remove reviewer | People | Unassigns a reviewer or team from the PR |
+| Remove assignee | People | Unassigns a user from the PR |
+| Add comment | Pull Request | Posts a comment on the PR |
+| Add label | Pull Request | Applies a GitHub label to the PR |
+| Close PR | Pull Request | Closes the pull request |
+| Add to checklist | Pull Request | Adds checklist items to the PR description |
+
+> **Note:** Authors can’t review their own PRs. If selected, GitKraken will skip that step and apply all others.
+
+***
+
+## Manage saved automations
+
+Once you've created automations, manage them at [GitKraken.dev](https://gitkraken.dev/automations/general?source=help_center&product=gitkraken_dot_dev).
+
+You can:
+
+- Enable/disable
+- Edit
+- Delete
+- Duplicate
+- Sort by status or action
+
+Manage and organize saved automations
+
+### Edit, delete, or duplicate
+
+Use the <i class="fas fa-ellipsis-v">* icon next to an automation name.
+
+Automation menu with edit, delete, and duplicate options
+
+### Sort automations
+
+Sort by **Status** (enabled/disabled) or **Action** (type of triggered automation).
+
+Sort saved automations by different criteria
+
+### Add another automation
+
+Click <button class="button button--success button--ui button--nolink">+ Create Automation</button> again from the list view.
+
+***
+
+## How to manage repositories with automations
+
+The Repository Management screen shows which repos have active automations, who created them, the provider, and automation counts.
+
+View repository-level automation status
+
+Admins can also add/remove repos or perform bulk actions.
+
+Admin view for managing repository automation
+
+***
+
+## Next Steps
+
+Explore more ways to automate and streamline Git workflows:
+- [Connect an Integration](/gk-dev/gk-dev-integrations/)
+- [Use Launchpad to manage PRs and issues](/gk-dev/gk-dev-home/#launchpad-your-daily-git-dashboard)
+- [Visualize metrics with GitKraken Insights](/gk-dev/gk-dev-insights/)
+- [Return to GitKraken.dev Support Home](/gk-dev/gk-dev-home/)
+
+---
+
+## Security Controls & Cloud Patch Configuration in GitKraken.dev
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-security-controls/
+Description: Security Controls in GitKraken.dev let your organization limit GitKraken AI features and providers, and keep Cloud Patches in your own AWS S3 bucket.
+
+Last updated: March 2026
+
+GitKraken.dev provides centralized security controls for organization Owners, Admins, and Billing Contacts to manage AI feature access, enforce AI provider restrictions, and configure Cloud Patch storage. These settings apply across all GitKraken products used by organization members.
+
+***
+
+## Quick Start
+
+To manage AI features and provider access:
+
+1. Sign in at [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) as an Owner, Admin, or Billing Contact.
+2. Navigate to **Settings > Security Controls > AI Features** to enable or disable GitKraken AI features for all organization members. Requires an Advanced or higher plan.
+3. To restrict which AI providers are permitted, go to **Settings > Security Controls > Enforce AI providers** (Business or higher plans required).
+4. Enable the toggle, then configure each provider: allow it, block it, or enforce a specific API key and endpoint URL.
+
+To self-host Cloud Patches on your own AWS S3 bucket:
+
+1. Create an S3 bucket and apply the GitKraken-supplied bucket policy.
+2. Enter your bucket name, access key ID, secret access key, and AWS region under **Settings > Security Controls > Cloud Patches**.
+3. Test the connection and save.
+
+***
+
+## GitKraken AI Features
+
+GitKraken AI features can suggest code or perform smart actions to improve your workflow. These features may require sending code snippets to GitKraken AI or third-party providers.
+
+If these features don’t align with your organization's security policies, you can control access across your organization.
+
+### Manage AI Feature Access
+
+To enable or disable GitKraken AI features for all organization members:
+
+- Go to **Settings > Security Controls > AI Features**
+  - Requires [owner, admin, or billing contact](/gk-dev/gk-dev-organization/#roles)
+  - Available on [Advanced or higher plans](https://www.gitkraken.com/pricing)
+
+Organization-level toggle for GitKraken AI features
+
+### Enforce AI Providers
+
+Organizations on Business or higher plans can enforce restrictions on which AI providers are allowed across GitKraken products. This ensures compliance with your data policies.
+
+To configure provider-level controls:
+
+1. Go to **Settings > Security Controls > Enforce AI providers**.
+2. Enable the toggle to display supported providers.
+3. For each provider, you can:
+   - Enable: Allow team members to use the provider’s models.
+   - Disable: Block the provider completely.
+
+For the following marked* providers, you can also:
+   - Set an API Key: Enforce the use of your key.
+   - Add a Custom URL (requires a key): Restrict access to a specific endpoint.
+
+| Provider | Custom API Key | Custom URL | Notes |
+|---|---|---|---|
+| Anthropic | Yes | Yes | |
+| Azure | Yes | Yes | |
+| DeepSeek | No | No | Enable or disable only |
+| GitHub Copilot | No | No | Enable or disable only |
+| GitKraken AI | No | No | Enable or disable only |
+| Google | Yes | Yes | |
+| Hugging Face | Yes | Yes | |
+| Mistral | Yes | Yes | |
+| Ollama | Yes | Yes | |
+| OpenAI | Yes | Yes | |
+| OpenAI compatible | Yes | Yes | |
+| OpenRouter | No | No | Enable or disable only |
+| xAI | No | No | Enable or disable only |
+
+Example of AI provider configuration fields
+
+> **Note:** Providers marked with an asterisk (\*) support setting a custom API key and URL.
+>
+> These settings apply across all GitKraken products used by your organization.
+
+***
+
+## Cloud Patches
+
+Allow developers in your organization to create Cloud Patches that can be shared with others. Cloud Patches are encrypted Git patch files that GitKraken can store in GitKraken-managed or customer-managed storage. Security controls on this page are available for GitKraken cloud organizations only. On-Premise plans manage security settings locally.
+
+> **Use GitKraken-managed storage** when your organization does not have specific data residency or compliance requirements for patch files.
+> **Use customer-managed AWS S3** when your company policies require that patch data remain on infrastructure you control. Self-hosted Cloud Patches require a Business or Enterprise plan.
+
+If this setup is not feasible, please contact our [customer success team](https://www.gitkraken.com/contact).
+
+### Self-Host Cloud Patches with AWS S3
+
+Configure your GitKraken organization to store Cloud Patches on your own infrastructure.
+
+#### What you need to self-host Cloud Patches
+
+- An AWS account with S3 access
+- Admin permissions to apply bucket policies
+- GitKraken Business or Enterprise plan
+
+#### How to configure AWS S3 for Cloud Patches
+
+1. **Create an S3 bucket** and give it a meaningful name (e.g., `gitkraken-cloud-patches`).
+2. **Apply the GitKraken-supplied bucket policy** using the UI template.
+3. **Enter your AWS credentials** into GitKraken:
+   - Bucket name
+   - Access key ID
+   - Secret access key
+   - AWS region
+4. **Test the connection** and save your configuration.
+
+AWS S3 permissions screen for GitKraken Cloud Patches
+
+> **Warning:** GitKraken encrypts all Cloud Patches, even when self-hosted. Only users with access to the patch link and repository permissions can view contents.
+
+***
+
+## Next Steps
+
+- [Learn how to use Cloud Patches](/gk-dev/gk-dev-home/#cloud-patches-pro)
+- [Manage Org Roles](/gk-dev/gk-dev-organization/#roles)
+- [Explore GitKraken.dev Support Home](/gk-dev/gk-dev-home/)
+
+---
+
+## GitKraken Accounts and Licenses
+
+URL: https://help.gitkraken.com/gk-dev/gkdev-accounts-and-licenses/
+Description: Set up and manage your GitKraken account, organization, subscription, licenses, and single sign-on on GitKraken.dev.
+
+Last updated: November 2026
+
+Set up and manage your GitKraken account, organization, subscription, and licenses on GitKraken.dev. A single GitKraken account and organization apply across GitKraken Desktop, GitLens, the GitKraken CLI, and GitKraken.dev.
+
+---
+
+## Manage Your GitKraken Account
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-account/
+Description: Sign in to your GitKraken account on GitKraken.dev, personalize your profile, track your AI credit usage, or delete your account.
+
+Last updated: April 2026
+
+Your GitKraken account provides access to all GitKraken products and services, including GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. Use it to manage your identity, license, and preferences from a single dashboard. Creating a GitKraken account is free. Your license tier (Community, Pro, Advanced, Business, or Enterprise) is determined by your organization's subscription, not by the account itself.
+
+> **Note:** Note that your GitKraken account is not compatible with [Git Integration for Jira](/git-integration-for-jira-cloud/git-integration-for-jira-home-gij-cloud/).
+>
+> We recommend using a single GitKraken account for yourself. Avoid creating duplicate accounts or sharing your account with others.
+
+***
+
+## Quick Start
+
+1. Go to [gitkraken.dev](https://gitkraken.dev?source=help_center) and select a login method: GitHub, GitLab, Bitbucket, Azure DevOps, Google, Microsoft, email, or SSO.
+2. If using email, verify your address via the confirmation link sent to your inbox.
+3. After signing in, click your avatar in the top right to access account settings: display name, avatar, licenses, email preferences, billing, and AI usage.
+4. To update your avatar, navigate to account settings and follow the link to Gravatar. GitKraken uses Gravatar for profile images.
+5. To review your weekly AI credit consumption, go to [gitkraken.dev/account#ai-usage](https://gitkraken.dev/account#ai-usage).
+6. To delete your account, go to **Settings > Account Settings > Delete Account**. This action is GDPR-compliant and cannot be undone.
+
+A single GitKraken account applies across all GitKraken products. Licenses are email-based and tied to one account per person. Avoid creating duplicate accounts.
+
+***
+
+## Sign in or create an account
+
+Go to [gitkraken.dev](https://gitkraken.dev?source=help_center) and choose one of the supported login options:
+
+| Login Method | Type | Notes |
+|---|---|---|
+| GitHub | Git provider | Also used for GitHub Student Developer Pack verification |
+| GitLab | Git provider | |
+| Bitbucket | Git provider | |
+| Azure DevOps | Git provider | |
+| Google | Identity provider | |
+| Microsoft | Identity provider | |
+| Email + password | Direct | Requires email verification via confirmation link |
+| [SSO](/gk-dev/gk-dev-single-sign-on/) | Organization IdP | Available on Advanced or higher plans |
+
+Each login method is tied to your primary email address. If you sign up with email, you’ll need to verify it via a confirmation link.
+
+Choose a connected service to authenticate with GitKraken
+
+***
+
+## Personalize your account
+
+Click your avatar in the top right to:
+
+- Change your display name or avatar
+- Manage your GitKraken licenses
+- Configure email settings
+- View your plan and billing information
+
+Access account and license settings
+
+GitKraken uses [Gravatar](https://gravatar.com) to manage profile avatars. To change your avatar, select your profile image and follow the link to Gravatar. Updates may take several hours to appear.
+
+***
+
+## View your AI usage
+
+Track how many AI credits you've consumed this week and which GitKraken AI features consumed them. Navigate to [gitkraken.dev/account#ai-usage](https://gitkraken.dev/account#ai-usage), or click your avatar and select **AI usage**.
+
+The page shows usage for your account in the organization currently selected in GitKraken.dev. To view usage against a different organization, switch organizations using the top-left dropdown.
+
+View your weekly AI credit consumption, shared credits and add-ons, and a per-feature breakdown
+
+The page is divided into three sections:
+
+- **AI usage details** — Your personal weekly credit consumption (for example, `35.4k/4000k credits this week`). If you are approaching your limit, click **Upgrade your plan** to increase your allotment. If your organization needs more credits beyond its plan, additional credits can be purchased as credit add-ons. See [What are credit add-ons?](/gk-dev/gk-dev-ai-credits-faq/#what-are-credit-add-ons) in the AI Credits FAQ for details.
+- **Organization usage** — Aggregate AI usage for the selected organization and the date the organization's allotment resets (shown in UTC).
+- **Usage breakdown** — The GitKraken AI actions that have consumed credits this period (for example, **Commit Message** or **Explain Changes**), the share of total usage each represents, and — via the <kbd>?</kbd> tooltip — the exact token count consumed by that action. Click **See all AI actions** to view the full list.
+
+Hover the ? icon next to an action to see its description and exact token count
+
+> **Note:** AI credits are consumed based on the amount of content sent to the AI provider. Larger diffs, longer prompts, and repeated requests on the same input all increase token consumption. See [the FAQ](/gk-dev/gk-dev-faq/#ive-consumed-all-my-weekly-tokens-in-1-commit-message-generation-why) for more detail.
+
+***
+
+## Account settings vs. organization settings
+
+Your GitKraken account and your GitKraken organization are managed separately:
+
+- **Account settings** (name, avatar, email, login method) affect only your personal identity. Changes here do not affect other organization members.
+- **Organization settings** (licenses, roles, SSO, teams, billing) affect all members of the organization. Only Owners, Admins, or Billing Contacts can change organization settings.
+
+To manage your account, click your avatar in the top right. To manage your organization, select the organization from the top-left dropdown and navigate to **Settings**.
+
+***
+
+## Delete your account
+
+To permanently delete your account:
+
+1. Go to **Settings > Account Settings**
+2. Click **Delete Account**
+3. Confirm the deletion in the prompt
+
+    > Note: If you are part of a GitKraken organization and not an admin, you’ll need an admin to remove your account before proceeding.
+
+> **Warning:** GitKraken is GDPR-compliant and this action cannot be undone. This action will revoke access to all GitKraken products and services linked to your account.
+
+---
+
+## Manage GitKraken Organizations
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-organization/
+Description: A GitKraken organization in GitKraken.dev controls who on your team has access, what role each person has, and whether they sign in with SSO.
+
+Last updated: March 2026
+
+Create an organization in GitKraken.dev to manage your team’s access, roles, licenses, and SSO. A GitKraken organization applies across GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. Manage your [subscription](/gk-dev/gk-dev-subscription/) to provision and oversee licenses for all GitKraken products.
+
+> **Warning:** Community users are on a single-user plan and cannot perform any organization management. Pro plans and higher can manage users and roles. Advanced plans and higher can also create and manage teams.
+
+***
+
+## Quick Start
+
+To set up an organization and add users:
+
+1. Sign in at [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) and select your organization from the top-left dropdown.
+2. Navigate to **Users** and click **Add Users**.
+3. Enter one or more email addresses and assign a role: Owner, Admin, User, Lead, or Billing Contact.
+4. Click **Add** to send activation emails. Owner, Admin, User, and Lead roles each consume a license. Billing Contact does not.
+5. To organize members into groups, go to the **Teams** tab and create a team.
+
+To import multiple users at once, use **Add Users > Import via CSV** with columns for Email, Username, Role, and optionally Teams. Pro plans and higher are required for user and role management. Team management requires an Advanced or higher plan.
+
+***
+
+## How roles and permissions work
+
+Roles determine what permissions a member has within your organization. There are five roles available:
+
+- **Owner** – Each organization has one owner by default. The owner has full administrative and billing permissions and consumes a license.
+- **Admin** – Has full administrative and billing permissions and consumes a license. Admins cannot change or remove the owner.
+- **User** – Has no administrative permissions and cannot create or manage teams. This role consumes a license.
+- **Lead** – Has access to GitKraken Insights and can manage teams but no other administrative permissions. This role requires GitKraken Insights to be enabled and consumes a license.
+- **Billing Contact** – Manages billing-related settings and receives invoices. This role does not consume a license.
+
+<table class='table table--bordered table--shortcuts'>
+    <thead>
+        <tr>
+            <th>Permission</th>
+            <th>Owner</th>
+            <th>Admin</th>
+            <th>Lead</th>
+            <th>User</th>
+            <th>Billing Contact</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Licensed to use paid GitKraken features</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+        </tr>
+        <tr>
+            <td>Add, edit, and remove users</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+            <th></th>
+            <th>✅</th>
+        </tr>
+        <tr>
+            <td>Create and manage teams</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+            <th>✅</th>
+        </tr>
+        <tr>
+            <td>Manage billing and purchase licenses</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+            <th></th>
+            <th>✅</th>
+        </tr>
+        <tr>
+            <td>[Transfer ownership](/gk-dev/gk-dev-organization/#transfer-ownership) of the organization</td>
+            <th>✅</th>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <td>Connect data sources to GitKraken Insights</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <td>Access and manage GitKraken Insights</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+            <th></th>
+        </tr>
+        <tr>
+            <td>Assign and manage Insights licenses</td>
+            <th>✅</th>
+            <th>✅</th>
+            <th>✅</th>
+            <th></th>
+            <th></th>
+        </tr>
+    </tbody>
+</table>
+
+***
+
+## Add users
+
+To add someone to your organization, go to [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev), open the organization dropdown in the top left, select **Users**, then click **Add Users**.
+
+Access the Add Users screen from the Users tab
+
+You can enter multiple email addresses and select the [role](/gk-dev/gk-dev-organization/#roles) from the dropdown to assign to all users.
+
+Enter emails and assign a role to each new user
+
+Only members with a [role](/gk-dev/gk-dev-organization/#roles) that includes user management permissions can invite others. Adding a user consumes a license from your subscription. If you exceed your license count during this step, a billing summary will appear. Select **Purchase** to complete the transaction and add the users.
+
+Purchase additional licenses if needed when adding users
+
+You can also purchase extra licenses in advance from the [Subscription](/gk-dev/gk-dev-subscription/) section.
+
+***
+
+## Inviting users to your organization
+
+As a **User**, you can invite others to your organization. These invitations must be reviewed and approved by an Owner, Admin, or Billing Contact.
+
+To invite someone:
+
+1. Go to [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev)
+2. Select your organization from the top-left dropdown
+3. Navigate to **Users > Invite Users**
+4. Enter the email address(es) of the person you want to invite
+
+Submit user invitations for approval
+
+Once submitted, Owners, Admins, or Billing Contacts will receive an email notification. They can click **Review** from the email or go to **Users > Review** in the GitKraken interface to approve or deny the invitation. If your organization is at its user limit, approving an invite may prompt a license purchase.
+
+Approvers can approve, deny, or assign licenses to new users
+
+Approvers can approve, deny, or assign licenses to new users
+
+***
+
+## Reallocate licenses
+
+Owners, Admins, and Billing Contacts can remove existing users to free up licenses, then add new users in their place.
+
+> **Note:** Billing Contacts cannot remove or edit Owner or Admin users.
+
+To reallocate a license:
+
+1. Navigate to **Users**
+2. Click **Remove** next to the user you want to remove
+3. Invite or add a new user to use the available license
+
+***
+
+## Import and export users
+
+To import multiple users via CSV, click the **Add Users** button, then choose **Import via CSV**. Be sure your file includes the following columns: `Email`, `Username`, `Role`, `User License`, and optionally `Teams`.
+
+### User Import CSV Format
+
+Your CSV file should include these columns:
+
+| Column | Required | Description |
+|--------|----------|-------------|
+| Email | Yes | User's email address |
+| Username | Yes | User's username |
+| Role | Yes | User's role (Owner, Admin, User, or Billing Contact) |
+| Teams | No | Teams to add the user to (separate multiple teams with semicolons) |
+
+**Example CSV for user import:**
+```csv
+Email,Username,Role,Teams
+john.doe@gitkiraken.com,johndoe,user,Frontend Team;Design Team
+jane.smith@gitkiraken.com,janesmith,admin,Backend Team
+bob.wilson@gitkiraken.com,bobwilson,user,Frontend Team
+ashton.kutcher@gitkiraken.com,ashtonkutcher,user,Design Team
+constance.baker@gitkiraken.com,constancebaker,user,Design Team
+```
+
+> **Note:** When you include teams in the CSV, these must already exist. Otherwise, gitkraken.dev will ignore the teams column. A single semicolon is used to separate multiple teams.
+
+Import multiple users via a formatted CSV file
+
+To export your current user list to CSV, click **Export via CSV**. The export will include columns for Email, Username, Role, User License, and Teams.
+
+Export a CSV of your organization's members
+
+***
+
+## How to organize members into teams
+
+Teams help you organize members within your GitKraken organization. Teams can also create Shared Workspaces to stay aligned on collaborative work and avoid merge conflicts by seeing what files and branches team members are working on.
+
+Members with the Owner, Admin, Lead, or Billing Contact role can create a team from the **Teams** tab in your organization at [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev). Users cannot create or manage teams. For details on creating and working with teams, visit the [Teams](/gitkraken-desktop/teams/) documentation.
+
+### Bulk Import Teams
+
+To import multiple teams via CSV, go to the **Teams** tab and click **Create Team**, then choose **Import via CSV**. This allows you to create multiple teams at once and optionally add existing users to those teams.
+
+#### Team Import CSV Format
+
+Your CSV file should include these columns:
+
+| Column | Required | Description |
+|--------|----------|-------------|
+| Team Name | Yes | Name of the team to create |
+| Users | No | Existing users to add to the team (separate multiple users with semicolons) |
+
+**Example CSV for team import:**
+```csv
+Team,Emails
+Frontend Team,bob.wilson@gitkiraken.com;john.doe@gitkiraken.com
+Backend Team,jane.smith@gitkiraken.com
+Design Team,ashton.kutcher@gitkiraken.com;constance.baker@gitkiraken.com;john.doe@gitkiraken.com
+```
+
+> **Note:** The Users column is optional. If you include users, GitKraken will add existing users to the teams. Multiple users can be specified in a single cell by separating them with semicolons. Teams will be created if they don't already exist.
+
+Use teams to organize members and collaborate efficiently
+
+***
+
+## How to manage organization settings
+
+Access your settings at [gitkraken.dev/settings/organization](https://gitkraken.dev/settings/organization?source=help_center&product=gitkraken_dot_dev). From here, you can view subscription details and update:
+
+- Organization name
+- Ownership
+- SSO setup
+- Organization membership
+
+Update organization settings including name, ownership, and SSO
+
+### Transfer ownership
+
+If you’re the [owner](/gk-dev/gk-dev-organization/#roles) of an organization and want to assign ownership to someone else:
+
+1. Make sure the new owner is already added to the organization
+2. Go to **Settings > Transfer ownership**
+3. Select the user and confirm their email
+4. Click **Transfer Ownership** to finalize the change
+
+> **Note:** Ownership transfers are final unless the new owner reassigns it.
+
+Transfer organization ownership to another member
+
+### Leave an organization
+
+To leave an organization:
+
+1. Navigate to **Settings > Organization**
+2. Click **Leave Organization**
+
+> **Note:** You must be part of another organization and cannot be the current owner. If you are the owner, [transfer ownership](/gk-dev/gk-dev-organization/#transfer-ownership) before leaving.
+
+Leaving an organization will revoke your GitKraken license and access to shared collaboration features.
+
+Leave your current GitKraken organization
+
+### Single sign-on
+
+Single sign-on (SSO) is available for organizations that require it. For setup steps, visit the [Single Sign-On documentation](/gk-dev/gk-dev-single-sign-on/).
+
+### Next Steps
+
+- [Connect an Integration](/gk-dev/gk-dev-integrations/)
+- [Learn how to manage your GitKraken subscription](/gk-dev/gk-dev-subscription/)
+- [Return to GitKraken.dev Support Home](/gk-dev/gk-dev-home/)
+
+---
+
+## Manage GitKraken Subscription and Billing
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-subscription/
+Description: Purchase or cancel GitKraken subscriptions, create quotes for renewals and seat expansions, update billing info, and download past invoices.
+
+Last updated: April 2026
+
+Subscriptions in GitKraken.dev are tied directly to an [organization](/gk-dev/gk-dev-organization/), even if there is only one user.
+
+All members of an organization share the same subscription, and each active member requires a license. Some [roles](/gk-dev/gk-dev-organization/#roles) do not consume a license.
+
+***
+
+## Quick Start
+
+To purchase a new subscription:
+
+1. Go to [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) and sign in.
+2. Select your organization in the left panel and click **Purchase Subscription**.
+3. Set the number of user seats and select a plan tier: Pro, Advanced, Business, or Enterprise.
+4. Enter your organization name, contact details, and payment information, then click **Buy now**.
+
+After purchase, navigate to [gitkraken.dev/users](https://gitkraken.dev/users?source=help_center&product=gitkraken_dot_dev) to assign licenses to organization members.
+
+To add seats to an existing subscription, navigate to **Subscription** and click **Add Seats**. The additional cost is prorated against your current billing cycle. Only Owners, Admins, and Billing Contacts can purchase or modify subscriptions.
+
+***
+
+## How to choose a plan
+
+Use the table below to compare plans and identify the right fit for your organization.
+
+| | Community | Pro | Advanced | Business | Enterprise |
+|---|---|---|---|---|---|
+| Max seats | 1 | 2 | 10 | 100 | 100+ |
+| Private repos | No | Yes | Yes | Yes | Yes |
+| Team management | No | No | Yes | Yes | Yes |
+| Self-hosted Git integrations | No | No | Yes | Yes | Yes |
+| AI features | No | Basic | Org controls | Org-enforced providers | Full |
+| Automations | No | No | Preview | Yes | Enterprise scale |
+| SSO | No | No | Yes | Yes | Yes (includes LDAP) |
+| Self-hosted Cloud Patches (S3) | No | No | No | Yes | Yes |
+| Support response time | Community | 3 business days | 1 business day | 12 hours | 6 hours |
+
+> **Use Community** when you are an individual developer working with local and public repositories only.
+> **Use Pro** when you need private repository access and basic AI features for solo or very small team use (up to 2 seats).
+> **Use Advanced** when your team needs self-hosted Git integrations, team management, SSO, and org-level AI controls (up to 10 seats).
+> **Use Business** when your organization requires higher repo limits, org-enforced AI providers, automations, and customer-managed Cloud Patch storage (up to 100 seats).
+> **Use Enterprise** for 100+ seats, self-hosted deployment options, LDAP/SSO, compliance readiness (HIPAA, GDPR, SOC 2, ISO 27001), and quote-based pricing.
+
+***
+
+## How to purchase
+
+To purchase a subscription for the first time:
+
+1. Visit [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev).
+2. Log in with your [GitKraken account](/gk-dev/gk-dev-account/) or create one.
+3. Select your organization in the left panel, then click **Purchase Subscription**. You’ll need a [role](/gk-dev/gk-dev-organization/#roles) with billing permissions.
+4. Set the number of user seats. Choose the subscription tier that best fits your organization (Pro, Advanced, Business, or Enterprise). Each tier includes a link to learn more.
+5. Enter your organization name, first and last name, and your country or region. If you have a promo code, click **Have a promo code?** to enter it. Click **Payment details** to continue.
+6. Select a payment method and complete the billing information. Then click **Review your order**.
+7. Click the **Buy now** button to complete your purchase.
+8. If you added more licenses than there are users to assign them to, you’ll be redirected to the **Add Users** screen.
+
+> **Note:** If you encounter issues while purchasing and have verified your payment method, please [contact us](https://www.gitkraken.com/billing-issues) for support.
+
+***
+
+## Purchase additional licenses
+
+To purchase additional licenses, you must be an **Admin**, **Owner**, or **Billing Contact** for your organization.
+
+Follow these steps to add licenses to your GitKraken subscription:
+
+1. **Go to your subscription page**
+   Navigate to [gitkraken.dev/subscription](https://gitkraken.dev/subscription?source=help_center&product=gitkraken_dot_dev).
+
+2. **Click "Add Seats"**
+
+The Add Seats button is in the subscription management area.
+
+3. **Enter the number of licenses**
+   A modal appears. Enter how many licenses you want to add. A price preview updates automatically. The amount is **prorated** based on your renewal date.
+   *(Prorated means you pay only for the remaining time until your next renewal.)*
+
+The modal lets you select the license quantity and preview the price.
+
+4. **Complete your purchase**
+   When ready, click **Purchase** to complete the transaction.
+
+5. **Allocate new licenses**
+   After purchase, go to [gitkraken.dev/users](https://gitkraken.dev/users?source=help_center&product=gitkraken_dot_dev) to assign licenses to users.
+
+For more information, see [Managing Roles, Users, Teams, SSO](https://help.gitkraken.com/gk-dev/gk-dev-organization/).
+
+***
+
+## How to create a quote
+
+You can generate a formal quote for subscription renewals or mid-cycle upgrades (such as adding seats or changing plans) directly from the Edit Plan page. This is useful when your organization or reseller needs a quote document before approving a purchase.
+
+Quotes are available to **Owners**, **Admins**, **Billing Contacts**, and **Resellers**.
+
+> **Warning:** **Self-service quote limitations:** Quotes for more than 10 seats and quotes for mid-cycle plan upgrades cannot be generated through GitKraken.dev. For these requests, please contact our [Customer Success team](https://www.gitkraken.com/sales-inquiries) for hands-on assistance.
+
+To create a quote:
+
+1. **Go to the Edit Plan page**
+   Navigate to [gitkraken.dev/subscription/edit](https://gitkraken.dev/subscription/edit?source=help_center&product=gitkraken_dot_dev).
+
+2. **Configure the desired changes (optional, only if you want to modify the subscription)**
+   Select a plan tier and adjust the number of seats as needed. The page will display a **Total due** (the immediate prorated charge) and a **Renewal preview** (the cost at your next renewal).
+
+3. **Click "Create quote"**
+   The **Create quote** button is located at the bottom-left of the Edit Plan page.
+
+The Create quote button appears on the Edit Plan page after configuring your changes.
+
+4. **Confirm the quote request**
+   A dialog will ask you to confirm that you want to generate a quote for the currently selected prorated changes. Click **Confirm** to proceed.
+
+Confirm your quote request before it is generated.
+
+5. **View your quotes**
+   Once the quotes are ready, a dialog will display buttons to access each quote — for example, **View Renewal Quote** and **View Prorated Charges Quote**. Click a button to open the quote page where you can review, download, or print it.
+
+Links to your generated quotes are displayed after creation.
+
+> **Note:** Creating a quote does not modify your subscription or trigger a charge. It only generates a quote document for review.
+
+### What quotes are generated
+
+The type of quote depends on the changes you configured:
+
+- **Renewal quote** — Always generated. Shows the cost of your subscription at the next renewal date with the selected plan and seat count.
+- **Prorated charges quote** — Additionally generated when the changes include a mid-cycle upgrade (such as adding seats or upgrading to a higher plan tier). Shows the immediate prorated amount due for the remainder of the current billing cycle.
+
+Each quote document includes the organization name, plan, number of seats, unit price, total cost, renewal period (start and end dates), purchase terms, and a 30-day expiration date.
+
+***
+
+## Cancel
+
+You can cancel your subscription at any time. To do so:
+
+1. Log in to [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev)
+2. Select your organization
+3. Go to **Subscription** in the left panel
+4. Click **Cancel** and follow the prompts to confirm cancellation
+
+Once canceled, your subscription remains active until the end of the current billing period. After that, all members will lose access to the subscription.
+
+Organizations with a pending cancellation will be labeled as **non-renewing**. Once fully expired, they will appear as **canceled**.
+
+> **Note:** Only the Owner, Admins, and Billing Contacts can cancel subscriptions.
+
+***
+
+## How to reactivate a canceled subscription
+
+You can reactivate a canceled subscription anytime:
+
+1. Log in to [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev)
+2. Select your organization
+3. Go to **Subscription** in the left panel
+4. Click **Keep GitKraken**
+
+If the subscription is labeled **non-renewing** and still active, reactivation won’t trigger a charge until your next renewal or if you upgrade your plan.
+
+***
+
+## How to update your billing method
+
+To update your billing method:
+
+1. Visit [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev)
+2. Select your organization
+3. Go to **Subscription** in the left panel
+4. Click **Update** to modify or switch payment methods
+
+Update or change your billing method
+
+***
+
+## How to view and download invoices
+
+You may view your billing history from [gitkraken.dev/subscription/history](https://gitkraken.dev/subscription/history?source=help_center&product=gitkraken_dot_dev) or by navigating to **Subscription > View Billing History**.
+
+You can select **Download PDF** to retrieve past invoices. The Owner and Billing Contacts will also receive an invoice email at the end of each billing cycle.
+
+Access and download past invoices from your billing history
+
+***
+
+## Next Steps
+
+- [Assign licenses to users](/gk-dev/gk-dev-organization/#add-users)
+- [Set up Single Sign-On (SSO)](/gk-dev/gk-dev-single-sign-on/)
+- [Explore GitKraken.dev Home](/gk-dev/gk-dev-home/)
+
+---
+
+## GitKraken Student Pack
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-student-pack/
+Description: Get a free 6-month trial of GitKraken Pro features for students verified through the GitHub Student Developer Pack.
+
+Last updated: March 2026
+
+GitKraken offers a free Student Pack for students to use GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev.
+
+This plan is a 6 month free trial of Pro features for students who are verified on GitHub Student Developer Pack.
+
+After the 6 month free trial, you can upgrade to a Pro subscription at a discounted rate.
+
+> **Warning:** The 6 month free trial starts from the original Student account creation date. If you were previously on the Student Plan prior to the introduction of the 6 month length you retroactively have used your free period and will need to upgrade to regain access. [See gitkraken.dev/student for more info](https://www.gitkraken.dev/student).
+
+## Quick Start
+
+To activate the Student Pack:
+
+1. Verify student status through the [GitHub Student Developer Pack](https://education.github.com/pack).
+2. Go to [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) and create an account using the **GitHub** sign-in option. Other sign-in methods will not sync the student license.
+3. Navigate to [gitkraken.dev/student](https://gitkraken.dev/student?source=help_center&product=gitkraken_dot_dev) and click **Start trial**.
+4. Confirm activation at [gitkraken.dev/subscription](https://gitkraken.dev/subscription?source=help_center&product=gitkraken_dot_dev). The subscription page should show an active Student trial.
+
+The 6-month trial starts from the original account creation date and cannot be restarted by deleting and recreating the account. When the trial is close to expiring, a notification appears in the app and is sent to your registered email. Upgrade to Pro at a discounted rate from [gitkraken.dev/student](https://gitkraken.dev/student?source=help_center&product=gitkraken_dot_dev).
+
+***
+
+# What is in the GitKraken Student Pack
+
+| Product | Included | Features |
+|---|---|---|
+| GitKraken Desktop | Yes | Pro features for 6 months |
+| GitLens | Yes | Pro features for 6 months |
+| GitKraken CLI | Yes | Pro features for 6 months |
+| GitKraken.dev | Yes | Pro features for 6 months |
+
+# How to get the Student Pack
+
+Follow the steps in the [Quick Start](#quick-start). The key requirements are:
+
+1. Verify your student status through the [GitHub Student Developer Pack](https://education.github.com/pack).
+2. Create your GitKraken account using the **GitHub sign-in method** (other sign-in methods will not sync the student license).
+3. Activate the trial at [gitkraken.dev/student](https://gitkraken.dev/student).
+
+Verify your student status on GitHub
+
+Confirm activation on the Subscription page
+
+> **Warning:** You must create the account using the GitHub account creation method to synchronize the Student Pack license. Deleting and recreating your GitKraken account will not restart the trial period.
+
+# How to upgrade to a Pro subscription
+
+When the 6 month free trial is about to end, you will be notified both in the app and in the email you used to sign up.
+
+You can upgrade to a Pro subscription at a discounted rate following the instructions in the email. In the checkout process, verify the discount code is applied.
+
+If you previously had the Student Pack you can navigate to [gitkraken.dev/student](https://gitkraken.dev/student) for purchasing options.
+
+---
+
+## Configure Single Sign-On (SSO) for GitKraken
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-single-sign-on/
+Description: Connect your identity provider to your GitKraken organization in GitKraken.dev and enforce SAML single sign-on (SSO) on verified email domains.
+
+Single Sign-On (SSO) lets organization Owners and Admins enforce centralized authentication for all GitKraken users on verified email domains. SSO is supported only for GitKraken cloud organizations; On-Premise plans are not supported.
+
+Once your organization has set up SSO with an Identity Provider (IdP), the Owner or an Admin can link the GitKraken organization to that IdP. After linking, users associated with the IdP can log in to GitKraken apps and services.
+
+> **Note:** SSO is available with a GitKraken Advanced, Business, or Enterprise subscription. It is also included in the 30-day multi-user trial.
+
+## Quick Start
+
+GitKraken SSO uses SAML 2.0.
+
+To configure SSO for your organization:
+
+1. Sign in at [gitkraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) as an Owner or Admin.
+2. Navigate to **Settings > Single sign-on** and click **Set up SSO**.
+3. Enter a connection name, your base domain (e.g., `yourcompany.com`), and credentials from your IdP: Metadata URL, raw Metadata, or Certificate.
+4. Click **Create Connection**.
+5. Add the provided DNS TXT record at your domain registrar, then return to GitKraken.dev and click **Verify Ownership**.
+6. Enable the SSO toggle. Optionally enable Just-in-time (JIT) provisioning to auto-add verified users on first login.
+
+The SSO callback URL for all IdPs is `https://api.gitkraken.com/oauth/sso/callback`.
+
+***
+
+## What is single sign-on (SSO)?
+
+[Single sign-on](https://en.wikipedia.org/wiki/Single_sign-on) (SSO) is an authentication method that lets users sign in once and gain access to multiple, independent software systems without needing to re-enter their credentials.
+
+A typical SSO setup connecting users, identity providers, and apps
+
+Here are some important terms related to SSO:
+
+**Directory Server:** A directory server stores information about organizational “objects” such as printers, computers, shared folders, users, or groups. These objects may be organized hierarchically.
+
+Examples:
+* [Microsoft Active Directory](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/ad-ds-getting-started)
+* [Oracle Identity Governance (OIG) Suite](https://www.oracle.com/security/identity-management/governance/)
+* [JumpCloud](https://jumpcloud.com/)
+
+**Identity Provider (IdP):** An IdP manages identity information and provides authentication services. It stores users, groups, and apps that rely on it to authenticate logins.
+
+Examples:
+* [Azure Active Directory](https://azure.microsoft.com/)
+* [Okta](https://www.okta.com/)
+* [Google Identity Platform](https://cloud.google.com/identity-platform)
+
+Identity providers authenticate users on behalf of other apps, using a protocol called **OAuth**. This ensures the third-party apps can verify a user without needing access to their password.
+
+**Third-party applications:** These are the services that use an IdP to authenticate users. Users are redirected to the IdP to log in, then returned to the application once verified.
+
+Examples:
+* [GitKraken](https://www.gitkraken.com/)
+* [Slack](https://slack.com/)
+* [Jira](https://www.atlassian.com/software/jira)
+
+***
+
+## How SSO works in GitKraken
+
+GitKraken is a third-party application in this context. The Owner or an Admin of a GitKraken organization can set up SSO.
+
+### Which identity providers does GitKraken support?
+
+GitKraken supports SAML 2.0 for SSO. Any identity provider (IdP) that supports SAML 2.0 is compatible.
+
+### Which plans include SSO?
+
+SSO requires a GitKraken Advanced, Business, or Enterprise subscription, or a 30-day multi-user trial. To support multiple domains, GitKraken Enterprise or the multi-user trial is required.
+
+### How SSO enforcement works
+
+- SSO is enforced at the **domain level**:
+  - Users whose account emails match a verified SSO domain must log in via SSO.
+  - Owners and Admins can log in using any method.
+
+- SSO is also enforced at the **organization level**:
+  - All users matching a verified domain must be part of the GitKraken organization.
+  - Users with unmatched domains must be removed before SSO can be enabled.
+
+- Additional rules:
+  - Users cannot create other organizations or subscriptions.
+  - Users cannot leave the organization or change their email/password.
+  - Existing accounts with other organizations/subscriptions can keep them, but can’t access them until they are part of the organization and sign in with SSO.
+
+### How just-in-time provisioning (JIT) works
+
+JIT can be enabled at [GitKraken.dev > Settings > SSO](https://gitkraken.dev/settings/sso?source=help_center&product=gitkraken_dot_dev). When JIT is active and a user logs in successfully via SSO, they will automatically join the organization and consume a license.
+
+Note: JIT only works if there are available licenses. If none are available, users will not be added.
+
+### What the SSO login experience looks like
+
+- On the login screen, select **SSO** to sign in.
+- If a user tries to log in using a method other than SSO and matches a managed domain, they’ll see a message requiring SSO.
+- If a user logs in with SSO but is not part of the organization, they’ll be prompted to contact an admin.
+- Owners and Admins may sign in using any supported method.
+
+> **Note:** GitKraken SSO does not support signing in through the Identity Provider's dashboard.
+
+***
+
+## Set up SSO
+
+1. Log in to [GitKraken.dev](https://gitkraken.dev?source=help_center&product=gitkraken_dot_dev) as an Owner or Admin.
+2. Navigate to **Settings > Single sign-on** in the left sidebar.
+3. Click **Set up SSO**.
+   - If existing connections appear, you may delete them to start from a blank state.
+4. Complete the connection form:
+   - **Connection name**: Name shown to users in GitKraken.
+   - **Domain**: Use the base domain (e.g., gitkraken.com).
+   - **Identity URL**: Provided by GitKraken, paste this into your IdP.
+   - **Credentials**: Choose Metadata URL, raw Metadata, or Certificate. Paste in values from your IdP.
+   - Click **Create Connection** when done.
+5. Verify domain ownership:
+   - Copy the TXT record provided.
+   - Log in to your DNS provider and add the record.
+   - Return to GitKraken and click **Verify Ownership**.
+   - Note: DNS changes may take minutes or hours to propagate.
+6. (Optional) Add additional domains:
+   - If users span multiple domains, click **Add Connection** and repeat steps 4 and 5.
+7. Enable SSO:
+   - Ensure connections in the table are enabled (the presence of **Disable** means it is enabled).
+   - Turn on the **Enable SSO** switch at the top.
+   - You may be prompted to remove users with unmatched domains or to add external GitKraken users to your organization.
+   - You may cancel and add more domains if needed.
+   - (Optional) Enable JIT to allow new users to auto-join when signing in with SSO (requires available licenses).
+
+SSO is now enabled and enforced across GitKraken for your domains. Be sure to test your setup. If you run into issues, contact GitKraken support.
+
+***
+
+## Example Identity Provider (IdP) setup instructions
+
+> **Note:** These are example instructions to help you with Identity Provider setup. In most cases all you will need from us is the callback URL: https://api.gitkraken.com/oauth/sso/callback. If you need assistance please contact your IdP administrator or consult the IdP documentation for help.
+
+| Provider | Setup steps |
+|---|---|
+| **G Suite** | [How to create a SAML application in G Suite](#g-suite) |
+| **Azure Active Directory** | [How to create a SAML application in Azure Active Directory](#azure-active-directory) |
+| **Okta** | [How to create a SAML application in Okta](#okta) |
+| **Ping Identity** | [How to create a SAML application in Ping Identity](#ping-identity) |
+
+### G Suite
+
+How to Create a SAML Application in G Suite:
+
+1. Go to https://admin.google.com/
+2. Click on *Apps* and then *Web and mobile apps*.
+
+Navigate to Web and mobile apps
+
+3. Click on *Add app*.
+
+Add a new application
+
+4. Click *Add custom SAML app*.
+
+Choose to add a custom SAML app
+
+5. Type in your app name (e.g., GitKraken SSO).
+
+Name your SAML app
+
+6. Copy your *SSO URL* and *Certificate*.
+
+Retrieve SSO URL and certificate
+
+7. Enter the callback URL <code>https://api.gitkraken.com/oauth/sso/callback</code> for both *ACS URL* and *Entity ID*.
+
+Input ACS URL and Entity ID
+
+8. Add desired attributes and click *Finish*.
+
+Configure attributes
+
+9. Click *TEST SAML LOGIN*.
+
+Test your SAML login
+
+10. Click *ALLOW ACCESS*.
+
+Grant access to the app
+
+11. Select *ON for everyone* and save.
+
+Enable the app for all users
+
+Now you are all set to [set up your SSO on a GitKraken Organization](/gk-dev/gk-dev-single-sign-on/#setup-sso).
+
+### Azure Active Directory
+
+How to create SAML application in Azure Active Directory:
+
+1. In a browser, go to Azure login portal.
+2. Enter your azure credentials and login.
+3. Go to *Azure Active Directory* from search bar.
+4. In the left menu click on *Enterprise applications*.
+
+5. Click on *New application* from the top of the page.
+
+6. Select *Create your own application*.
+
+7. Give your application name (such as "GitKraken SSO") and select "Integrate any other application you don't find in the gallery (Non-gallery)".
+
+8. Select *Single sign-on* from the left sidebar and then choose *SAML*.
+
+9. Click the edit icon in the top right corner to configure SAML.
+
+10.  Input the *Entity ID* URI and *Reply URL*. Both of these should direct to `https://api.gitkraken.com/oauth/sso/callback` for GitKraken SSO.
+
+Now you are all set to [setup your SSO on a GitKraken Organization](/gk-dev/gk-dev-single-sign-on/#setup-sso)
+### Okta
+
+> **Note:** Logging through Okta Dashboard is not supported.
+
+How to Create SAML Application in Okta:
+
+1. In a browser go to the Okta login page.
+2. Enter your Okta credentials and login.
+3. Go to admin dashboard and select *Applications* in navigation bar.
+
+4. Click on *Add Application*.
+5. Select *Create New App*.
+
+6. Select *SAML 2.0* as a Sign on Method and click to next button.
+
+7. Enter a name of application (such as "GitKraken SSO").
+
+8. Configure SAML Integration. The *Single sign on URL* and *Audience URI* fields should direct to `https://api.gitkraken.com/oauth/sso/callback`.
+
+Step 9: Scroll down to the attribute statement and fill in the optional fields.
+
+Step 10: Select “I am an Okta customer adding an internal app” from option menu and then click to finish.
+
+Now you are all set to [setup your SSO on a GitKraken Organization](/gk-dev/gk-dev-single-sign-on/#setup-sso)
+
+### Ping Identity
+
+How to Create SAML Application in Ping Identity
+
+1. Go to https://www.pingidentity.com/en/account/sign-on.html
+
+2. Create an account or sign in your existing one.
+
+3. Go to the home page and click on *Add Environment*.
+
+4. Select the appropriate solution based on your need (this example uses *Customer solution*) and click *Next*.
+
+5.	Select *PingOne SSO*, then click *Next*.
+
+6.	Type in your environment name (in *TRIAL ENVIRONMENT NAME*), then click *Finish*. Now your environment is created. Go ahead and click on it.
+
+7.	Select Identities to add some users. Once you are done adding them click on Groups, and then click on the plus button to add a group. (Make sure to add users with their email addresses).
+
+8.	Select *Groups*, then click on the plus button to add a group. Once you have that, you can add the users to your group.
+
+9.	Select *Connections*.
+
+10.	Click on the plus button.
+
+11.	Enter a name for your application, then select *SAML Application*. Next click on the *Configure* button which appears once you select your application type.
+
+12.	Select *Manually Enter*. Type in the URL for *ACS URLs* and *Entity ID*, then click on *Save*.
+(URL: `https://api.gitkraken.com/oauth/sso/callback`)
+
+13.	Click on the toggle button so the users would have access to your application.
+
+14.	Click on *Attributes* then add email as your new attribute.
+
+15. Time to add the group we created in Step 8.
+
+16.	Select the pencil icon pictured below.
+
+17.	Click on the plus icon to add the group, then click on *Save*.
+
+18.	Go to the *Configuration* tab to copy your *IDP Metadata URL* and download your metadata (*Download Metadata* button).
+
+19.	Log into [gitkraken.dev/settings/sso](https://gitkraken.dev/settings/sso?source=help_center&product=gitkraken_dot_dev) and select "Setup SSO". Type in your Connection name and Domain.
+
+20.	Then use the *IDP Metadata URL* and *Metadata* from step 18 for *Metadata URL* and *Metadata*. Click on *Create Connection*
+
+21.	Now the users who were added in step 7 can *Sign in with SSO*.
 
 ---
 
 ## Security Information for GitKraken.dev
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-security/
+Description: Check what data GitKraken.dev collects for each cloud service, where it is stored, how it is encrypted, and how to request a SOC 2 report.
 
-### Information Collection/Storage
+Last updated: March 2026
 
-| Service | Data Collected | Transfer Security | Storage Location | Storage Security |
-|---|---|---|---|---|
-| Workspaces/Insights | Repo metadata, issues/PRs | TLS | MongoDB Atlas | AES-256 |
-| Teams & Users | Repo-relative file paths, lines changed, branch name, first commit SHA | TLS | MongoDB Atlas | AES-256 |
-| Subscriptions | Billing info: last four digits, name, type, zip, country | TLS | MongoDB Atlas | AES-256 |
-| Launchpad | Metadata for issues/pull-requests/URLs | TLS | Postgres (RDS) | AES-256 |
-| Cloud Patches | Patch metadata + patch content | TLS | Postgres (info) + AWS S3 (content) | SSE-S3 (AES-256) |
+GitKraken.dev encrypts all data in transit (TLS) and at rest (AES-256). This applies to GitKraken cloud organizations only; On-Premise deployments manage data locally. SOC 2 reports are available for Business and Enterprise customers through the [Trust Center](https://trust.gitkraken.com/).
 
-### SOC2
+***
 
-GitKraken and its tools are SOC 2 Certified. To request a copy of the SOC2 report, visit the GitKraken Trust Center (trust.gitkraken.com). An MNDA is required to receive the report.
+## What data does GitKraken.dev collect and how is it secured?
 
-SOC 2 reports are only available for Business and Enterprise customers.
+| Service | What information are we collecting | How is this information secured in the transfer| Where is this information stored | How is this information secured in storage |
+| --- | --- | --- | --- | --- |
+| Workspaces/Insights | Repo meta-data issues/PR’s | Encrypted with TLS | MongoDB Atlas | Encrypted at rest (AES-256) |
+| Teams & Users | Repo-relative file paths, number of lines changed, name of branch currently checked out, first commit SHA of the repository | Encrypted with TLS | MongoDB Atlas | Encrypted at rest (AES-256) |
+| Subscriptions | Billing info: lastFour, name, type (credit card, paypal, ach...), zip, country, creditCard type (mastercard, visa...) | Encrypted with TLS | MongoDB Atlas | Encrypted at rest (AES-256) |
+| Launchpad | Storing meta-data for issues/pull-requests/URLs | Encrypted with TLS | Postgres (RDS) | Encrypted at rest (AES-256) |
+| Cloud Patches | Info related to the patch (repo name/URL/provider/base branch name/etc.) + the patch content itself. | Encrypted with TLS | Patch info is stored in a Postgres database, patch content is stored in AWS S3. | SSE-S3, which uses 256-bit Advanced Encryption Standard (AES-256) |
+
+## How to request a SOC 2 report
+GitKraken and its tools are SOC 2 certified. To request a copy of the SOC 2 report, visit the [Trust Center](https://trust.gitkraken.com/) to start the request process. An MNDA (Mutual Non-Disclosure Agreement) is required before the report can be shared. Any member of a Business or Enterprise organization can initiate the request.
+
+> **Note:** SOC 2 reports are only available for Business and Enterprise customers.
 
 ---
 
-## Security Controls & Cloud Patch Configuration
+## GitKraken Trials
 
-URL: https://help.gitkraken.com/gk-dev/gk-dev-security-controls/
+URL: https://help.gitkraken.com/gk-dev/gk-dev-trials/
+Description: Start a 14-day individual Pro trial in GitKraken Desktop or GitLens, or a 30-day Business trial for your team in GitKraken.dev.
 
-GitKraken provides centralized security settings to help your organization control data-sharing features, enforce compliance, and manage where Git patches are stored.
+Last updated: March 2026
 
-### Quick Start
+GitKraken offers trial access to paid features so individual developers and teams can evaluate the platform before purchasing. Two trial types are available: a 14-day individual Pro trial and a 30-day multi-user Business trial. Each trial type has different eligibility, scope, and duration.
 
-To manage AI features and provider access:
-1. Sign in at gitkraken.dev as an Owner, Admin, or Billing Contact.
-2. Navigate to Settings > Security Controls > AI Features to enable or disable GitKraken AI features for all organization members. Requires an Advanced or higher plan.
-3. To restrict which AI providers are permitted, go to Settings > Security Controls > Enforce AI providers (Business+ plans required).
-4. Enable the toggle, then configure each provider: allow it, block it, or enforce a specific API key and endpoint URL.
+***
 
-To self-host Cloud Patches on your own AWS S3 bucket:
-1. Create an S3 bucket and apply the GitKraken-supplied bucket policy.
-2. Enter your bucket name, access key ID, secret access key, and AWS region under Settings > Security Controls > Cloud Patches.
-3. Test the connection and save.
+## Trial options
 
-### GitKraken AI Features
+GitKraken offers two types of trials:
 
-GitKraken AI features can suggest code or perform smart actions to improve your workflow. These features may require sending code snippets to GitKraken AI or third-party providers.
+| | 14-Day Individual Trial | 30-Day Business Trial |
+|---|---|---|
+| Duration | 14 days | 30 days |
+| Products | GitKraken Desktop or GitLens (independent per app) | All GitKraken products |
+| Features included | Pro features in the respective app | Full platform: multi-user management, SSO, Workspaces |
+| Seats | 1 (individual) | Multiple users with license management |
+| How to start | Log into GitKraken Desktop or GitLens for the first time | Add one or more users at [gitkraken.dev/users](https://gitkraken.dev/users) |
+| Eligibility | One trial per product per account | One Business trial per user; Owners cannot restart after expiry |
 
-#### Manage AI Feature Access
+> **Choose the 14-day trial** when you want to evaluate Pro features in GitKraken Desktop or GitLens individually before purchasing.
+> **Choose the Business trial** when you want to evaluate the full GitKraken platform with your team, including SSO setup, license management, and shared Workspaces.
 
-To enable or disable GitKraken AI features for all organization members:
-- Go to Settings > Security Controls > AI Features
-- Requires owner, admin, or billing contact role
-- Available on Advanced+ plans
+To compare plan features, visit the [GitKraken pricing page](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev).
 
-#### Enforce AI Providers
+***
 
-Organizations on Business+ plans can enforce restrictions on which AI providers are allowed. To configure:
-1. Go to Settings > Security Controls > Enforce AI providers.
-2. Enable the toggle to display supported providers.
-3. For each provider: Enable or Disable. Some providers also support setting an API Key and custom URL.
+## Start a 14-day trial
 
-**Supported providers:** Anthropic, Azure, DeepSeek, GitHub Copilot, GitKraken AI, Google, Hugging Face, Mistral, Ollama, OpenAI, OpenAI compatible, OpenRouter, xAI.
+Both GitKraken Desktop and GitLens offer a [14-day trial](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken_dot_dev). You can start a trial by logging into the respective app with your GitKraken account for the first time.
 
-Providers marked with asterisk (*) support setting a custom API key and URL: Anthropic, Azure, Google, Hugging Face, Mistral, Ollama, OpenAI, OpenAI compatible.
+Each trial is independent, and so starting a trial in one product does not activate it for the other.
 
-### Cloud Patches
+***
 
-Allow developers to create Cloud Patches that can be shared with others. Cloud Patches are encrypted Git patch files stored in GitKraken-managed or customer-managed storage.
+## Start a Business trial
 
-#### Self-Host Cloud Patches with AWS S3
+1. Visit [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev)
+2. Log in using your GitKraken account
+3. Navigate to [Users](https://gitkraken.dev/users?source=help_center&product=gitkraken_dot_dev)
+4. Add one or more users
+5. Once users are added, the organization-wide trial begins
 
-Requirements:
-- An AWS account with S3 access
-- Admin permissions to apply bucket policies
-- GitKraken Pro or Enterprise plan
+Business trials include:
 
-Setup Steps:
-1. Create an S3 bucket (e.g., "gitkraken-cloud-patches").
-2. Apply the GitKraken-supplied bucket policy.
-3. Enter your AWS credentials into GitKraken: bucket name, access key ID, secret access key, AWS region.
-4. Test the connection and save.
+- 30 days of full access
+- Support for multiple users and license management
+- SSO setup and workspace configuration
 
-GitKraken encrypts all Cloud Patches, even when self-hosted. Only users with access to the patch link and repository permissions can view contents.
+> **Warning:** Each user can only join one Business trial. Owners can’t start another Business trial after the first one ends.
+
+***
+
+## Next Steps
+
+- [Set up your organization](/gk-dev/gk-dev-organization/)
+- [Manage billing and licenses](/gk-dev/gk-dev-subscription/)
+- [Explore GitKraken.dev features](/gk-dev/gk-dev-home/)
+
+---
+
+## GitKraken Accounts and Licenses FAQ
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-faq/
+Description: Get answers about GitKraken trials, account ownership transfers, invoices, payment options, and what happens when a subscription expires.
+
+Last updated: April 2026
+
+GitKraken accounts are email-based and apply across GitKraken Desktop, GitLens, GitKraken CLI, and GitKraken.dev. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
+
+***
+
+## GitKraken automatically put me in a trial. Is there a way to use the app without the trial?
+
+All new GitKraken accounts automatically begin a 14-day trial of all paid features.
+
+If you plan to use the free version, simply let the trial expire—GitKraken will revert to the free plan.
+
+If you have questions, please [contact our sales team](https://www.gitkraken.com/sales-inquiries).
+
+***
+
+## I just subscribed but I still see FREE in the lower right corner.
+
+First, navigate to [gk.dev](gitkraken.dev), then select the dropdown in the top left and select your licensed organization.
+
+Select your default organization on gk.dev
+
+Then sign out, and back in to the GitKraken Desktop client.
+
+To do so, navigate to:
+<em class='context-menu'><i class="fa fa-bars"> *  <i class='fa fa-caret-right'>* Sign into a different account*
+
+***
+
+## Can I transfer account ownership?
+
+Yes. If you're the `Owner` of a **Paid** subscription, you can [transfer ownership](/gk-dev/gk-dev-organization/#transfer-ownership) to another user from [gitkraken.dev/settings/organization](https://gitkraken.dev/settings/?source=help_center&product=gitkraken_dot_dev).
+
+Transfer ownership screen in GitKraken.dev
+
+***
+
+## How do I transfer ownership if I only have a single license?
+
+First, add the new user as a [Billing Contact](/gk-dev/gk-dev-organization/#roles)—this doesn’t consume a license. Then transfer ownership.
+
+***
+
+## Do I need a license to manage users?
+
+Licensed <kbd>Owner</kbd> or <kbd>Admin</kbd> users can manage others. An unlicensed <kbd>Billing Contact</kbd> can view, add, or remove general users.
+
+The <kbd>User</kbd> role does not have permissions to edit users.
+
+***
+
+## Can I pay using a Purchase Order?
+
+For GitKraken Pro, Advanced, and Business plans, we accept only credit card payments. Purchase orders are accepted for [GitKraken On-Premise or On-Premise Serverless](https://gitkraken.com/pricing). [Contact our sales team](https://www.gitkraken.com/sales-inquiries) for more info.
+
+***
+
+## When are invoices sent?
+
+Invoice copies are emailed immediately to the purchaser (Owner or Billing Contact) from `accounting@gitkraken.com`. You can also download them from your [Billing History](https://gitkraken.dev/subscription/history?source=help_center&product=gitkraken_dot_dev).
+
+***
+
+## I'm a single-user. What should I enter in the Organization/Company field?
+
+Use a value of your choice—common options include "Personal" or "Self".
+
+***
+
+## Where is my license key?
+
+Your license is email-based. There is no key. All licenses are managed at [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev). Any added users receive an activation email.
+
+***
+
+## Can I use GitKraken Pro on multiple computers?
+
+Yes! Your license is tied to your email address, not to a specific device.
+
+***
+
+## What happens when my subscription expires?
+
+Your GitKraken Desktop will revert to the free version. You won’t lose any data, but private repos will be inaccessible, and you’ll have access to only one [profile](/gitkraken-desktop/profiles/).
+
+If you're using the Serverless client, the app locks upon expiration until a new license file is applied.
+
+***
+
+## I need my credit card info removed after purchase.
+
+Please [contact our accounting team](https://www.gitkraken.com/billing-issues?source=help_center&product=gitkraken_dot_dev). Most requests are completed within one business day.
+
+***
+
+## I've consumed all my weekly tokens in 1 commit message generation, why?
+
+AI credits are consumed based on the size of the content sent to the AI provider, not the number of actions you take. A single commit message generation against a large diff — many modified files, or very large files — can consume a significant portion of your weekly allotment in one request.
+
+To reduce consumption:
+
+- Generate commit messages on smaller, more focused changesets.
+- Avoid re-running generation on the same diff; each attempt counts against your allotment.
+- If you regularly work on large changesets, [upgrade your plan](https://gitkraken.dev/subscription?source=help_center&product=gitkraken_dot_dev) to increase your weekly credit allotment.
+
+You can review your remaining credits, the per-feature breakdown, and the reset date at [gitkraken.dev/account#ai-usage](/gk-dev/gk-dev-account/#view-your-ai-usage).
+
+***
+
+## My Student Plan is not activating.
+
+Please follow these instructions exactly, [Student Pack Activation](https://help.gitkraken.com/gk-dev/gk-dev-student-pack/). Skipping a step or not activating the account as outlined can fail to attach the benefits.
+
+## I have reached out to Support regarding my Student Benefits and have not received a response.
+
+While we try to get to everyone who reaches out, a response is not guaranteed to all users. This includes any users who are on Student and Community plans. We encourage all users to engage in our community and utilize our self service resources.
+
+---
+
+## GitKraken Reseller Guide
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-reseller/
+Description: Register as a reseller in GitKraken.dev, then purchase and manage GitKraken subscriptions, billing, and payment methods for customer organizations.
+
+Last updated: April 2026
+
+Third-party resellers purchase and manage GitKraken subscriptions in GitKraken.dev on behalf of customer organizations. Resellers have a dedicated **Reseller** role that provides access to subscription management for the organizations they manage, including billing, payment methods, and plan changes. Available plans for reseller purchase include Pro, Advanced, Business, and Enterprise.
+
+| Step | New Organization | Existing Organization |
+|---|---|---|
+| 1 | Create account with reseller email | Log in to existing account |
+| 2 | Purchase subscription at [gitkraken.dev/purchase](https://gitkraken.dev/purchase) | Select customer org from dropdown |
+| 3 | Add customer as Billing Contact | Go to Subscriptions > Edit Plan |
+| 4 | Transfer ownership to customer | Increase seat count |
+| 5 | Customer accepts activation link (7-day expiry) | Additional licenses are active immediately |
+
+***
+
+## Quick Start
+
+To get started as a reseller:
+
+1. Visit [gitkraken.dev/reseller](https://gitkraken.dev/reseller?source=help_center) and register or sign in using your reseller email address. Your account will automatically be associated with the customer organizations linked to your email.
+2. Use the organization selector in the top-left to navigate to a customer organization.
+3. Go to **Subscription** to manage billing, payment methods, and plan changes for that organization.
+
+To purchase a new organization subscription, go to [gitkraken.dev/purchase](https://gitkraken.dev/purchase?source=help_center), set the seat count, enter the customer's organization name, and provide your payment details. After purchase, add the customer as a **Billing Contact** under **Users**, then transfer ownership under **Settings > Organization**. The customer receives an activation link valid for 7 days.
+
+***
+
+## How to register as a reseller
+
+To access the reseller experience, visit [gitkraken.dev/reseller](https://gitkraken.dev/reseller?source=help_center). This takes you to a dedicated registration and sign-in flow for resellers.
+
+1. **Register or sign in** using your reseller email address.
+2. Your account will automatically be associated with the customer organizations linked to your email.
+3. Once signed in, use the **organization selector** in the top-left to navigate between customer organizations.
+
+As a reseller, your view within each customer organization is simplified — you will only have access to the **Subscription** management page, where you can manage billing, payment methods, and plan changes.
+
+> **Note:** If your email is not yet associated with any customer organizations, [contact our Customer Success team](https://www.gitkraken.com/sales-inquiries?source=help_center) to get set up.
+
+***
+
+## How to purchase a new organization subscription
+
+To purchase a subscription for a new customer organization, create an account or sign in to GitKraken.dev with your reseller email, purchase the subscription, and transfer ownership to the customer.
+
+### 1. Create an Account or Sign In
+
+Go to [gitkraken.dev](https://gitkraken.dev/?source=help_center) and create a GitKraken account using your reseller email address.
+
+- Use the email method (not social sign-in options).
+- Do not input end-user details. Register using your own email.
+- Verify your email address via the link sent to your inbox.
+
+> **Note:** If you already use GitKraken for multiple customers, simply log in to your existing account and continue to Step 2.
+
+Sign in screen for resellers
+
+***
+
+### 2. Purchase
+
+Go to `Purchase Subscription`, choose the subscription type, set the number of seats, and enter payment details.
+
+> **Note:** To create a new organization for a different customer, visit [gitkraken.dev/purchase](https://gitkraken.dev/purchase?source=help_center).
+
+- **Seats:** Number of licenses for the customer
+- **Organization Name:** Name of the customer's organization
+- **Payment Info:** Enter reseller billing information
+
+Purchase subscription screen
+
+> **Note:** We accept card, PayPal, ACH, and Google Pay. Invoicing is available for large GitKraken Enterprise orders. Contact our [Customer Success team](https://www.gitkraken.com/sales-inquiries) for invoicing support.
+
+After purchase, a receipt will be emailed to you.
+
+***
+
+### 3. Transfer Ownership to the Customer
+
+Follow these steps to transfer the organization:
+
+1. Go to [Users](https://gitkraken.dev/users?source=help_center)
+2. Add the customer as a [Billing Contact](/gk-dev/gk-dev-organization/#roles)
+3. Go to [Settings > Organization](https://gitkraken.dev/settings/organization?source=help_center) and transfer ownership
+
+If the customer hasn’t verified their email, they’ll receive an activation link. They have 7 days to accept. If they miss the window, you can reinitiate the transfer.
+
+***
+
+## How to add licenses to an existing organization
+
+Follow these steps to purchase additional licenses:
+
+1. Log into [gitkraken.dev](https://gitkraken.dev/?source=help_center&product=gitkraken_dot_dev)
+2. Select the customer’s organization from the top-left dropdown
+3. Go to the "Subscriptions" tab
+4. Update billing info if needed
+5. Click "Edit Plan"
+6. Increase the total user count
+7. Review the Billing Summary for cost. You can also click "View Prorated Charges Quote" to generate a formal quote document for the additional licenses.
+8. Click “Save.” The additional licenses will be active immediately.
+
+> **Note:** License costs are prorated against the original billing cycle. If a customer org is not listed under your account, [contact our Customer Success team](https://www.gitkraken.com/sales-inquiries?source=help_center).
+
+***
+
+## Reseller subscription management
+
+When you navigate to a customer organization as a reseller, the **Subscription** page provides access to manage billing information, payment methods, and subscription changes. Billing and payment method updates apply to your reseller account and are shared across the organizations you manage. Subscription changes (such as plan tier or seat count) apply to the specific customer organization and are billed to your reseller account.
+
+### Update billing information
+
+From the Subscription page, click **Update** next to your billing information to update your billing address. Changes to billing information apply to your reseller account.
+
+Update your billing address from the Subscription page.
+
+### Update payment method
+
+Click **Update** next to your payment method to change the card or payment method on file for your reseller account.
+
+Update the payment method linked to your reseller account.
+
+### Delete payment method
+
+If you need to remove a payment method, click **Delete** next to the payment method. A confirmation dialog will appear. This action cannot be undone and may affect your subscription.
+
+Confirm before deleting a payment method.
+
+### Edit subscription
+
+Click **Edit Plan** to change the plan tier or adjust the number of seats for the customer organization. The Edit Plan page shows a **Renewal preview** with the updated cost. From this page you can also update or delete the payment method on file.
+
+Resellers can change plans, adjust seats, and manage payment methods from the Edit Plan page.
+
+Click **Save** to apply the changes, or use **Create quote** to generate a formal quote before committing. See [How to create a quote](/gk-dev/gk-dev-subscription/#create-quote) for details.
+
+***
+
+## What organization members see
+
+When an organization is managed by a reseller, members with the Owner, Admin, or Billing Contact role will see a simplified Subscription page. Billing information, payment methods, and subscription changes are not available to organization members — these are managed exclusively by the reseller.
+
+Organization members see a read-only subscription page when the organization is managed by a reseller.
+
+Actions that would result in a charge — such as adding members beyond the subscription seat count — are also restricted. Organization members will see a message indicating that the organization is managed by a reseller and that only the reseller can perform that action.
+
+Adding users beyond the seat count is restricted when the organization is managed by a reseller.
+
+***
+
+## How to generate quotes
+
+You can generate formal quotes for renewals and mid-cycle upgrades (such as adding seats or changing plans) directly from the Edit Plan page. See [How to create a quote](/gk-dev/gk-dev-subscription/#create-quote) for step-by-step instructions.
+
+> **Warning:** **Self-service quote limitations:** Quotes for more than 10 seats and quotes for mid-cycle plan upgrades cannot be generated through GitKraken.dev. For these requests, please contact our [Customer Success team](https://www.gitkraken.com/sales-inquiries) for hands-on assistance.
+
+---
+
+## GitKraken AI Credits FAQ
+
+URL: https://help.gitkraken.com/gk-dev/gk-dev-ai-credits-faq/
+Description: Find out how GitKraken AI credits work, what the individual and organization credit limits cover, and when your organization needs credit add-ons.
+
+Last updated: December 2026
+
+GitKraken AI features use credits, drawn from your individual AI credit limit or your organization's AI credit limit. When both run out, your organization can purchase more credits as credit add-ons. For organization and role management, see [Organization Management](/gk-dev/gk-dev-organization/).
+
+***
+## Why are we switching from tokens to credits?
+
+Credits are a single, customer-facing unit that reflects the value of the work performed. Tokens were a technical artifact that forced customers to think in model internals to predict cost. With newer AI features that vary widely in compute (agent runs, long-running operations), a credit-based view is both simpler to understand and more accurately tied to what we deliver.
+---
+
+## What exactly is a credit?
+
+A credit is a unit of work. Its size depends on the model used, the length of the request, the complexity of the operation, and how much context the feature pulled in.
+---
+
+## How many credits equal one old token?
+
+There is no fixed conversion. The relationship between tokens and credits depends on several factors that change by request — model, length, operation type, context size. Any single number would be misleading.
+---
+
+## Is there a formula for how many credits an action uses?
+
+No single formula applies. The credits an action uses depend on the model, the type of operation, and the context size, and GitKraken adjusts these rates as models and features change. To see what you have used, open [AI usage](https://gitkraken.dev/account#ai-usage) in GitKraken.dev.
+
+---
+
+## Will my usage change month-to-month?
+
+Yes, more visibly than before. Credits track usage, and usage varies. You’ll see your credit consumption move with how you use AI features, and the type of usage.
+---
+
+## What Models are being used?
+
+We route different operations to different models based on what’s best suited to the task.
+---
+
+## What is an individual AI credit limit?
+
+The individual AI credit limit is used for user-specific AI actions, like composing commits, explaining changes, and other AI functions generally used by individual users.
+---
+
+## What is an Organization AI credit limit?
+
+The organization AI credit limit is used for non-user-specific AI actions, like automations. In some cases, this limit may be used to cover user actions by users that have exhausted their personal credit limit.
+---
+
+## What if I run out of AI credits mid-cycle?
+If your personal credit limit runs out before your next refresh, Gitkraken will start pulling from the organization’s overall available credit limit. If that limit is exhausted, then additional credits can be purchased by your organization as credit add-ons.
+---
+
+## What are credit add-ons?
+Credit add-ons are additional AI credits your organization can purchase on top of its plan allotment. They’re useful when your team consistently reaches its credit limit before the next refresh. Add-on credits are pooled into the organization’s overall available credit limit and are drawn on once the plan’s included credits are exhausted. Add-on credits can only be purchased by Owners, Admins, or Billing Contacts.
+---
+
+## Will the credit cost of a given action change later?
+Yes, the cost of specific operations may be adjusted as the underlying models and features evolve.
+---
+
+## How much do credits cost.
+For a breakdown of pricing for credits, please see our [Pricing page](https://www.gitkraken.com/pricing) for details.
+---
+
+## Why do features cost credits in addition to the AI model?
+
+Some AI features have an additional cost added aside from the AI cost due to value added as part of the feature functionality
+---
+
+## Why do my GK-provided credits get utilized when I am using my own BYOK provider/model?
+
+While the processing of requests is handled directly by your provider when using BYOK, GitKraken still utilizes a smaller amount of GK Credits for using our built-in AI features (eg: commit message generation, conflict resolution) due to the value of the feature-functionality we are providing. We are not charging for any token or processing usage, but rather for utilizing the functional IP we've built.
+
+> **Note:** GitKraken does not intercept or receive any sensitive information as part of this process. We receive basic function telemetry that we use to determine how many GK Credits to utilize for each instance of usage.
+
+---
 
 ---
 
 ## GitKraken Cloud Services Support Terms and Conditions
 
 URL: https://help.gitkraken.com/gk-dev/gk-dev-terms-and-conditions/
+Description: Check the support hours, response times by plan, and end-of-life policy that apply to GitKraken Cloud Services, including GitKraken.dev and Launchpad.
 
-### GitKraken Cloud Services Support
+Support for GitKraken Cloud Services (GitKraken.dev, Workspaces, and Launchpad) depends on your plan. Support is guaranteed for Pro, Advanced, Business, and Enterprise plans. Student and Community plan users receive best-effort support. You can always reach out via [Contact support](https://help.gitkraken.com/gk-dev/gk-dev-contact-support/?product_s_=GitKraken.dev).
 
-Support requests for GitKraken Cloud Services should be submitted via the Contact Support form.
+---
 
-The following product plans are guaranteed support: Pro, Advanced, Business, and Enterprise.
+## What support is included with each plan?
 
-Support Hours are 10:00 am to 10:00 pm, Monday to Friday, UTC.
+- Support requests for GitKraken Cloud Services should be submitted at [Contact support](https://help.gitkraken.com/gk-dev/gk-dev-contact-support/?product_s_=GitKraken.dev). Users submitting tickets interact primarily through emails, though other communication services, such as phone calls and screen share services, might be used to deliver Support Services.
 
-**Response times during support hours:**
+- The following product plans are guaranteed support: Pro, Advanced, Business, and Enterprise.
 
-| Plan | Response Time |
-|---|---|
-| Pro | 3 Business Days |
-| Advanced | 1 Business Day |
-| Business | 12 Hours |
-| Enterprise | 6 Hours |
+- Support Hours are 10:00 am to 10:00 pm, Monday to Friday, UTC. While users can submit support requests anytime, responses to requests and interactions with support are provided during Support Hours only. Below are the response times for each of our Plans during support hours
 
-Student and Community plan users are not guaranteed a response.
+|  | Pro | Advanced | Business | Enterprise |
+| :--- | :--- | :--- | :--- | :--- |
+| Response Time | 3 Business Days | 1 Business day | 12 Hours | 6 Hours |
 
-GitKraken Cloud Services include: GitKraken.dev, GitKraken Workspaces, and Launchpad.
+- While we try to get to everyone who reaches out, a response is not guaranteed to all users. This includes any users who are on Student and Community plans. We encourage all users to engage in our community and utilize our self-service free resources. [Additional Resources](https://help.gitkraken.com/gitkraken-desktop/gitkraken-desktop-home/#additional-resources)
 
-Currently in preview (best-effort support): GitKraken Insights, Cloud Patches, and Automations.
+| Service | Status | Support Level |
+|---|---|---|
+| GitKraken.dev | GA | Full support per plan |
+| GitKraken Workspaces | GA | Full support per plan |
+| Launchpad | GA | Full support per plan |
+| GitKraken Insights | GA | Full support per plan |
+| Cloud Patches | Preview | Best-effort support |
+| Automations | Preview | Best-effort support |
 
-### Support Period
+### Which product versions are supported?
 
-GitKraken supports Generally Available (GA) releases. Code fixes and hot fixes are provided via new releases on top of the latest major/minor release branch. Versioning uses: Version X.Y.Z (X = major, Y = minor, Z = patch).
+We will support Generally Available (GA) releases of products. Eligible code fixes and hot fixes are provided via a new release (Z) on top of the latest “Major release” and “minor release” branch. A major release is identified by a change in the first (X), minor release is identified by the second (Y) digit in the following versioning nomenclature: Version X.Y.Z.
 
-Customers are expected to stay at the current release to receive optimal support.
+As a best practice, we expect customers to stay at the current release in order to receive optimal support. Release updates for customers are provided regularly on the GitKraken Help Center for each GitKraken product. While we will provide troubleshooting assistance to GA products, we might ask customers to upgrade to the current release during the troubleshooting process in order for them to receive functionality enhancements, security updates, and code fixes.
 
-### End-of-Life
+### What happens when a product reaches end-of-life?
 
-GitKraken will support a Major release for at least 12 months from the major release date.
+GitKraken will support a Major release for a period of at least 12 (twelve) months from the major release, excluding minor and patch releases (eg version 9.Y.Z will be eligible for support for 12 month period from when the 9.0.x version was released). However, while troubleshooting customer issues, a customer may be asked to upgrade to the current release.
 
-GitKraken's end-of-life policy provides at least 60 days' prior notice before discontinuing any product.
+GitKraken’s end-of-life policy provides that GitKraken will provide customers with at least sixty (60) days’ prior notice before discontinuing any product. After the End of Life Period expires, GitKraken will no longer be obligated to provide support services for the terminated software.
 
-**EoL process guidelines:**
-- Advance notice: At least 60 days' notice for major features or products.
-- Viable alternatives: GitKraken will strive to provide alternatives when retiring functionality.
-- Continued support: GitKraken commits to providing continued support until the retirement date.
+#### End of Life (EoL) process
 
-GitKraken may accelerate EoL timelines in extenuating circumstances, such as essential security changes.
+The decision to retire or deprecate features follows a rigorous process, including understanding the demand, use, impact of feature retirement, and, most importantly, customer feedback. Our goal is to invest resources in areas that will add the most value for the most customers. GitKraken is committed to being clear, transparent, and proactive when interacting with our customers, especially about changes to our products.
+
+To that end, we will do our best to follow these guidelines when retiring functionality:
+
+- Advance notice: For the EoL of major features or products, we will attempt to notify customers at least 60 (sixty) days in advance.
+- Viable alternatives: GitKraken will strive to provide viable alternatives to our customers when retiring functionality. These may be alternative offerings from GitKraken or recommended alternatives from 3rd party providers. Where possible and appropriate, GitKraken will automatically migrate customers to alternatives for retired functionality.
+- Continued support: GitKraken commits to providing continued support for functionality until its retirement date.
+
+We may need to accelerate the timeline for EoL of functionality in extenuating circumstances, such as essential changes necessary to protect the integrity of our platform or the security of our customers and others. In these cases, it is important that those changes occur as quickly as possible.
+
+Similarly, integrated third-party software or services may need to be retired due to the third-party decision to change or retire their solution. In these situations, the pace of retirement will be out of our control.
+
+However, even under these circumstances, we will provide as much advance notice as possible.Visit the [EULA](https://www.gitkraken.com/eula) and [Privacy Policy](https://www.gitkraken.com/privacy) pages for more information.
+
+---
