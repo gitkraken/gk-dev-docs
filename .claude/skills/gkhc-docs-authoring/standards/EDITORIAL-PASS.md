@@ -107,8 +107,14 @@ checkout of that repo (`git pull` it first; on 2026-11-30 the local one was 31 c
 ## What not to do
 
 - **No new facts, no lost facts** (H-79). Every behavior, label, default and limit survives unless it
-  is wrong or out of scope (HOUSE-7). If you think a statement is wrong, check the product source at the audited release and
-  fix it only with that evidence; otherwise report it.
+  is wrong or out of scope (HOUSE-7). If you think a statement is wrong, report it to the coordinator
+  with what you read; do not fix it yourself.
+- **Wording, never facts (2026-12-28).** In an audit the prose claim review has already checked the
+  pages against the product when you start. Don't change a label, path, order, condition, number
+  or what a sentence claims — not even to make two pages say the same thing — and edit only for a
+  real defect (a lint error, a scope breach, a broken sentence): every edit voids the claim review
+  for that section. An editor who standardised one sentence across four pages dropped where a
+  button is (Insights, 2026-12-28).
 - **Conditions are facts** (HOUSE-12). Never cut a qualifier that keeps a sentence true: *only
   when*, *while*, *with*, *if*, a version minimum, a host, plan or account limit, a flag. Cutting
   detail (the product's detail-level rule) removes states, messages and edge cases, never a
